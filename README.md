@@ -46,6 +46,18 @@ The `natural-pool` selector includes the available squad, bench, and pool. Each 
 
 For a tactics-only comparison, keep the selection policy fixed and compare the same starting fixture states. For a selection comparison, run both policies over the same settings. Increase the number and variety of independent starting states for close results. FM-Arena publishes the match count, scoring statistics, and home/away splits by match-engine patch. FM Scout benchmarks the same fixtures across clubs of different strengths and reports sampling uncertainty. [FM-Arena results](https://fm-arena.com/tactic-testing/aggregators/16/) · [FM Scout testing method](https://www.fmscout.com/tac/tests)
 
+### Run a full national-team cycle
+
+```sh
+pypy3.11 arena.py --goal-dat /path/to/GOAL.DAT --library /path/to/libgoal2_kit.so \
+  --profiles italy-442-defence.json --clock 2000-10-04T18:00:00 \
+  --full-cycle --jobs 4 --out results-italy-cycle.json
+```
+
+Full-cycle mode starts each policy from the same fresh stage-2 desk. It stops at stage 2 of the next four-year cycle, after the continental championship and World Cup, or records a genuine sacking as an early endpoint. Qualifying and finals results decide which later fixtures are available. The report retains the game's competition history and honours alongside match totals and shootouts. Match points alone can reward policies for playing more games, so full-cycle results retain competition outcomes for comparison. Add more startup clocks to replicate the campaign.
+
+The pool selector re-evaluates availability before each fixture and uses the selected squad during locked finals. If it runs out of natural options, it fills the XI from eligible players and records who was assigned outside his club position or on the wrong flank. Full-cycle runs write one result file per completed or sacked campaign in the output's adjacent `-cycles` directory.
+
 ## Pick the squad and tactics
 
 `italy.json` compares the saved lineup, goal2's own assistant selection, the assistant with the offside trap enabled, and the assistant with an eligible defender assigned to the first available opposing forward.

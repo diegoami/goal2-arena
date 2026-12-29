@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import sys
 
-from goal2.core.views import Memory, player_card
+from goal2.core.views import FINALS_STAGES, Memory, history, player_card
 from goal2.engine.original_match.image import Image
 from goal2.game import engine_tables, native_new_game, rust_match
 from goal2.game.live_marking import live_marking_targets
@@ -32,16 +32,16 @@ def wrong_foot(word, record, post):
     return (post in LEFT and not left_foot and not two_footed) or (post in RIGHT and left_foot)
 
 
-def natural_pool_xi(view, image, formation):
+def natural_pool_xi(view, image, formation, *, locked=False, fallback=False):
     """Pick each post from eligible club-position matches in the squad and pool."""
-    candidates = (*view.squad, *view.pool)
+    candidates = view.squad if locked else (*view.squad, *view.pool)
     selected = set()
     for post, count in Counter(formation).items():
         eligible = [
             word for word in candidates if view.available(word) and view.record(word)[7] == post
             and not wrong_foot(word, view.record(word), post)
         ]
-        if len(eligible) < count:
+        if not fallback and len(eligible) < count:
             raise ValueError(f"need {count} eligible natural players at position {post}, found {len(eligible)}")
 
         def rank(word):
@@ -54,6 +54,12 @@ def natural_pool_xi(view, image, formation):
             return rating, energy, -word
 
         selected.update(sorted(eligible, key=rank, reverse=True)[:count])
+    if len(selected) < len(formation):
+        reserves = [word for word in candidates if view.available(word) and word not in selected]
+        reserves.sort(key=lambda word: (word not in view.eleven, -view.record(word)[14], word))
+        selected.update(reserves[:len(formation) - len(selected)])
+    if len(selected) != len(formation):
+        raise ValueError("the available roster cannot fill the formation")
     return selected
 
 
@@ -103,8 +109,20 @@ class Arena:
         self.number += 1
         return self.worker.dispatch(dict(op="season", action=action, request=self.number, **fields))
 
-    def pending(self):
-        for _ in range(30):
+    def calendar(self):
+        image = Image.from_state(self.worker.session.state, engine_tables.load())
+        mem = Memory(image)
+        stage, season, start = mem.game(0x3C), mem.game(0x38, 2), mem.game(0x3A, 2)
+        year = start + 2 * season - 2 * (mem.game(0x40) != int(stage > 4))
+        return image, {"stage": stage, "season": season, "year": year,
+                       "sacked": bool(mem.game(0x47 + mem.game(1)))}
+
+    def pending(self, cycle_end=None):
+        for _ in range(90 if cycle_end is not None else 30):
+            if cycle_end is not None:
+                _, calendar = self.calendar()
+                if calendar["sacked"] or calendar["season"] >= cycle_end and calendar["stage"] == 2:
+                    return None
             match = self.worker.session.pending_match
             if match is not None:
                 if match.side is None or match.opts["managed"] != self.country:
@@ -112,28 +130,35 @@ class Arena:
                 self.send("configure", post_match_review=True)
                 return match
             self.send("press")
-        raise RuntimeError("no managed fixture reached within 30 Play actions")
+        raise RuntimeError("no managed fixture or end of cycle reached within the Play limit")
 
     def snapshot(self, decision, data):
         packet = self.send("preview", decision=decision)
         return PrematchView.from_preview(packet, data, decision=decision, managed_country=self.country)
 
-    def eligibility_swaps(self, view):
-        reserves = [word for word in (*view.bench, *view.pool) if view.available(word)]
+    def eligibility_swaps(self, view, *, locked=False, fallback=False):
+        candidates = view.bench if locked else (*view.bench, *view.pool)
+        reserves = [word for word in candidates if view.available(word)]
         swaps = []
         for starter in view.eleven:
             if view.available(starter):
                 continue
             position = view.record(starter)[6]
             replacement = next((word for word in reserves if view.record(word)[6] == position), None)
+            if replacement is None and fallback:
+                replacement = next((word for word in reserves if (view.record(word)[7] == 0) == (position == 0)), None)
             if replacement is None:
                 raise ValueError(f"no eligible same-position replacement for starter {starter}")
             reserves.remove(replacement)
             swaps.append([starter, replacement])
         return swaps
 
-    def play(self, profile, *, first_match):
-        match = self.pending()
+    def play(self, profile, *, first_match, cycle_end=None):
+        match = self.pending(cycle_end)
+        if match is None:
+            return None
+        _, calendar = self.calendar()
+        locked = cycle_end is not None and calendar["stage"] in FINALS_STAGES
         kickoff = None
         applied = {}
         selected = None
@@ -154,7 +179,8 @@ class Arena:
                             packet = self.send("preview", decision=decision)
                             view = PrematchView.from_preview(packet, data, decision=decision, managed_country=self.country)
                             image = Image.from_state(packet["state"], engine_tables.load())
-                            selected = natural_pool_xi(view, image, profile["formation"])
+                            selected = natural_pool_xi(view, image, profile["formation"], locked=locked,
+                                                       fallback=cycle_end is not None)
                             outgoing = [word for word in view.eleven if word not in selected]
                             incoming = sorted(selected.difference(view.eleven))
                             swaps = list(map(list, zip(outgoing, incoming, strict=True)))
@@ -165,7 +191,8 @@ class Arena:
                             continue
                     if not eligibility_checked:
                         eligibility_checked = True
-                        swaps = self.eligibility_swaps(self.snapshot(decision, data))
+                        swaps = self.eligibility_swaps(self.snapshot(decision, data), locked=locked,
+                                                       fallback=cycle_end is not None)
                         if swaps:
                             self.send("answer", decision=decision, answer={"edit_only": True, "substitutions": swaps})
                             applied["eligibility_swaps"] = swaps
@@ -201,11 +228,11 @@ class Arena:
                         raise ValueError(f"formation was not applied: confirmed posts are {shape}")
                     if selected is not None:
                         view = self.snapshot(decision, data)
-                        if set(view.eleven) != selected or any(
-                            view.record(word)[7] != posts[word] or wrong_foot(word, view.record(word), posts[word])
-                            for word in view.eleven
-                        ):
+                        out_of_position = [word for word in view.eleven if view.record(word)[7] != posts[word]]
+                        wrong_flank = [word for word in view.eleven if wrong_foot(word, view.record(word), posts[word])]
+                        if set(view.eleven) != selected or (cycle_end is None and (out_of_position or wrong_flank)):
                             raise ValueError("the natural pool XI or its positions were not applied")
+                        kickoff.update(out_of_position=out_of_position, wrong_flank=wrong_flank)
                     if applied.get("marking"):
                         view = self.snapshot(decision, data)
                         for word, target in applied["marking"].items():
@@ -224,6 +251,8 @@ class Arena:
                     answer = {"opportunity": "timeout"}
                 elif context == "set_piece":
                     answer = {"taker": None}
+                elif context == "shootout_order" and cycle_end is not None:
+                    answer = {"shootout_order": data["available"]}
                 self.send("answer", decision=decision, answer=answer)
             if reply["exhausted"]:
                 break
@@ -238,6 +267,9 @@ class Arena:
                   "opponent": self.names.country_name(result["second" if other else "first"]),
                   "for": score[match.side], "against": score[other], "kickoff": kickoff, "edits": applied,
                   "engine": "rust" if isinstance(match, rust_match.RustMatch) else "pypy"}
+        if cycle_end is not None:
+            report.update(calendar=calendar, kind=self.names.kind_name(result["kind"]),
+                          shootout=result.get("shootout"), winner=result.get("winner"))
         self.send("resume")
         return report
 
@@ -255,7 +287,7 @@ def load_states(args):
             yield hashlib.sha256(raw).hexdigest(), Image.from_savestate(raw).state(tables)
 
 
-def run_trial(trial, state, country, profiles, match_count, library):
+def run_trial(trial, state, country, profiles, match_count, library, cycle_dir=None):
     if library:
         rust_match.install_desktop(library)
     expected = None
@@ -263,6 +295,12 @@ def run_trial(trial, state, country, profiles, match_count, library):
     for name, profile in profiles.items():
         arena = Arena(state, country)
         try:
+            cycle_end = None
+            if cycle_dir is not None:
+                _, start = arena.calendar()
+                if start["stage"] != 2 or start["sacked"]:
+                    raise ValueError("a full cycle requires a fresh stage-2 manager desk")
+                cycle_end = start["season"] + 2
             if profile.get("squad", "current") == "assistant":
                 selection = arena.worker.session.select_twenty()["selection"]
                 if not selection["allowed"]:
@@ -270,15 +308,29 @@ def run_trial(trial, state, country, profiles, match_count, library):
             else:
                 selection = None
             matches = []
-            for number in range(match_count):
-                row = arena.play(profile, first_match=number == 0)
+            for number in range(match_count if cycle_end is None else 300):
+                row = arena.play(profile, first_match=number == 0, cycle_end=cycle_end)
+                if row is None:
+                    break
                 matches.append(row)
                 print(f"{trial[:19]} {name}: {row['for']}-{row['against']} vs {row['opponent']}", flush=True)
+            else:
+                if cycle_end is not None:
+                    raise RuntimeError("full cycle reached the 300-match limit")
             played = [row["fixture"] for row in matches]
-            if expected is not None and played != expected:
+            if cycle_end is None and expected is not None and played != expected:
                 raise ValueError("profiles reached different fixtures; choose a shorter comparison window")
             expected = played
-            ledger.append({"trial": trial, "profile": name, "assistant": selection, "matches": matches})
+            run = {"trial": trial, "profile": name, "assistant": selection, "matches": matches}
+            if cycle_end is not None:
+                image, finish = arena.calendar()
+                past = history(image, country)
+                run.update(start=start, finish=finish, history=past["results"], honours=past["successes"],
+                           outcome="sacked" if finish["sacked"] else "completed")
+                key = hashlib.sha256(f"{trial}\n{name}".encode()).hexdigest()[:16]
+                (cycle_dir / f"{key}.json").write_text(json.dumps(run, indent=2) + "\n", encoding="utf-8")
+                print(f"{trial[:19]} {name}: {run['outcome']} after {len(matches)} matches, desk {finish}", flush=True)
+            ledger.append(run)
         finally:
             arena.worker.close()
     return ledger
@@ -323,6 +375,7 @@ def main():
     parser.add_argument("--profiles", type=Path, default=Path(__file__).with_name("italy.json"))
     parser.add_argument("--profile", action="append", help="run only this named policy; repeat to select more than one")
     parser.add_argument("--matches", type=int, default=2, help="managed matches per profile and starting state")
+    parser.add_argument("--full-cycle", action="store_true", help="run from the fresh desk through continental and World Cup cycles")
     parser.add_argument("--library", type=Path, help="use a compatible goal2rust library for the matches")
     parser.add_argument("--jobs", type=int, default=1, help="parallel starting states")
     parser.add_argument("--inspect", action="store_true", help="list player IDs at the first fixture for manual policies")
@@ -363,7 +416,13 @@ def main():
     states = list(load_states(args))
     if len({trial for trial, _ in states}) != len(states):
         parser.error("repeated input would count the same trial twice")
-    jobs = [(trial, state, args.country, profiles, args.matches, args.library) for trial, state in states]
+    if args.full_cycle:
+        cycle_dir = args.out.with_suffix("").with_name(args.out.stem + "-cycles")
+        cycle_dir.mkdir(parents=True, exist_ok=True)
+        jobs = [(trial, state, args.country, {name: profile}, 0, args.library, cycle_dir)
+                for trial, state in states for name, profile in profiles.items()]
+    else:
+        jobs = [(trial, state, args.country, profiles, args.matches, args.library) for trial, state in states]
     ledger = []
     if args.jobs == 1 or len(jobs) == 1:
         for job in jobs:
@@ -382,8 +441,16 @@ def main():
         ranking.append(dict(profile=name, wins=wins, draws=draws, losses=len(rows)-wins-draws,
                             points=3*wins+draws, goal_difference=scored-sum(m["against"] for m in rows),
                             goals_for=scored))
-    ranking.sort(key=lambda r: (r["points"], r["goal_difference"], r["goals_for"]), reverse=True)
-    args.out.write_text(json.dumps(dict(country=args.country, profiles=profiles, ranking=ranking, trials=ledger),
+    if args.full_cycle:
+        for row in ranking:
+            runs = [run for run in ledger if run["profile"] == row["profile"]]
+            row.update(completed=sum(run["outcome"] == "completed" for run in runs),
+                       sacked=sum(run["outcome"] == "sacked" for run in runs),
+                       competition_results=[{"trial": run["trial"], "history": run["history"]} for run in runs])
+    else:
+        ranking.sort(key=lambda r: (r["points"], r["goal_difference"], r["goals_for"]), reverse=True)
+    args.out.write_text(json.dumps(dict(country=args.country, profiles=profiles, ranking=ranking, trials=ledger,
+                                        full_cycle=args.full_cycle),
                                   indent=2) + "\n", encoding="utf-8")
     print(json.dumps(ranking, indent=2))
 
