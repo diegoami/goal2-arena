@@ -1,0 +1,36 @@
+{
+  "assistant-offside-on": {"squad": "assistant", "tactics": {"7": true}},
+  "442-wide-short": {
+    "squad": "assistant", "formation": [0, 2, 2, 3, 4, 5, 6, 7, 8, 12, 13],
+    "tactics": {"1": false, "2": false, "3": false, "4": false, "5": false, "6": true, "7": false, "8": false}
+  },
+  "442-wide-direct": {
+    "squad": "assistant", "formation": [0, 2, 2, 3, 4, 5, 6, 7, 8, 12, 13],
+    "tactics": {"1": false, "2": true, "3": true, "4": false, "5": false, "6": true, "7": false, "8": false}
+  },
+  "433-wingers-full-pitch": {
+    "squad": "assistant", "formation": [0, 2, 2, 3, 4, 5, 6, 9, 10, 11, 13],
+    "tactics": {"1": true, "2": true, "3": false, "4": false, "5": true, "6": true, "7": true, "8": false}
+  },
+  "4231-short": {
+    "squad": "assistant", "formation": [0, 2, 2, 3, 4, 5, 5, 9, 10, 11, 13],
+    "tactics": {"1": false, "2": false, "3": false, "4": false, "5": false, "6": true, "7": false, "8": false}
+  },
+  "352-sweeper-zonal": {
+    "squad": "assistant", "formation": [0, 1, 2, 2, 5, 6, 7, 8, 9, 12, 13],
+    "tactics": {"1": false, "2": true, "3": false, "4": false, "5": false, "6": false, "7": false, "8": false}
+  },
+  "352-sweeper-man-to-man": {
+    "squad": "assistant", "formation": [0, 1, 2, 2, 5, 6, 7, 8, 9, 12, 13],
+    "tactics": {"1": false, "2": true, "3": false, "4": false, "5": false, "6": false, "7": false, "8": true}
+  },
+  "352-sweeper-mark-forward": {
+    "squad": "assistant", "formation": [0, 1, 2, 2, 5, 6, 7, 8, 9, 12, 13],
+    "tactics": {"1": false, "2": true, "3": false, "4": false, "5": false, "6": false, "7": false, "8": false},
+    "mark_forward": true
+  },
+  "532-sweeper-counter": {
+    "squad": "assistant", "formation": [0, 1, 2, 2, 3, 4, 5, 6, 9, 12, 13],
+    "tactics": {"1": false, "2": true, "3": true, "4": false, "5": false, "6": false, "7": false, "8": false}
+  }
+}

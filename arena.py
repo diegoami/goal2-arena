@@ -1,7 +1,9 @@
 """Run paired headless career trials through goal2's season worker."""
 import argparse
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime
+from functools import lru_cache
 import hashlib
 import json
 from pathlib import Path
@@ -16,7 +18,44 @@ from goal2.game.season_worker import SeasonWorker
 
 
 MATCH_EDITS = ("tactics", "positions", "own_tactics", "marking")
-PROFILE_FIELDS = {*MATCH_EDITS, "squad", "swaps", "mark_forward"}
+PROFILE_FIELDS = {*MATCH_EDITS, "squad", "swaps", "mark_forward", "formation"}
+LEFT = (3, 7, 10)
+RIGHT = (4, 8, 11)
+LINES = (0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3)
+
+
+def formation_edits(view, formation):
+    """Assign the existing XI to posts, preserving natural roles and avoiding wrong-footed flanks."""
+    players = view.eleven
+    costs = []
+    for word in players:
+        record = view.record(word)
+        current, club = record[6:8]
+        # goal2-archaeology F028, section 7. The right flank checks the foot index even for two-footed players.
+        left_foot = club not in RIGHT if word % 3 == 1 else club in LEFT
+        two_footed = record[5] + record[2] == 30
+        costs.append([
+            10_000 * ((club == 0) != (post == 0))
+            + 1_000 * ((post in LEFT and not left_foot and not two_footed) or (post in RIGHT and left_foot))
+            + 10 * abs(LINES[club] - LINES[post]) + 3 * (club != post) + (current != post)
+            for post in formation
+        ])
+
+    @lru_cache(maxsize=None)
+    def assign(used):
+        index = used.bit_count()
+        if index == len(players):
+            return 0, ()
+        best = (float("inf"), ())
+        for slot, cost in enumerate(costs[index]):
+            bit = 1 << slot
+            if not used & bit:
+                total, rest = assign(used | bit)
+                best = min(best, (cost + total, (slot, *rest)))
+        return best
+
+    _, slots = assign(0)
+    return {str(word): formation[slot] for word, slot in zip(players, slots) if view.record(word)[6] != formation[slot]}
 
 
 class Arena:
@@ -67,7 +106,7 @@ class Arena:
         match = self.pending()
         kickoff = None
         applied = {}
-        squad_checked = eligibility_checked = tactics_checked = False
+        squad_checked = eligibility_checked = formation_checked = tactics_checked = False
         for _ in range(4000):
             reply = self.send("next", count=32)
             if (decision := reply["decision"]) is not None:
@@ -91,6 +130,14 @@ class Arena:
                             self.send("answer", decision=decision, answer={"edit_only": True, "substitutions": swaps})
                             applied["eligibility_swaps"] = swaps
                             continue
+                    if not formation_checked:
+                        formation_checked = True
+                        if formation := profile.get("formation"):
+                            edits = formation_edits(self.snapshot(decision, data), formation)
+                            if edits:
+                                self.send("answer", decision=decision, answer={"edit_only": True, "positions": edits})
+                                applied["positions"] = edits
+                                continue
                     if not tactics_checked:
                         tactics_checked = True
                         answer = {key: profile[key] for key in MATCH_EDITS if profile.get(key)}
@@ -107,7 +154,11 @@ class Arena:
                             self.send("answer", decision=decision, answer={"edit_only": True, **answer})
                             applied.update(answer)
                             continue
-                    kickoff = {"eleven": data["eleven"], "tactics": data["tactics"]}
+                    posts = dict(data["positions"])
+                    shape = [posts[word] for word in data["eleven"] if word]
+                    kickoff = {"eleven": data["eleven"], "tactics": data["tactics"], "posts": shape}
+                    if profile.get("formation") and sorted(shape) != sorted(profile["formation"]):
+                        raise ValueError(f"formation was not applied: confirmed posts are {shape}")
                     if applied.get("marking"):
                         view = self.snapshot(decision, data)
                         for word, target in applied["marking"].items():
@@ -253,6 +304,12 @@ def main():
             parser.error(f"profile {name!r} needs squad 'current' or 'assistant'")
         if type(policy.get("mark_forward", False)) is not bool:
             parser.error(f"profile {name!r} needs a boolean mark_forward value")
+        if "formation" in policy:
+            posts = policy["formation"]
+            if (not isinstance(posts, list) or len(posts) != 11
+                    or any(type(post) is not int or not 0 <= post <= 13 for post in posts)
+                    or posts.count(0) != 1 or max(Counter(posts).values()) > 3 or "positions" in policy):
+                parser.error(f"profile {name!r} needs 11 valid formation posts with one goalkeeper and no positions map")
     profiles = {name: profiles[name] for name in (args.profile or profiles)}
     states = list(load_states(args))
     if len({trial for trial, _ in states}) != len(states):
