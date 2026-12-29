@@ -1,0 +1,5 @@
+/results*.json
+__pycache__/
+*.sav
+*.DAT
+*.g2save

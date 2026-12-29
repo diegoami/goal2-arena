@@ -1,0 +1,6 @@
+{
+  "current": {},
+  "assistant": {"squad": "assistant"},
+  "assistant-offside-on": {"squad": "assistant", "tactics": {"7": true}},
+  "assistant-mark-forward": {"squad": "assistant", "mark_forward": true}
+}
