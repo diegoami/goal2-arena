@@ -1,0 +1,698 @@
+game,opponent,decision,minute,Italy,opposition,context,subs_left,injured,answer,reason,evidence
+1,Russia,1,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[303, 314], [305, 2576], [307, 2584], [316, 2588], [317, 2612], [310, 320]]}",Two forwards against a sweeper and two centre-backs. Rest Maldini and Di Chiara at 8 and 7 energy. Keep a second forward and a creative midfielder in reserve.,logs/01.jsonl
+1,Russia,2,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""3"": false, ""5"": false, ""6"": true}, ""marking"": {""314"": 600}}",Shorten the passing range and hold the line. Assign the better fresh marker to Yuran.,logs/01.jsonl
+1,Russia,3,0,0,0,pre_match,5,[],{},Read back the XI and target. Accept the setup.,logs/01.jsonl
+1,Russia,4,32,1,1,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/01.jsonl
+1,Russia,5,46,1,1,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[320, 2612]]}","Schillaci has 8 cells, lowest among Italian starters. Try the fresh aerial option in a friendly.",logs/01.jsonl
+1,Russia,6,46,1,1,half_time,4,[],{},Nicholls retained his centre-forward post. Keep two attackers.,logs/01.jsonl
+1,Russia,7,92,3,1,post_match,4,[],"{""post_match_exit"": true}",Review score and return to desk.,logs/01.jsonl
+2,France,8,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[314, 2571], [2576, 2575], [2584, 307], [311, 310], [318, 2599], [320, 2614]]}","Vierchowod, Horsepool and Nash returned with 6, 3 and 2 cells. Replace all three and restore Vialli.",logs/02.jsonl
+2,France,9,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}, ""marking"": {""2571"": 220}}",Keep the ball against France’s crowded midfield. Assign Broadbent to Sauzee.,logs/02.jsonl
+2,France,10,0,0,0,pre_match,2,[],{},Keep 5-3-2 against two forwards.,logs/02.jsonl
+2,France,11,5,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker.,logs/02.jsonl
+2,France,12,46,0,0,half_time,2,[],{},Outfield energy 10–11. Keep both changes in reserve at 0–0.,logs/02.jsonl
+2,France,13,70,1,0,set_piece,2,[],"{""taker"": null}",Keep game taker.,logs/02.jsonl
+2,France,14,91,1,0,post_match,2,[],"{""post_match_exit"": true}",Review score and return to desk.,logs/02.jsonl
+3,Hungary,15,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[301, 312], [302, 318], [304, 303], [2575, 2573], [308, 2592], [309, 2595], [2612, 2611], [310, 320], [313, 314], [311, 2584]]}","Pagliuca 3, Costacurta 2 and Donadoni 4. Rotate eight starters and put Baggio in midfield instead of a sweeper.",logs/03.jsonl
+3,Hungary,16,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""8"": false, ""1"": true, ""2"": true}, ""marking"": {""2571"": 0}}",Use zonal coverage and quick short passes. Push forward in a friendly.,logs/03.jsonl
+3,Hungary,17,0,0,0,pre_match,5,[],{},Confirm 4-4-2 with a holding and an attacking midfielder.,logs/03.jsonl
+3,Hungary,18,13,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/03.jsonl
+3,Hungary,19,26,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/03.jsonl
+3,Hungary,20,46,0,0,half_time,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Level at the break with 10 energy across the outfield. Try pressing higher.,logs/03.jsonl
+3,Hungary,21,46,0,0,half_time,5,[],{},Full-pitch switch confirmed.,logs/03.jsonl
+3,Hungary,22,67,1,0,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/03.jsonl
+3,Hungary,23,77,1,1,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/03.jsonl
+3,Hungary,24,93,1,2,post_match,5,[],"{""post_match_exit"": true}",Review score and return to desk.,logs/03.jsonl
+4,Switzerland,25,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[312, 301], [306, 315], [320, 2614], [2584, 316], [2588, 2586], [2599, 2600]]}","Rest Zenga, Tassotti and Schillaci. Bring fresh legs for a possible second-half change.",logs/04.jsonl
+4,Switzerland,26,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""5"": false, ""1"": false}}",Start deeper after conceding twice in the previous second half.,logs/04.jsonl
+4,Switzerland,27,0,0,0,pre_match,5,[],{},Hold 4-4-2 against a back five.,logs/04.jsonl
+4,Switzerland,28,37,0,1,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/04.jsonl
+4,Switzerland,29,39,0,1,set_piece,5,[],"{""taker"": null}",Keep game taker.,logs/04.jsonl
+4,Switzerland,30,46,0,2,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Two goals down. Push forward.,logs/04.jsonl
+4,Switzerland,31,46,0,2,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[307, 316]]}",Albertini is at 8. Bring on Berti to retain defensive cover.,logs/04.jsonl
+4,Switzerland,32,46,0,2,half_time,4,[],{},Preserve four changes.,logs/04.jsonl
+4,Switzerland,33,62,0,2,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}",Chandler has 6 cells and Italy need a goal. Request an attacking change.,logs/04.jsonl
+4,Switzerland,34,62,0,2,pause,4,[],{},The request is active. Wait for a legal exchange.,logs/04.jsonl
+4,Switzerland,35,63,0,2,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Accept the next stoppage.,logs/04.jsonl
+4,Switzerland,36,63,0,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2611, 319]]}",Lentini gives width on the left in place of a tired centre-forward.,logs/04.jsonl
+4,Switzerland,37,63,0,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2592, 2586]]}",Replace the left midfielder with a central distributor to avoid doubling up on the wing.,logs/04.jsonl
+4,Switzerland,38,63,0,2,substitution,2,[],"{""edit_only"": true, ""positions"": {""2595"": 11}}",Move Cripps up the right flank opposite Lentini.,logs/04.jsonl
+4,Switzerland,39,63,0,2,substitution,2,[],{},"Confirm two wingers and a single striker, then continue.",logs/04.jsonl
+4,Switzerland,40,91,0,2,post_match,2,[],"{""post_match_exit"": true}",Review score and return to desk.,logs/04.jsonl
+5,N.Ireland,1,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[312, 2563], [304, 2576], [306, 2580], [307, 2581], [2600, 2585], [319, 2639], [2611, 2640], [2614, 2615]]}","Cover keeper, back four, central and wide midfield and striker",logs/05.jsonl
+5,N.Ireland,2,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/05.jsonl
+5,N.Ireland,3,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/05.jsonl
+5,N.Ireland,4,9,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/05.jsonl
+5,N.Ireland,5,46,1,0,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/05.jsonl
+5,N.Ireland,6,62,2,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/05.jsonl
+5,N.Ireland,7,62,2,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,8,62,2,0,pause,2,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,9,63,3,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/05.jsonl
+5,N.Ireland,10,63,3,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2571, 314]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,11,63,3,0,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/05.jsonl
+5,N.Ireland,12,76,3,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,13,76,3,0,pause,1,[],{},"Post 5 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,14,79,3,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/05.jsonl
+5,N.Ireland,15,79,3,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2638, 2581]]}","Post 5 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,N.Ireland,16,79,3,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/05.jsonl
+5,N.Ireland,17,91,4,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/05.jsonl
+6,Greece,18,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[314, 2571], [315, 2578], [2581, 316], [2595, 309], [2612, 2609]]}","Refresh starters by role, condition and opponent front line",logs/06.jsonl
+6,Greece,19,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2563, 312], [314, 2569], [2580, 2579], [2638, 307], [2639, 2590], [2615, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/06.jsonl
+6,Greece,20,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/06.jsonl
+6,Greece,21,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/06.jsonl
+6,Greece,22,13,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/06.jsonl
+6,Greece,23,19,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/06.jsonl
+6,Greece,24,46,0,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/06.jsonl
+6,Greece,25,49,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/06.jsonl
+6,Greece,26,62,0,0,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/06.jsonl
+6,Greece,27,76,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,28,76,0,0,pause,5,[],{},"Post 7 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,29,79,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/06.jsonl
+6,Greece,30,79,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2578, 2579]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,31,79,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[309, 2640]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,32,79,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2592, 2590]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,33,79,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2573, 2576]]}","Post 3 energy 7 to 13. Injury False, booked False.",logs/06.jsonl
+6,Greece,34,79,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[320, 2614]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Greece,35,79,0,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/06.jsonl
+6,Greece,36,92,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/06.jsonl
+7,Spain,37,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[301, 2563], [303, 2569], [2579, 2573], [316, 2578], [2590, 2584], [2640, 2639], [318, 309], [2614, 320]]}","Refresh starters by role, condition and opponent front line",logs/07.jsonl
+7,Spain,38,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[312, 2562], [303, 2570], [2579, 2574], [316, 315], [307, 2638], [2592, 2589], [318, 2595], [2614, 2615]]}","Cover keeper, back four, central and wide midfield and striker",logs/07.jsonl
+7,Spain,39,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2576"": 1}}",Restore assigned posts after exchanges,logs/07.jsonl
+7,Spain,40,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 510}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/07.jsonl
+7,Spain,41,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/07.jsonl
+7,Spain,42,7,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/07.jsonl
+7,Spain,43,46,2,1,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[2578, 315]]}","Post 4 energy 6 to 12. Injury False, booked False.",logs/07.jsonl
+7,Spain,44,46,2,1,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/07.jsonl
+7,Spain,45,62,2,1,pause,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/07.jsonl
+7,Spain,46,76,3,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,47,76,3,1,pause,4,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,48,78,3,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/07.jsonl
+7,Spain,49,78,3,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2573, 2574]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,50,78,3,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2639, 2589]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,51,78,3,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2584, 2638]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,52,78,3,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2571, 2570]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Spain,53,78,3,1,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/07.jsonl
+7,Spain,54,81,3,1,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/07.jsonl
+7,Spain,55,91,3,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/07.jsonl
+8,N.Ireland,56,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2563, 301], [2576, 2571], [2570, 2575], [2574, 2580], [315, 316], [2589, 2592], [309, 2595], [2609, 2611], [320, 310]]}","Refresh starters by role, condition and opponent front line",logs/08.jsonl
+8,N.Ireland,57,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2562, 2561], [2576, 2619], [2578, 315], [2639, 2590], [309, 2594], [2615, 2616]]}","Cover keeper, back four, central and wide midfield and striker",logs/08.jsonl
+8,N.Ireland,58,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2638"": 1}}",Restore assigned posts after exchanges,logs/08.jsonl
+8,N.Ireland,59,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/08.jsonl
+8,N.Ireland,60,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/08.jsonl
+8,N.Ireland,61,29,1,1,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/08.jsonl
+8,N.Ireland,62,46,2,1,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2571, 2619]]}","Post 2 energy 6 to 14. Injury False, booked False.",logs/08.jsonl
+8,N.Ireland,63,46,2,1,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/08.jsonl
+8,N.Ireland,64,58,2,1,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/08.jsonl
+8,N.Ireland,65,62,2,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/08.jsonl
+8,N.Ireland,66,62,2,1,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/08.jsonl
+8,N.Ireland,67,76,3,2,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,N.Ireland,68,76,3,2,pause,1,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,N.Ireland,69,77,3,2,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/08.jsonl
+8,N.Ireland,70,77,3,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2595, 2594]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,N.Ireland,71,77,3,2,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/08.jsonl
+8,N.Ireland,72,77,3,2,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/08.jsonl
+8,N.Ireland,73,92,3,3,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/08.jsonl
+8,N.Ireland,74,92,3,3,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/08.jsonl
+9,Bulgaria,75,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2580, 2578], [316, 2584], [2594, 309], [310, 320]]}","Refresh starters by role, condition and opponent front line",logs/09.jsonl
+9,Bulgaria,76,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2561, 312], [2571, 303], [315, 2579], [316, 2582], [2595, 2633], [2616, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/09.jsonl
+9,Bulgaria,77,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2569"": 80}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/09.jsonl
+9,Bulgaria,78,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/09.jsonl
+9,Bulgaria,79,8,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/09.jsonl
+9,Bulgaria,80,46,1,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/09.jsonl
+9,Bulgaria,81,62,1,0,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/09.jsonl
+9,Bulgaria,82,76,1,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,83,76,1,0,pause,5,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,84,76,1,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/09.jsonl
+9,Bulgaria,85,76,1,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2569, 303]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,86,76,1,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2592, 2590]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,87,76,1,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2584, 2582]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,88,76,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2578, 2579]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,89,76,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[320, 2614]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Bulgaria,90,76,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/09.jsonl
+9,Bulgaria,91,93,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/09.jsonl
+10,Albania,92,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2638, 2572], [303, 2573], [2579, 2578], [2582, 2581], [2590, 2639], [2611, 2609], [2614, 320]]}","Refresh starters by role, condition and opponent front line",logs/10.jsonl
+10,Albania,93,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[312, 2563], [2569, 2620], [303, 2574], [2579, 315], [2584, 2582], [2592, 313], [2633, 2595]]}","Cover keeper, back four, central and wide midfield and striker",logs/10.jsonl
+10,Albania,94,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2575"": 1}}",Restore assigned posts after exchanges,logs/10.jsonl
+10,Albania,95,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Zone without an eligible standout threat.",logs/10.jsonl
+10,Albania,96,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/10.jsonl
+10,Albania,97,10,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/10.jsonl
+10,Albania,98,41,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/10.jsonl
+10,Albania,99,46,0,0,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/10.jsonl
+10,Albania,100,62,1,0,pause,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/10.jsonl
+10,Albania,101,76,1,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 14. Injury False, booked False.",logs/10.jsonl
+10,Albania,102,76,1,0,pause,2,[],{},"Post 4 energy 7 to 14. Injury False, booked False.",logs/10.jsonl
+10,Albania,103,77,1,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/10.jsonl
+10,Albania,104,77,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2578, 315]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/10.jsonl
+10,Albania,105,77,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2575, 313]]}","Post 1 energy 7 to 14. Injury False, booked False.",logs/10.jsonl
+10,Albania,106,77,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/10.jsonl
+10,Albania,107,93,2,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/10.jsonl
+11,France,108,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[313, 2571], [2619, 2576], [2573, 2578], [315, 316], [2639, 2592], [2609, 2611]]}","Refresh starters by role, condition and opponent front line",logs/11.jsonl
+11,France,109,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2563, 2562], [2620, 303], [2574, 2579], [2573, 2638], [2582, 2588], [2585, 2590], [2595, 2594]]}","Cover keeper, back four, central and wide midfield and striker",logs/11.jsonl
+11,France,110,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2581"": 1, ""2576"": 3}}",Restore assigned posts after exchanges,logs/11.jsonl
+11,France,111,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 220}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/11.jsonl
+11,France,112,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/11.jsonl
+11,France,113,5,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/11.jsonl
+11,France,114,46,0,2,half_time,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/11.jsonl
+11,France,115,46,0,2,half_time,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/11.jsonl
+11,France,116,46,0,2,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,France,117,46,0,2,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/11.jsonl
+11,France,118,62,0,2,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/11.jsonl
+11,France,119,72,0,2,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/11.jsonl
+11,France,120,76,0,2,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/11.jsonl
+11,France,121,76,0,2,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,France,122,76,0,2,pause,1,[],{},"Post 8 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,France,123,81,0,2,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/11.jsonl
+11,France,124,81,0,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2578, 2579]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,France,125,81,0,2,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/11.jsonl
+11,France,126,92,0,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/11.jsonl
+12,Albania,127,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[301, 312], [2581, 2571], [2572, 2570], [303, 307], [2592, 2590], [2611, 2612], [320, 310]]}","Refresh starters by role, condition and opponent front line",logs/12.jsonl
+12,Albania,128,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2562, 2563], [2638, 303], [2581, 2584], [2588, 2585], [2592, 2591], [2614, 2616]]}","Cover keeper, back four, central and wide midfield and striker",logs/12.jsonl
+12,Albania,129,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""316"": 1}}",Restore assigned posts after exchanges,logs/12.jsonl
+12,Albania,130,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Zone without an eligible standout threat.",logs/12.jsonl
+12,Albania,131,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/12.jsonl
+12,Albania,132,46,0,0,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/12.jsonl
+12,Albania,133,50,0,0,substitution_opportunity,2,[2590],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/12.jsonl
+12,Albania,134,50,0,0,substitution,2,[2590],"{""edit_only"": true, ""substitutions"": [[2590, 2591]]}","Post 7 energy 0 to 14. Injury True, booked False.",logs/12.jsonl
+12,Albania,135,50,0,0,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/12.jsonl
+12,Albania,136,62,0,0,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/12.jsonl
+12,Albania,137,65,0,0,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/12.jsonl
+12,Albania,138,76,1,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Albania,139,76,1,0,pause,1,[],{},"Post 4 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Albania,140,78,1,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/12.jsonl
+12,Albania,141,78,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2579, 2578]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Albania,142,78,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/12.jsonl
+12,Albania,143,94,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/12.jsonl
+13,Romania,144,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2578, 2579], [307, 2584], [309, 2594], [310, 2616]]}","Refresh starters by role, condition and opponent front line",logs/13.jsonl
+13,Romania,145,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 480}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/13.jsonl
+13,Romania,146,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/13.jsonl
+13,Romania,147,6,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/13.jsonl
+13,Romania,148,33,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/13.jsonl
+13,Romania,149,45,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/13.jsonl
+13,Romania,150,46,0,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/13.jsonl
+13,Romania,151,54,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/13.jsonl
+13,Romania,152,62,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 3 to 7. Injury False, booked False.",logs/13.jsonl
+13,Romania,153,62,0,0,pause,5,[],{},"Post 2 energy 3 to 7. Injury False, booked False.",logs/13.jsonl
+13,Romania,154,72,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/13.jsonl
+13,Romania,155,72,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2576, 2575]]}","Post 3 energy 8 to 12. Injury False, booked False.",logs/13.jsonl
+13,Romania,156,72,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 3 to 7. Injury False, booked False.",logs/13.jsonl
+13,Romania,157,72,0,0,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/13.jsonl
+13,Romania,158,76,0,0,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 10. Injury False, booked False.",logs/13.jsonl
+13,Romania,159,76,0,0,pause,3,[],{},"Post 7 energy 7 to 10. Injury False, booked False.",logs/13.jsonl
+13,Romania,160,76,0,0,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/13.jsonl
+13,Romania,161,76,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2591, 2590]]}","Post 7 energy 7 to 10. Injury False, booked False.",logs/13.jsonl
+13,Romania,162,76,0,0,substitution,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/13.jsonl
+13,Romania,163,85,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/13.jsonl
+13,Romania,164,91,0,0,post_match,2,[],"{""post_match_exit"": true}",Close review and complete round,logs/13.jsonl
+14,Germany,165,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[303, 2571], [2594, 309]]}","Refresh starters by role, condition and opponent front line",logs/14.jsonl
+14,Germany,166,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2575"": 3}}",Restore assigned posts after exchanges,logs/14.jsonl
+14,Germany,167,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 239}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/14.jsonl
+14,Germany,168,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/14.jsonl
+14,Germany,169,28,0,0,substitution_opportunity,5,[2590],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/14.jsonl
+14,Germany,170,28,0,0,substitution,5,[2590],"{""edit_only"": true, ""substitutions"": [[2590, 2591]]}","Post 7 energy 0 to 10. Injury True, booked False.",logs/14.jsonl
+14,Germany,171,28,0,0,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/14.jsonl
+14,Germany,172,46,0,1,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/14.jsonl
+14,Germany,173,62,0,2,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/14.jsonl
+14,Germany,174,62,0,2,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,175,62,0,2,pause,4,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,176,62,0,2,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/14.jsonl
+14,Germany,177,62,0,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2579, 2578]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,178,62,0,2,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/14.jsonl
+14,Germany,179,76,0,2,pause,3,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/14.jsonl
+14,Germany,180,76,0,2,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,181,76,0,2,pause,3,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,182,76,0,2,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/14.jsonl
+14,Germany,183,76,0,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2616, 310]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Germany,184,76,0,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2575, 2576]]}","Post 3 energy 8 to 12. Injury False, booked False.",logs/14.jsonl
+14,Germany,185,76,0,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 5 to 9. Injury False, booked False.",logs/14.jsonl
+14,Germany,186,76,0,2,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/14.jsonl
+14,Germany,187,92,0,3,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/14.jsonl
+15,Cyprus,188,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[312, 2563], [303, 2571], [2591, 2590], [309, 2594], [2612, 2616]]}","Refresh starters by role, condition and opponent front line",logs/15.jsonl
+15,Cyprus,189,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""310"": 12}}",Restore assigned posts after exchanges,logs/15.jsonl
+15,Cyprus,190,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}, ""marking"": {""2571"": 0}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/15.jsonl
+15,Cyprus,191,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/15.jsonl
+15,Cyprus,192,46,2,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/15.jsonl
+15,Cyprus,193,48,2,0,substitution_opportunity,5,[2576],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Cyprus,194,48,2,0,substitution,5,[2576],"{""edit_only"": true, ""substitutions"": [[2576, 2575]]}","Post 3 energy 0 to 14. Injury True, booked False.",logs/15.jsonl
+15,Cyprus,195,48,2,0,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/15.jsonl
+15,Cyprus,196,62,2,0,pause,4,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/15.jsonl
+15,Cyprus,197,62,2,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 3 to 6. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,198,62,2,0,pause,4,[],{},"Post 2 energy 3 to 6. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,199,65,2,0,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Cyprus,200,65,2,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 3 to 6. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,201,65,2,0,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/15.jsonl
+15,Cyprus,202,76,2,0,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 14. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,203,76,2,0,pause,3,[],{},"Post 4 energy 7 to 14. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,204,79,2,0,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Cyprus,205,79,2,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2578, 2579]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,206,79,2,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2590, 2591]]}","Post 7 energy 7 to 13. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,207,79,2,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2584, 307]]}","Post 5 energy 7 to 10. Injury False, booked False.",logs/15.jsonl
+15,Cyprus,208,79,2,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/15.jsonl
+15,Cyprus,209,92,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/15.jsonl
+16,Finland,210,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[303, 2571], [2591, 2576], [2594, 2590], [310, 309], [2616, 2612]]}","Refresh starters by role, condition and opponent front line",logs/16.jsonl
+16,Finland,211,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2575"": 13}}",Restore assigned posts after exchanges,logs/16.jsonl
+16,Finland,212,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/16.jsonl
+16,Finland,213,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/16.jsonl
+16,Finland,214,46,0,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/16.jsonl
+16,Finland,215,62,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/16.jsonl
+16,Finland,216,62,0,1,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/16.jsonl
+16,Finland,217,76,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/16.jsonl
+16,Finland,218,76,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Finland,219,76,0,1,pause,5,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Finland,220,76,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/16.jsonl
+16,Finland,221,76,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2579, 2578]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Finland,222,76,0,1,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/16.jsonl
+16,Finland,223,91,0,1,post_match,4,[],"{""post_match_exit"": true}",Close review and complete round,logs/16.jsonl
+17,Hungary,224,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2570, 2579], [309, 2594], [2575, 2616]]}","Refresh starters by role, condition and opponent front line",logs/17.jsonl
+17,Hungary,225,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2579"": 2}}",Restore assigned posts after exchanges,logs/17.jsonl
+17,Hungary,226,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2579"": 279}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/17.jsonl
+17,Hungary,227,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/17.jsonl
+17,Hungary,228,20,0,1,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/17.jsonl
+17,Hungary,229,46,0,2,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/17.jsonl
+17,Hungary,230,46,0,2,half_time,5,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/17.jsonl
+17,Hungary,231,46,0,2,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/17.jsonl
+17,Hungary,232,62,0,2,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/17.jsonl
+17,Hungary,233,76,0,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/17.jsonl
+17,Hungary,234,76,0,2,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 8 to 14. Injury False, booked False.",logs/17.jsonl
+17,Hungary,235,76,0,2,pause,5,[],{},"Post 7 energy 8 to 14. Injury False, booked False.",logs/17.jsonl
+17,Hungary,236,78,0,2,substitution_opportunity,5,[307],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/17.jsonl
+17,Hungary,237,78,0,2,substitution,5,[307],"{""edit_only"": true, ""substitutions"": [[307, 2584]]}","Post 5 energy 0 to 10. Injury True, booked False.",logs/17.jsonl
+17,Hungary,238,78,0,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2590, 2591]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/17.jsonl
+17,Hungary,239,78,0,2,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/17.jsonl
+17,Hungary,240,90,1,2,set_piece,3,[],"{""taker"": null}",Keep game taker,logs/17.jsonl
+17,Hungary,241,93,1,2,post_match,3,[],"{""post_match_exit"": true}",Close review and complete round,logs/17.jsonl
+18,Austria,242,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2563, 312], [316, 2570], [2576, 2575], [2578, 307], [2591, 2590], [2594, 309]]}","Refresh starters by role, condition and opponent front line",logs/18.jsonl
+18,Austria,243,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2584"": 1, ""2575"": 3, ""2579"": 4}}",Restore assigned posts after exchanges,logs/18.jsonl
+18,Austria,244,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Zone without an eligible standout threat.",logs/18.jsonl
+18,Austria,245,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/18.jsonl
+18,Austria,246,46,0,1,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/18.jsonl
+18,Austria,247,62,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/18.jsonl
+18,Austria,248,62,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/18.jsonl
+18,Austria,249,62,0,1,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/18.jsonl
+18,Austria,250,76,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/18.jsonl
+18,Austria,251,76,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Austria,252,76,0,1,pause,5,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Austria,253,79,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/18.jsonl
+18,Austria,254,79,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[309, 2594]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/18.jsonl
+18,Austria,255,79,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Austria,256,79,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2579, 2578]]}","Post 4 energy 8 to 13. Injury False, booked False.",logs/18.jsonl
+18,Austria,257,79,0,1,substitution,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/18.jsonl
+18,Austria,258,92,0,1,post_match,2,[],"{""post_match_exit"": true}",Close review and complete round,logs/18.jsonl
+19,Eire,259,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2584, 2571], [303, 309], [307, 316], [2590, 2591], [2594, 2585]]}","Refresh starters by role, condition and opponent front line",logs/19.jsonl
+19,Eire,260,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2578"": 1, ""309"": 4, ""316"": 5, ""2585"": 8}}",Restore assigned posts after exchanges,logs/19.jsonl
+19,Eire,261,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 151}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/19.jsonl
+19,Eire,262,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/19.jsonl
+19,Eire,263,18,0,1,substitution_opportunity,5,[2616],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/19.jsonl
+19,Eire,264,18,0,1,substitution,5,[2616],"{""edit_only"": true, ""substitutions"": [[2616, 310]]}","Post 13 energy 0 to 10. Injury True, booked False.",logs/19.jsonl
+19,Eire,265,18,0,1,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/19.jsonl
+19,Eire,266,46,0,1,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/19.jsonl
+19,Eire,267,62,0,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/19.jsonl
+19,Eire,268,62,0,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 4 to 7. Injury False, booked False.",logs/19.jsonl
+19,Eire,269,62,0,1,pause,4,[],{},"Post 2 energy 4 to 7. Injury False, booked False.",logs/19.jsonl
+19,Eire,270,68,0,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/19.jsonl
+19,Eire,271,68,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 4 to 7. Injury False, booked False.",logs/19.jsonl
+19,Eire,272,68,0,1,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/19.jsonl
+19,Eire,273,76,0,1,pause,3,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/19.jsonl
+19,Eire,274,76,0,1,pause,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/19.jsonl
+19,Eire,275,92,0,1,post_match,3,[],"{""post_match_exit"": true}",Close review and complete round,logs/19.jsonl
+20,Denmark,276,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[303, 2571], [2575, 2579], [316, 307], [2591, 2590], [2585, 2584]]}","Refresh starters by role, condition and opponent front line",logs/20.jsonl
+20,Denmark,277,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2578"": 3, ""309"": 8, ""2584"": 9, ""310"": 13}}",Restore assigned posts after exchanges,logs/20.jsonl
+20,Denmark,278,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 140, ""2579"": 0}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/20.jsonl
+20,Denmark,279,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/20.jsonl
+20,Denmark,280,10,0,1,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/20.jsonl
+20,Denmark,281,46,0,1,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/20.jsonl
+20,Denmark,282,58,0,1,substitution_opportunity,5,[310],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/20.jsonl
+20,Denmark,283,58,0,1,substitution,5,[310],"{""edit_only"": true, ""substitutions"": [[310, 2616]]}","Post 13 energy 0 to 3. Injury True, booked False.",logs/20.jsonl
+20,Denmark,284,58,0,1,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/20.jsonl
+20,Denmark,285,58,0,1,set_piece,4,[],"{""taker"": null}",Keep game taker,logs/20.jsonl
+20,Denmark,286,62,0,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/20.jsonl
+20,Denmark,287,62,0,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 3 to 6. Injury False, booked False.",logs/20.jsonl
+20,Denmark,288,62,0,1,pause,4,[],{},"Post 2 energy 3 to 6. Injury False, booked False.",logs/20.jsonl
+20,Denmark,289,67,0,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/20.jsonl
+20,Denmark,290,67,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 303]]}","Post 2 energy 3 to 6. Injury False, booked False.",logs/20.jsonl
+20,Denmark,291,67,0,1,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/20.jsonl
+20,Denmark,292,76,0,1,pause,3,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/20.jsonl
+20,Denmark,293,76,0,1,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Denmark,294,76,0,1,pause,3,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Denmark,295,77,0,1,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/20.jsonl
+20,Denmark,296,77,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[309, 2594]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Denmark,297,77,0,1,substitution,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/20.jsonl
+20,Denmark,298,93,0,1,post_match,2,[],"{""post_match_exit"": true}",Close review and complete round,logs/20.jsonl
+21,England,299,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[303, 2571], [2579, 2575]]}","Refresh starters by role, condition and opponent front line",logs/21.jsonl
+21,England,300,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""307"": 1, ""2578"": 4, ""2584"": 5}}",Restore assigned posts after exchanges,logs/21.jsonl
+21,England,301,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2571"": 179}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/21.jsonl
+21,England,302,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/21.jsonl
+21,England,303,28,0,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/21.jsonl
+21,England,304,46,0,3,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/21.jsonl
+21,England,305,46,0,3,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/21.jsonl
+21,England,306,62,0,3,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/21.jsonl
+21,England,307,65,0,3,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/21.jsonl
+21,England,308,76,1,3,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/21.jsonl
+21,England,309,76,1,3,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 14. Injury False, booked False.",logs/21.jsonl
+21,England,310,76,1,3,pause,5,[],{},"Post 7 energy 7 to 14. Injury False, booked False.",logs/21.jsonl
+21,England,311,82,1,3,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/21.jsonl
+21,England,312,82,1,3,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2590, 2591]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/21.jsonl
+21,England,313,82,1,3,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2594, 309]]}","Post 8 energy 7 to 11. Injury False, booked False.",logs/21.jsonl
+21,England,314,82,1,3,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2584, 316]]}","Post 5 energy 3 to 7. Injury False, booked False.",logs/21.jsonl
+21,England,315,82,1,3,substitution,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/21.jsonl
+21,England,316,94,1,3,post_match,2,[],"{""post_match_exit"": true}",Close review and complete round,logs/21.jsonl
+22,Malta,317,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[307, 2576], [2575, 2579], [2578, 2595], [309, 318], [3042, 2609], [2616, 320]]}","Refresh starters by role, condition and opponent front line",logs/22.jsonl
+22,Malta,318,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2563, 301], [303, 2620], [2575, 2621], [2584, 2580], [2590, 2588], [2585, 2639], [2594, 2593], [310, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/22.jsonl
+22,Malta,319,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/22.jsonl
+22,Malta,320,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/22.jsonl
+22,Malta,321,33,0,0,substitution_opportunity,5,[320],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/22.jsonl
+22,Malta,322,33,0,0,substitution,5,[320],"{""edit_only"": true, ""substitutions"": [[320, 2614]]}","Post 13 energy 0 to 12. Injury True, booked False.",logs/22.jsonl
+22,Malta,323,33,0,0,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/22.jsonl
+22,Malta,324,43,0,0,set_piece,4,[],"{""taker"": null}",Keep game taker,logs/22.jsonl
+22,Malta,325,46,0,0,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/22.jsonl
+22,Malta,326,51,0,0,set_piece,4,[],"{""taker"": null}",Keep game taker,logs/22.jsonl
+22,Malta,327,62,0,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,328,62,0,0,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,329,69,0,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/22.jsonl
+22,Malta,330,69,0,1,substitution,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/22.jsonl
+22,Malta,331,69,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2571, 2620]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,332,69,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2591, 2639]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,333,69,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2579, 2580]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,334,69,0,1,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/22.jsonl
+22,Malta,335,71,0,1,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/22.jsonl
+22,Malta,336,76,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/22.jsonl
+22,Malta,337,76,0,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,338,76,0,1,pause,1,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,339,76,0,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/22.jsonl
+22,Malta,340,76,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2595, 2593]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Malta,341,76,0,1,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/22.jsonl
+22,Malta,342,92,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/22.jsonl
+23,Turkey,343,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2620, 2571], [2639, 2584], [318, 2592], [2614, 2616]]}","Refresh starters by role, condition and opponent front line",logs/23.jsonl
+23,Turkey,344,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[307, 2572], [2620, 2622], [2579, 2582], [2595, 2587]]}","Cover keeper, back four, central and wide midfield and striker",logs/23.jsonl
+23,Turkey,345,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""316"": 1}}",Restore assigned posts after exchanges,logs/23.jsonl
+23,Turkey,346,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/23.jsonl
+23,Turkey,347,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/23.jsonl
+23,Turkey,348,31,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/23.jsonl
+23,Turkey,349,46,0,0,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2576, 2621]]}","Post 3 energy 6 to 14. Injury False, booked False.",logs/23.jsonl
+23,Turkey,350,46,0,0,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/23.jsonl
+23,Turkey,351,62,0,0,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/23.jsonl
+23,Turkey,352,76,0,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 14. Injury False, booked False.",logs/23.jsonl
+23,Turkey,353,76,0,0,pause,1,[],{},"Post 7 energy 7 to 14. Injury False, booked False.",logs/23.jsonl
+23,Turkey,354,77,0,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/23.jsonl
+23,Turkey,355,77,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2592, 2591]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/23.jsonl
+23,Turkey,356,77,0,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/23.jsonl
+23,Turkey,357,92,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/23.jsonl
+24,Greece,358,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[316, 314], [2570, 2576], [2621, 307], [2584, 2592], [2591, 318], [2616, 320]]}","Refresh starters by role, condition and opponent front line",logs/24.jsonl
+24,Greece,359,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2572, 2575], [2622, 315], [2582, 316], [2584, 2591], [2588, 309], [2616, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/24.jsonl
+24,Greece,360,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""307"": 5}}",Restore assigned posts after exchanges,logs/24.jsonl
+24,Greece,361,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/24.jsonl
+24,Greece,362,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/24.jsonl
+24,Greece,363,46,0,1,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[307, 316]]}","Post 5 energy 10 to 12. Injury False, booked True.",logs/24.jsonl
+24,Greece,364,46,0,1,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/24.jsonl
+24,Greece,365,62,0,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/24.jsonl
+24,Greece,366,62,0,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,367,62,0,1,pause,4,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,368,67,0,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/24.jsonl
+24,Greece,369,67,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[320, 2614]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,370,67,0,1,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/24.jsonl
+24,Greece,371,76,0,1,pause,3,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/24.jsonl
+24,Greece,372,76,0,1,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,373,76,0,1,pause,3,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,374,78,0,1,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/24.jsonl
+24,Greece,375,78,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2593, 309]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,376,78,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2592, 2591]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,377,78,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2576, 2575]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,Greece,378,78,0,1,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/24.jsonl
+24,Greece,379,92,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/24.jsonl
+25,Wales,380,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[316, 307], [2575, 2576], [2591, 2579], [318, 2582], [2614, 2639], [2580, 320]]}","Refresh starters by role, condition and opponent front line",logs/25.jsonl
+25,Wales,381,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[316, 2572], [2570, 2621], [2575, 2638], [2580, 2585], [2587, 2624], [2592, 2640], [2593, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/25.jsonl
+25,Wales,382,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""307"": 1}}",Restore assigned posts after exchanges,logs/25.jsonl
+25,Wales,383,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 619}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/25.jsonl
+25,Wales,384,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/25.jsonl
+25,Wales,385,44,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/25.jsonl
+25,Wales,386,46,0,0,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/25.jsonl
+25,Wales,387,62,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 8 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,388,62,0,0,pause,5,[],{},"Post 7 energy 8 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,389,75,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/25.jsonl
+25,Wales,390,75,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2639, 2624]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,391,75,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2582, 2638]]}","Post 5 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,392,75,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2576, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,393,75,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[320, 2614]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,394,75,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2579, 315]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/25.jsonl
+25,Wales,395,75,0,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/25.jsonl
+25,Wales,396,76,0,0,pause,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/25.jsonl
+25,Wales,397,91,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/25.jsonl
+26,France,398,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[312, 2562], [2638, 2582], [2624, 2592], [309, 2640], [2614, 2616]]}","Refresh starters by role, condition and opponent front line",logs/26.jsonl
+26,France,399,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2638, 2569], [2572, 2583], [2639, 2590], [309, 2633], [320, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/26.jsonl
+26,France,400,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 220}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/26.jsonl
+26,France,401,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/26.jsonl
+26,France,402,33,1,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/26.jsonl
+26,France,403,46,1,0,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2640, 2633]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/26.jsonl
+26,France,404,46,1,0,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/26.jsonl
+26,France,405,62,1,0,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/26.jsonl
+26,France,406,68,1,0,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/26.jsonl
+26,France,407,76,1,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 6 to 14. Injury False, booked False.",logs/26.jsonl
+26,France,408,76,1,0,pause,1,[],{},"Post 2 energy 6 to 14. Injury False, booked False.",logs/26.jsonl
+26,France,409,76,1,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/26.jsonl
+26,France,410,76,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[314, 2569]]}","Post 2 energy 6 to 14. Injury False, booked False.",logs/26.jsonl
+26,France,411,76,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/26.jsonl
+26,France,412,79,1,0,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/26.jsonl
+26,France,413,91,1,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/26.jsonl
+27,Cyprus,414,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2562, 312], [307, 316], [2569, 2570], [2621, 2576], [2582, 2584], [2633, 2595]]}","Refresh starters by role, condition and opponent front line",logs/27.jsonl
+27,Cyprus,415,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[301, 2562], [314, 2620], [2621, 2575], [2579, 2580], [2583, 2638], [2590, 2588], [2640, 2591], [2585, 309], [2614, 319]]}","Cover keeper, back four, central and wide midfield and striker",logs/27.jsonl
+27,Cyprus,416,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/27.jsonl
+27,Cyprus,417,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/27.jsonl
+27,Cyprus,418,11,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/27.jsonl
+27,Cyprus,419,24,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/27.jsonl
+27,Cyprus,420,46,0,0,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[2576, 2575]]}","Post 3 energy 7 to 12. Injury False, booked False.",logs/27.jsonl
+27,Cyprus,421,46,0,0,half_time,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/27.jsonl
+27,Cyprus,422,62,0,0,pause,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/27.jsonl
+27,Cyprus,423,75,1,0,substitution_opportunity,4,[315],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/27.jsonl
+27,Cyprus,424,75,1,0,substitution,4,[315],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/27.jsonl
+27,Cyprus,425,75,1,0,substitution,4,[315],"{""edit_only"": true, ""substitutions"": [[315, 2580]]}","Post 4 energy 0 to 14. Injury True, booked False.",logs/27.jsonl
+27,Cyprus,426,75,1,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2595, 309]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Cyprus,427,75,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2592, 2591]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Cyprus,428,75,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2584, 2638]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Cyprus,429,75,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/27.jsonl
+27,Cyprus,430,76,1,0,pause,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/27.jsonl
+27,Cyprus,431,79,1,0,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/27.jsonl
+27,Cyprus,432,90,1,0,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/27.jsonl
+27,Cyprus,433,93,1,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/27.jsonl
+28,Bulgaria,434,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2638, 2572], [2571, 314], [2570, 2576], [2575, 2584], [309, 2595], [2616, 320]]}","Refresh starters by role, condition and opponent front line",logs/28.jsonl
+28,Bulgaria,435,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2570, 2621], [2575, 307], [2592, 2853], [309, 2640], [319, 310]]}","Cover keeper, back four, central and wide midfield and striker",logs/28.jsonl
+28,Bulgaria,436,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2572"": 79}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/28.jsonl
+28,Bulgaria,437,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/28.jsonl
+28,Bulgaria,438,30,0,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/28.jsonl
+28,Bulgaria,439,46,0,1,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/28.jsonl
+28,Bulgaria,440,62,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/28.jsonl
+28,Bulgaria,441,62,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/28.jsonl
+28,Bulgaria,442,62,0,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,443,62,0,1,pause,2,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,444,63,0,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/28.jsonl
+28,Bulgaria,445,63,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2576, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,446,63,0,1,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/28.jsonl
+28,Bulgaria,447,76,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/28.jsonl
+28,Bulgaria,448,76,0,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,449,76,0,1,pause,1,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,450,78,0,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/28.jsonl
+28,Bulgaria,451,78,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[320, 310]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Bulgaria,452,78,0,1,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/28.jsonl
+28,Bulgaria,453,91,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/28.jsonl
+29,France,454,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[312, 2562], [2621, 2576], [2584, 307], [2591, 2592], [2595, 2640], [2609, 2611], [2966, 320]]}","Refresh starters by role, condition and opponent front line",logs/29.jsonl
+29,France,455,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[312, 301], [2621, 2574], [2584, 2582], [2588, 2587], [2853, 2639], [2595, 309], [2966, 2614]]}","Cover keeper, back four, central and wide midfield and striker",logs/29.jsonl
+29,France,456,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""307"": 5}}",Restore assigned posts after exchanges,logs/29.jsonl
+29,France,457,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 220}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/29.jsonl
+29,France,458,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/29.jsonl
+29,France,459,30,0,1,substitution_opportunity,2,[2576],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/29.jsonl
+29,France,460,30,0,1,substitution,2,[2576],"{""edit_only"": true, ""substitutions"": [[2576, 2574]]}","Post 3 energy 0 to 14. Injury True, booked False.",logs/29.jsonl
+29,France,461,30,0,1,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/29.jsonl
+29,France,462,46,0,2,half_time,1,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/29.jsonl
+29,France,463,46,0,2,half_time,1,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/29.jsonl
+29,France,464,46,0,2,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/29.jsonl
+29,France,465,62,0,2,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/29.jsonl
+29,France,466,76,0,3,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/29.jsonl
+29,France,467,76,0,3,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 8 to 14. Injury False, booked True.",logs/29.jsonl
+29,France,468,76,0,3,pause,1,[],{},"Post 5 energy 8 to 14. Injury False, booked True.",logs/29.jsonl
+29,France,469,76,0,3,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/29.jsonl
+29,France,470,76,0,3,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[307, 2582]]}","Post 5 energy 8 to 14. Injury False, booked True.",logs/29.jsonl
+29,France,471,76,0,3,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/29.jsonl
+29,France,472,93,0,3,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/29.jsonl
+30,Turkey,473,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2562, 312], [316, 2571], [314, 2579], [2580, 2584], [2592, 2591], [2640, 2595], [2611, 3042], [320, 2614]]}","Refresh starters by role, condition and opponent front line",logs/30.jsonl
+30,Turkey,474,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2576, 2575], [307, 2638], [2587, 2585], [2639, 2853], [309, 2588], [320, 2616]]}","Cover keeper, back four, central and wide midfield and striker",logs/30.jsonl
+30,Turkey,475,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2582"": 1}}",Restore assigned posts after exchanges,logs/30.jsonl
+30,Turkey,476,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/30.jsonl
+30,Turkey,477,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/30.jsonl
+30,Turkey,478,28,1,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/30.jsonl
+30,Turkey,479,46,1,0,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/30.jsonl
+30,Turkey,480,62,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/30.jsonl
+30,Turkey,481,62,1,0,pause,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/30.jsonl
+30,Turkey,482,76,1,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/30.jsonl
+30,Turkey,483,76,1,0,pause,2,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/30.jsonl
+30,Turkey,484,83,1,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/30.jsonl
+30,Turkey,485,83,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2614, 2616]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/30.jsonl
+30,Turkey,486,83,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2591, 2853]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/30.jsonl
+30,Turkey,487,83,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/30.jsonl
+30,Turkey,488,96,2,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/30.jsonl
+31,Bulgaria,489,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2582, 307], [2571, 314], [2589, 2576], [2853, 2592], [2595, 2640], [3042, 2609], [2616, 320]]}","Refresh starters by role, condition and opponent front line",logs/31.jsonl
+31,Bulgaria,490,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[301, 2561], [2638, 2570], [2620, 2589], [2575, 2580], [315, 2582], [2588, 2587], [2591, 2853], [2585, 309], [2614, 2616]]}","Cover keeper, back four, central and wide midfield and striker",logs/31.jsonl
+31,Bulgaria,491,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""307"": 1}}",Restore assigned posts after exchanges,logs/31.jsonl
+31,Bulgaria,492,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2572"": 80}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Best central marker tracks strongest finisher.",logs/31.jsonl
+31,Bulgaria,493,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/31.jsonl
+31,Bulgaria,494,46,2,0,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/31.jsonl
+31,Bulgaria,495,53,2,0,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/31.jsonl
+31,Bulgaria,496,62,2,0,pause,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/31.jsonl
+31,Bulgaria,497,76,2,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Bulgaria,498,76,2,0,pause,2,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Bulgaria,499,77,2,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/31.jsonl
+31,Bulgaria,500,77,2,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2640, 309]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Bulgaria,501,77,2,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2592, 2853]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Bulgaria,502,77,2,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/31.jsonl
+31,Bulgaria,503,95,2,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/31.jsonl
+32,Argentina,504,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[307, 2582], [2584, 2640], [309, 2616]]}","Refresh starters by role, condition and opponent front line",logs/32.jsonl
+32,Argentina,505,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2582"": 5, ""320"": 9}}",Restore assigned posts after exchanges,logs/32.jsonl
+32,Argentina,506,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 671}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/32.jsonl
+32,Argentina,507,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/32.jsonl
+32,Argentina,508,46,0,1,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/32.jsonl
+32,Argentina,509,62,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/32.jsonl
+32,Argentina,510,62,0,1,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/32.jsonl
+32,Argentina,511,76,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/32.jsonl
+32,Argentina,512,76,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/32.jsonl
+32,Argentina,513,76,0,1,pause,5,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/32.jsonl
+32,Argentina,514,80,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/32.jsonl
+32,Argentina,515,80,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2572, 2570]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/32.jsonl
+32,Argentina,516,80,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2640, 309]]}","Post 8 energy 7 to 12. Injury False, booked False.",logs/32.jsonl
+32,Argentina,517,80,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2579, 2580]]}","Post 4 energy 7 to 12. Injury False, booked False.",logs/32.jsonl
+32,Argentina,518,80,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2853, 2592]]}","Post 7 energy 7 to 11. Injury False, booked False.",logs/32.jsonl
+32,Argentina,519,80,0,1,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/32.jsonl
+32,Argentina,520,92,0,2,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/32.jsonl
+33,Cameroon,521,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2570, 2584], [2576, 2640], [2582, 2853], [309, 2587]]}","Refresh starters by role, condition and opponent front line",logs/33.jsonl
+33,Cameroon,522,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2580"": 2, ""2584"": 3, ""2640"": 4, ""2853"": 5, ""320"": 8, ""2587"": 9}}",Restore assigned posts after exchanges,logs/33.jsonl
+33,Cameroon,523,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 1359}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/33.jsonl
+33,Cameroon,524,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/33.jsonl
+33,Cameroon,525,34,0,0,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/33.jsonl
+33,Cameroon,526,46,0,1,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/33.jsonl
+33,Cameroon,527,62,1,1,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/33.jsonl
+33,Cameroon,528,62,1,1,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/33.jsonl
+33,Cameroon,529,74,1,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/33.jsonl
+33,Cameroon,530,76,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/33.jsonl
+33,Cameroon,531,76,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/33.jsonl
+33,Cameroon,532,76,1,2,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/33.jsonl
+33,Cameroon,533,87,1,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/33.jsonl
+33,Cameroon,534,87,1,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/33.jsonl
+33,Cameroon,535,93,1,2,post_match,5,[],"{""post_match_exit"": true}",Close review and complete round,logs/33.jsonl
+34,Uruguay,536,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[312, 2561], [2853, 307], [2587, 2572], [2609, 2582]]}","Refresh starters by role, condition and opponent front line",logs/34.jsonl
+34,Uruguay,537,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2580"": 4, ""2640"": 8, ""320"": 12}}",Restore assigned posts after exchanges,logs/34.jsonl
+34,Uruguay,538,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2572"": 0, ""314"": 1251}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/34.jsonl
+34,Uruguay,539,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/34.jsonl
+34,Uruguay,540,32,0,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/34.jsonl
+34,Uruguay,541,46,0,2,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/34.jsonl
+34,Uruguay,542,46,0,2,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/34.jsonl
+34,Uruguay,543,56,0,2,set_piece,5,[],"{""taker"": null}",Keep game taker,logs/34.jsonl
+34,Uruguay,544,62,1,2,pause,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/34.jsonl
+34,Uruguay,545,76,2,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/34.jsonl
+34,Uruguay,546,76,2,2,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Uruguay,547,76,2,2,pause,5,[],{},"Post 4 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Uruguay,548,80,2,2,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/34.jsonl
+34,Uruguay,549,80,2,2,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2580, 2579]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Uruguay,550,80,2,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2640, 309]]}","Post 8 energy 7 to 13. Injury False, booked False.",logs/34.jsonl
+34,Uruguay,551,80,2,2,substitution,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/34.jsonl
+34,Uruguay,552,92,2,2,post_match,3,[],"{""post_match_exit"": true}",Close review and complete round,logs/34.jsonl
+35,Qatar,553,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[314, 2570], [2584, 2589], [2579, 2580], [2592, 2853], [309, 2640], [2616, 2609]]}","Refresh starters by role, condition and opponent front line",logs/35.jsonl
+35,Qatar,554,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2853"": 7, ""320"": 13}}",Restore assigned posts after exchanges,logs/35.jsonl
+35,Qatar,555,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Keep ball against a thinner defence. Zone without an eligible standout threat.",logs/35.jsonl
+35,Qatar,556,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/35.jsonl
+35,Qatar,557,36,0,1,substitution_opportunity,5,[2572],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/35.jsonl
+35,Qatar,558,36,0,1,substitution,5,[2572],"{""edit_only"": true, ""substitutions"": [[2572, 314]]}","Post 2 energy 0 to 8. Injury True, booked False.",logs/35.jsonl
+35,Qatar,559,36,0,1,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/35.jsonl
+35,Qatar,560,46,1,1,half_time,4,[],"{""edit_only"": true, ""substitutions"": [[2589, 2576]]}","Post 3 energy 3 to 6. Injury False, booked False.",logs/35.jsonl
+35,Qatar,561,46,1,1,half_time,3,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/35.jsonl
+35,Qatar,562,48,1,1,substitution_opportunity,3,[320],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/35.jsonl
+35,Qatar,563,48,1,1,substitution,3,[320],"{""edit_only"": true, ""substitutions"": [[320, 2616]]}","Post 13 energy 0 to 14. Injury True, booked False.",logs/35.jsonl
+35,Qatar,564,48,1,1,substitution,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/35.jsonl
+35,Qatar,565,62,2,2,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 11. Injury False, booked False.",logs/35.jsonl
+35,Qatar,566,62,2,2,pause,2,[],{},"Post 4 energy 8 to 11. Injury False, booked False.",logs/35.jsonl
+35,Qatar,567,63,2,2,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/35.jsonl
+35,Qatar,568,63,2,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2580, 2579]]}","Post 4 energy 8 to 11. Injury False, booked False.",logs/35.jsonl
+35,Qatar,569,63,2,2,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/35.jsonl
+35,Qatar,570,76,2,2,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/35.jsonl
+35,Qatar,571,86,2,2,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/35.jsonl
+35,Qatar,572,97,2,2,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/35.jsonl
+36,Yugoslavia,573,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2561, 312], [2576, 2589]]}","Refresh starters by role, condition and opponent front line",logs/36.jsonl
+36,Yugoslavia,574,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 631}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/36.jsonl
+36,Yugoslavia,575,0,0,0,pre_match,5,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/36.jsonl
+36,Yugoslavia,576,46,0,2,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/36.jsonl
+36,Yugoslavia,577,46,0,2,half_time,5,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/36.jsonl
+36,Yugoslavia,578,62,0,3,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 9 to 10. Injury False, booked True.",logs/36.jsonl
+36,Yugoslavia,579,62,0,3,pause,5,[],{},"Post 13 energy 9 to 10. Injury False, booked True.",logs/36.jsonl
+36,Yugoslavia,580,64,0,4,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/36.jsonl
+36,Yugoslavia,581,64,0,4,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2616, 320]]}","Post 13 energy 9 to 10. Injury False, booked True.",logs/36.jsonl
+36,Yugoslavia,582,64,0,4,substitution,4,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/36.jsonl
+36,Yugoslavia,583,76,1,4,pause,4,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/36.jsonl
+36,Yugoslavia,584,76,1,4,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,585,76,1,4,pause,4,[],{},"Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,586,79,1,5,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/36.jsonl
+36,Yugoslavia,587,79,1,5,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2579, 2580]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,588,79,1,5,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2853, 2592]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,589,79,1,5,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2640, 309]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,590,79,1,5,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2570, 2572]]}","Post 2 energy 7 to 11. Injury False, booked False.",logs/36.jsonl
+36,Yugoslavia,591,79,1,5,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/36.jsonl
+36,Yugoslavia,592,92,1,5,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/36.jsonl
+37,Brazil,593,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2582, 2579], [2592, 2853], [309, 2640]]}","Refresh starters by role, condition and opponent front line",logs/37.jsonl
+37,Brazil,594,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""314"": 1, ""2580"": 2, ""307"": 5}}",Restore assigned posts after exchanges,logs/37.jsonl
+37,Brazil,595,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2579"": 0, ""2580"": 760}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/37.jsonl
+37,Brazil,596,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/37.jsonl
+37,Brazil,597,46,0,0,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[320, 2616]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Brazil,598,46,0,0,half_time,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/37.jsonl
+37,Brazil,599,62,0,0,pause,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/37.jsonl
+37,Brazil,600,76,1,0,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/37.jsonl
+37,Brazil,601,76,1,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Brazil,602,76,1,0,pause,1,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Brazil,603,77,1,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/37.jsonl
+37,Brazil,604,77,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2640, 309]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Brazil,605,77,1,0,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/37.jsonl
+37,Brazil,606,88,1,0,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/37.jsonl
+37,Brazil,607,95,1,0,post_match,0,[2616],"{""post_match_exit"": true}",Close review and complete round,logs/37.jsonl
+38,Israel,608,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2579, 2640], [309, 320], [2616, 2587]]}","Refresh starters by role, condition and opponent front line",logs/38.jsonl
+38,Israel,609,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""314"": 2, ""2580"": 4, ""320"": 9, ""2587"": 13}}",Restore assigned posts after exchanges,logs/38.jsonl
+38,Israel,610,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Zone without an eligible standout threat.",logs/38.jsonl
+38,Israel,611,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/38.jsonl
+38,Israel,612,46,0,1,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,613,62,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/38.jsonl
+38,Israel,614,62,0,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 9 to 10. Injury False, booked True.",logs/38.jsonl
+38,Israel,615,62,0,1,pause,2,[],{},"Post 3 energy 9 to 10. Injury False, booked True.",logs/38.jsonl
+38,Israel,616,62,0,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,617,62,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2576]]}","Post 3 energy 9 to 10. Injury False, booked True.",logs/38.jsonl
+38,Israel,618,62,0,1,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,619,66,0,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,620,66,0,1,substitution,1,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,621,66,0,1,set_piece,1,[2609],"{""taker"": null}",Keep game taker,logs/38.jsonl
+38,Israel,622,67,1,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,623,67,1,1,substitution,1,[2609],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/38.jsonl
+38,Israel,624,67,1,1,substitution,1,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,625,69,1,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,626,69,1,1,substitution,1,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,627,72,1,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,628,72,1,1,substitution,1,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,629,73,1,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,630,73,1,1,substitution,1,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,631,76,1,1,pause,1,[2609],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Israel,632,77,1,1,substitution_opportunity,1,[2609],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Israel,633,77,1,1,substitution,1,[2609],"{""edit_only"": true, ""substitutions"": [[2580, 2579]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Israel,634,77,1,1,substitution,0,[2609],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/38.jsonl
+38,Israel,635,95,1,1,post_match,0,"[2609, 320]","{""post_match_exit"": true}",Close review and complete round,logs/38.jsonl
+39,Germany,636,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2576, 2589], [320, 2584], [2609, 2616]]}","Refresh starters by role, condition and opponent front line",logs/39.jsonl
+39,Germany,637,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""307"": 1, ""2584"": 5, ""2616"": 12}}",Restore assigned posts after exchanges,logs/39.jsonl
+39,Germany,638,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 239}}","Compact half pitch, safe line, short passes. Quick against four or more backs. Best central marker tracks strongest finisher.",logs/39.jsonl
+39,Germany,639,0,0,0,pre_match,2,[],{},"XI, posts and team tactics verified. Keep game captain.",logs/39.jsonl
+39,Germany,640,12,0,1,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/39.jsonl
+39,Germany,641,26,0,1,set_piece,2,[],"{""taker"": null}",Keep game taker,logs/39.jsonl
+39,Germany,642,46,1,2,half_time,2,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/39.jsonl
+39,Germany,643,62,1,2,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/39.jsonl
+39,Germany,644,62,1,2,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 9 to 10. Injury False, booked True.",logs/39.jsonl
+39,Germany,645,62,1,2,pause,2,[],{},"Post 3 energy 9 to 10. Injury False, booked True.",logs/39.jsonl
+39,Germany,646,62,1,2,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/39.jsonl
+39,Germany,647,62,1,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2576]]}","Post 3 energy 9 to 10. Injury False, booked True.",logs/39.jsonl
+39,Germany,648,62,1,2,substitution,1,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/39.jsonl
+39,Germany,649,69,1,2,set_piece,1,[],"{""taker"": null}",Keep game taker,logs/39.jsonl
+39,Germany,650,76,1,2,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/39.jsonl
+39,Germany,651,76,1,2,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 14. Injury False, booked False.",logs/39.jsonl
+39,Germany,652,76,1,2,pause,1,[],{},"Post 4 energy 7 to 14. Injury False, booked False.",logs/39.jsonl
+39,Germany,653,77,1,2,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/39.jsonl
+39,Germany,654,77,1,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2579, 2580]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/39.jsonl
+39,Germany,655,77,1,2,substitution,0,[],{},Hold. No qualifying like-for-like upgrade or budget reserved.,logs/39.jsonl
+39,Germany,656,78,1,2,set_piece,0,[],"{""taker"": null}",Keep game taker,logs/39.jsonl
+39,Germany,657,91,1,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/39.jsonl

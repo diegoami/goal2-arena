@@ -1,0 +1,43 @@
+{"check": "assistant on separate original desk", "response": {"allowed": true, "refusal": null, "country": 16, "manager": 1, "changed": true, "recruited": [2569, 2571, 2573, 2580, 2581, 2592, 2563, 2579, 2638, 2593, 2599, 2601]}}
+{"check": "desk toggle passing length", "revision": 1, "changed": true}
+{"check": "22 after save and reload", "capacity": 22, "extra": [2576, 2612]}
+{"check": "accepted", "minute": 0, "context": "pre_match", "bench": 11, "latch_before": false, "answer": {"edit_only": true, "own_tactics": {"310": {"1": true}}}}
+{"check": "accepted", "minute": 0, "context": "pre_match", "bench": 11, "latch_before": false, "answer": {"edit_only": true, "own_tactics": {"310": {"1": null}}}}
+{"check": "leadership cells", "choices": {"301": 10, "302": 12, "303": 0, "304": 14, "305": 10, "306": 8, "307": 14, "308": 12, "309": 10, "310": 6, "311": 12}}
+{"check": "accepted", "minute": 0, "context": "pre_match", "bench": 11, "latch_before": false, "answer": {"captain": 304}}
+{"check": "premature exchange refused", "message": "Send only a request or cancel at this pause."}
+{"check": "accepted", "minute": 10, "context": "pause", "bench": 11, "latch_before": false, "answer": {"edit_only": true, "request_substitution": true}}
+{"check": "accepted", "minute": 10, "context": "pause", "bench": 11, "latch_before": true, "answer": {"edit_only": true, "request_substitution": false}}
+{"check": "accepted", "minute": 10, "context": "pause", "bench": 11, "latch_before": false, "answer": {"edit_only": true, "request_substitution": true}}
+{"check": "accepted", "minute": 10, "context": "pause", "bench": 11, "latch_before": true, "answer": {}}
+{"check": "accepted", "minute": 12, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 13, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 14, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 15, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 17, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 20, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 23, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 23, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 30, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 32, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "offered takers by shooting", "choices": {"301": 4, "302": 4, "303": 11, "304": 10, "305": 12, "306": 14, "307": 12, "308": 10, "309": 15, "310": 19, "311": 15}}
+{"check": "accepted", "minute": 32, "context": "set_piece", "bench": 11, "latch_before": true, "answer": {"taker": 310}}
+{"check": "accepted", "minute": 34, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 44, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 46, "context": "half_time", "bench": 11, "latch_before": true, "answer": {}}
+{"check": "accepted", "minute": 46, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 53, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 56, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 56, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 58, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 66, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 68, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 71, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 71, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 75, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 80, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 84, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 89, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 91, "context": "substitution_opportunity", "bench": 11, "latch_before": true, "answer": {"opportunity": "timeout"}}
+{"check": "accepted", "minute": 92, "context": "post_match", "bench": 11, "latch_before": true, "answer": {"post_match_exit": true}}
+{"check": "isolated fixture finished without publishing", "substitutions": [{"team": 0, "off": 590, "on": 599, "off_name": "Kiryakov", "on_name": "Lyuty", "minute": 58}, {"team": 0, "off": 595, "on": 585, "off_name": "Ledyakhov", "on_name": "Shalimov", "minute": 68}, {"team": 0, "off": 593, "on": 582, "off_name": "Ivanov", "on_name": "Tsveiba", "minute": 71}, {"team": 0, "off": 598, "on": 587, "off_name": "Korneyev", "on_name": "Mik'chenko", "minute": 80}]}

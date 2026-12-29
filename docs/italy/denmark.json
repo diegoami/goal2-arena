@@ -1,0 +1,85 @@
+{
+  "before": {
+    "squad": [
+      312,
+      2578,
+      303,
+      2570,
+      2575,
+      309,
+      316,
+      2591,
+      2585,
+      2612,
+      310,
+      2563,
+      2584,
+      2571,
+      2576,
+      2579,
+      307,
+      2590,
+      2594,
+      2616
+    ],
+    "in_pool": {
+      "320": true,
+      "2616": false
+    },
+    "posts": {
+      "320": [
+        13,
+        13
+      ],
+      "2616": [
+        13,
+        13
+      ]
+    },
+    "revision": 0,
+    "hash": "ddab540bcd79a84ff5bfc03c97e802de6e169f0812692700d485577631f32ea7",
+    "fixture": "DeskFixture(index=1252, opponent=DeskCountry(country=7, name='Denmark', continent='Europe', world_rank=29, continent_rank=1), text='friendly home')"
+  },
+  "after": {
+    "squad": [
+      312,
+      2578,
+      303,
+      2570,
+      2575,
+      309,
+      316,
+      2591,
+      2585,
+      2612,
+      310,
+      2563,
+      2584,
+      2571,
+      2576,
+      2579,
+      307,
+      2590,
+      2594,
+      320
+    ],
+    "in_pool": {
+      "320": false,
+      "2616": true
+    },
+    "posts": {
+      "320": [
+        13,
+        13
+      ],
+      "2616": [
+        13,
+        13
+      ]
+    },
+    "revision": 1,
+    "hash": "7215afd5a93f285db4c57b34b2e326bc572a99f05e2af0fd072912fd73be91fb",
+    "fixture": "DeskFixture(index=1252, opponent=DeskCountry(country=7, name='Denmark', continent='Europe', world_rank=29, continent_rank=1), text='friendly home')"
+  },
+  "refusal": null
+}
