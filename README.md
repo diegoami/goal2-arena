@@ -33,6 +33,19 @@ The `formation` field assigns the current eleven to eleven position codes. It ru
 | Midfield | 5 defensive, 6 central, 7 left, 8 right, 9 attacking |
 | Attack | 10 left winger, 11 right winger, 12 centre-forward, 13 striker |
 
+## Test Italy's 4-4-2 defensive settings and player pool
+
+`italy-442-defence.json` crosses half/full pitch, sag back/stand ground, and play safe/offside trap. It repeats all eight combinations for the in-game assistant's squad selection and for the arena's natural-position pool selection. Both use the same wide short-passing 4-4-2.
+
+```sh
+pypy3.11 arena.py --goal-dat /path/to/GOAL.DAT --library /path/to/libgoal2_kit.so \
+  --profiles italy-442-defence.json --matches 1 --jobs 3 --out results-442-defence.json
+```
+
+The `natural-pool` selector includes the available squad, bench, and pool. Each player must match the club position and the game's flank-footedness check. Within each position the selector ranks goalkeepers by keeping and kicking and outfielders by the sum of their non-keeping skill ratings. It breaks ties by energy and then player ID. The report lists each pool promotion and verifies that the chosen XI started in their natural positions. This is one selection policy to compare with the game's assistant. Both lineups are evaluated with the same fixture starts.
+
+For a tactics-only comparison, keep the selection policy fixed and compare the same starting fixture states. For a selection comparison, run both policies over the same settings. Increase the number and variety of independent starting states for close results. FM-Arena publishes the match count, scoring statistics, and home/away splits by match-engine patch. FM Scout benchmarks the same fixtures across clubs of different strengths and reports sampling uncertainty. [FM-Arena results](https://fm-arena.com/tactic-testing/aggregators/16/) · [FM Scout testing method](https://www.fmscout.com/tac/tests)
+
 ## Pick the squad and tactics
 
 `italy.json` compares the saved lineup, goal2's own assistant selection, the assistant with the offside trap enabled, and the assistant with an eligible defender assigned to the first available opposing forward.

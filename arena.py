@@ -24,6 +24,39 @@ RIGHT = (4, 8, 11)
 LINES = (0, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3)
 
 
+def wrong_foot(word, record, post):
+    # goal2-archaeology F028, section 7. The right flank checks even two-footed players.
+    club = record[7]
+    left_foot = club not in RIGHT if word % 3 == 1 else club in LEFT
+    two_footed = record[5] + record[2] == 30
+    return (post in LEFT and not left_foot and not two_footed) or (post in RIGHT and left_foot)
+
+
+def natural_pool_xi(view, image, formation):
+    """Pick each post from eligible club-position matches in the squad and pool."""
+    candidates = (*view.squad, *view.pool)
+    selected = set()
+    for post, count in Counter(formation).items():
+        eligible = [
+            word for word in candidates if view.available(word) and view.record(word)[7] == post
+            and not wrong_foot(word, view.record(word), post)
+        ]
+        if len(eligible) < count:
+            raise ValueError(f"need {count} eligible natural players at position {post}, found {len(eligible)}")
+
+        def rank(word):
+            card = player_card(image, word)
+            skills = dict(card["skills"])
+            rating = skills["keeping"] + skills["kicking"] if post == 0 else sum(
+                value for skill, value in skills.items() if skill != "keeping"
+            )
+            energy = view.record(word)[14]
+            return rating, energy, -word
+
+        selected.update(sorted(eligible, key=rank, reverse=True)[:count])
+    return selected
+
+
 def formation_edits(view, formation):
     """Assign the existing XI to posts, preserving natural roles and avoiding wrong-footed flanks."""
     players = view.eleven
@@ -31,12 +64,9 @@ def formation_edits(view, formation):
     for word in players:
         record = view.record(word)
         current, club = record[6:8]
-        # goal2-archaeology F028, section 7. The right flank checks the foot index even for two-footed players.
-        left_foot = club not in RIGHT if word % 3 == 1 else club in LEFT
-        two_footed = record[5] + record[2] == 30
         costs.append([
             10_000 * ((club == 0) != (post == 0))
-            + 1_000 * ((post in LEFT and not left_foot and not two_footed) or (post in RIGHT and left_foot))
+            + 1_000 * wrong_foot(word, record, post)
             + 10 * abs(LINES[club] - LINES[post]) + 3 * (club != post) + (current != post)
             for post in formation
         ])
@@ -106,6 +136,7 @@ class Arena:
         match = self.pending()
         kickoff = None
         applied = {}
+        selected = None
         squad_checked = eligibility_checked = formation_checked = tactics_checked = False
         for _ in range(4000):
             reply = self.send("next", count=32)
@@ -119,6 +150,15 @@ class Arena:
                     if not squad_checked:
                         squad_checked = True
                         swaps = profile.get("swaps", []) if first_match else []
+                        if profile.get("squad") == "natural-pool":
+                            packet = self.send("preview", decision=decision)
+                            view = PrematchView.from_preview(packet, data, decision=decision, managed_country=self.country)
+                            image = Image.from_state(packet["state"], engine_tables.load())
+                            selected = natural_pool_xi(view, image, profile["formation"])
+                            outgoing = [word for word in view.eleven if word not in selected]
+                            incoming = sorted(selected.difference(view.eleven))
+                            swaps = list(map(list, zip(outgoing, incoming, strict=True)))
+                            applied["pool_promotions"] = [word for word in incoming if word in view.pool]
                         if swaps:
                             self.send("answer", decision=decision, answer={"edit_only": True, "substitutions": swaps})
                             applied["swaps"] = swaps
@@ -159,6 +199,13 @@ class Arena:
                     kickoff = {"eleven": data["eleven"], "tactics": data["tactics"], "posts": shape}
                     if profile.get("formation") and sorted(shape) != sorted(profile["formation"]):
                         raise ValueError(f"formation was not applied: confirmed posts are {shape}")
+                    if selected is not None:
+                        view = self.snapshot(decision, data)
+                        if set(view.eleven) != selected or any(
+                            view.record(word)[7] != posts[word] or wrong_foot(word, view.record(word), posts[word])
+                            for word in view.eleven
+                        ):
+                            raise ValueError("the natural pool XI or its positions were not applied")
                     if applied.get("marking"):
                         view = self.snapshot(decision, data)
                         for word, target in applied["marking"].items():
@@ -300,8 +347,10 @@ def main():
         policy = profiles[name]
         if not isinstance(policy, dict) or policy.keys() - PROFILE_FIELDS:
             parser.error(f"profile {name!r} contains unsupported fields")
-        if policy.get("squad", "current") not in ("current", "assistant"):
-            parser.error(f"profile {name!r} needs squad 'current' or 'assistant'")
+        if policy.get("squad", "current") not in ("current", "assistant", "natural-pool"):
+            parser.error(f"profile {name!r} needs squad 'current', 'assistant', or 'natural-pool'")
+        if policy.get("squad") == "natural-pool" and ("formation" not in policy or "swaps" in policy):
+            parser.error(f"profile {name!r} needs a formation and no manual swaps for natural-pool selection")
         if type(policy.get("mark_forward", False)) is not bool:
             parser.error(f"profile {name!r} needs a boolean mark_forward value")
         if "formation" in policy:
