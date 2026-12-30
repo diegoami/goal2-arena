@@ -1,0 +1,2 @@
+08cb689d119004f86d70939426bcbe87878cab8b6406c5a6535b860504908c41
+{'stage': 2, 'season': 0, 'year': 2028, 'sacked': False}
