@@ -1,5 +1,25 @@
 # Italy VI · When should Italy intervene?
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy won their qualifying group, then finished third in their 2046 World Cup group and were eliminated before the round of 16.**
+
+### 2046 World Cup
+
+**Qualifying** · First with 9 points (4–1–1). Italy qualified ahead of Sweden (6), Norway (5) and Bulgaria (4).
+
+**Finals group** · Third with two points, behind Portugal and Uruguay and ahead of North Korea. [Portugal 0–2](16.md), [Uruguay 0–0](17.md), [North Korea 1–1](18.md).
+
+Italy took one shot in three finals matches and scored once.
+
+**Friendlies** · 5–2–2 in 9 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [First cycle](../italy) · [Second cycle](../italy-ii) · [Third cycle](../italy-iii) · [Report IV](../italy-iv) · [Report V](../italy-v) · [Interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2046/docs/italy-vi/Italy.html) · [Match log](#match-log) · [Trainer source and tests](trainer) · [Screenshots](shots)
 
 **18 matches · 589 decision stops · 52 substitutions · 2 Italian injuries**

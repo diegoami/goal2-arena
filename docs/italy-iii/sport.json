@@ -1,0 +1,19 @@
+{
+  "headline": "Italy won bronze at Euro 2036 and reached the last 16 at the 2038 World Cup.",
+  "seasons": {
+    "2036": {
+      "competition": "European Championship",
+      "place": "First",
+      "result": "Italy qualified ahead of Hungary on equal points.",
+      "group": "Second with three points, behind Sweden.",
+      "note": "Italy beat Sweden in the third-place match after losing to them in the group."
+    },
+    "2038": {
+      "competition": "World Cup",
+      "place": "First",
+      "result": "Italy qualified three points ahead of Spain.",
+      "group": "First with five points, unbeaten.",
+      "note": "Paraguay eliminated Italy in the first knockout round."
+    }
+  }
+}
