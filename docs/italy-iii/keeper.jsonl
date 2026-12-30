@@ -1,0 +1,1 @@
+{"match": 1, "matched": 9, "minute": 46, "score": [0, 1], "command": {"edit_only": true, "substitutions": [[2807, 2617]]}, "before": [2807, 2620, 3034, 2682, 2829, 2583, 2853, 2962, 2727, 3022, 3043], "after": [2617, 2620, 3034, 2682, 2829, 2583, 2853, 2962, 2727, 3022, 3043], "old_budget": 5, "budget": 4, "post": 0, "published": false}

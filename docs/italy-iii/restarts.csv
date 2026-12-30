@@ -1,0 +1,55 @@
+match,decision,minute,restart,offered,chosen,player,changed,criterion,rating
+1,11,53,corner,2853,2853,D Gatti,False,crossing,23
+1,12,58,corner,2853,2853,D Gatti,False,crossing,23
+2,35,11,goal kick,2620,2620,G Cattaneo,False,kicking,20
+2,36,30,corner,2853,2853,D Gatti,False,crossing,23
+3,53,13,goal kick,2620,2620,G Cattaneo,False,kicking,20
+4,77,5,corner,2682,2759,R D'Angelo,True,crossing,23
+4,82,59,goal kick,3034,3034,L Montanari,False,kicking,21
+4,94,79,corner,2759,2759,R D'Angelo,False,crossing,23
+5,107,58,goal kick,3034,3034,L Montanari,False,kicking,21
+6,132,67,free kick,2966,2612,M De Angelis,True,shooting,20
+6,133,67,corner,2829,2829,G Martini,False,crossing,22
+6,150,79,corner,2821,2821,L Barbieri,False,crossing,22
+7,162,25,goal kick,2619,2589,G Martini,True,kicking,21
+11,267,18,free kick,2665,2665,M Rinaldi,False,shooting,21
+12,298,63,goal kick,3034,3034,L Montanari,False,kicking,21
+13,318,52,corner,2682,2853,D Gatti,True,crossing,23
+13,324,65,corner,2853,2853,D Gatti,False,crossing,23
+15,361,5,goal kick,2696,2589,G Martini,True,kicking,21
+16,399,8,goal kick,3034,3034,L Montanari,False,kicking,21
+16,415,79,free kick,2752,2752,M Gentile,False,shooting,20
+16,416,80,corner,2761,2968,F Ricci,True,crossing,21
+16,417,82,free kick,2752,2752,M Gentile,False,shooting,20
+18,453,23,corner,2983,2983,E Santoro,False,crossing,23
+18,461,45,free kick,3043,3043,E Ferrari,False,shooting,23
+18,469,67,goal kick,3034,3034,L Montanari,False,kicking,21
+19,491,14,goal kick,2760,2589,G Martini,True,kicking,21
+19,497,62,goal kick,2589,2589,G Martini,False,kicking,21
+19,501,72,goal kick,2589,2589,G Martini,False,kicking,21
+21,542,71,goal kick,2696,2696,L Sanna,False,kicking,21
+22,557,25,goal kick,2696,2589,G Martini,True,kicking,21
+22,571,92,goal kick,2696,2696,L Sanna,False,kicking,21
+23,579,35,goal kick,2696,2589,G Martini,True,kicking,21
+24,596,25,penalty,3043,3043,E Ferrari,False,penalties,19
+24,600,53,corner,2853,2853,D Gatti,False,crossing,23
+25,624,4,goal kick,2760,2630,A Benedetti,True,kicking,21
+28,691,12,free kick,2665,2665,M Rinaldi,False,shooting,22
+28,699,75,goal kick,2589,2894,L De Luca,True,kicking,21
+29,725,29,goal kick,2807,3034,L Montanari,True,kicking,21
+29,727,44,goal kick,3034,3034,L Montanari,False,kicking,21
+30,752,14,goal kick,3034,3034,L Montanari,False,kicking,21
+32,801,23,goal kick,2620,3034,L Montanari,True,kicking,21
+34,848,43,free kick,3043,3043,E Ferrari,False,shooting,23
+34,853,73,goal kick,2807,2760,A Marchetti,True,kicking,21
+35,870,6,corner,2853,2853,D Gatti,False,crossing,23
+36,911,82,goal kick,2586,2894,L De Luca,True,kicking,21
+36,912,88,goal kick,2894,2894,L De Luca,False,kicking,21
+37,922,30,goal kick,2807,3034,L Montanari,True,kicking,21
+38,944,30,goal kick,2597,2597,A Coppola,False,kicking,23
+40,1006,76,corner,2853,2853,D Gatti,False,crossing,23
+41,1016,14,goal kick,2597,2597,A Coppola,False,kicking,23
+41,1019,52,corner,2853,2853,D Gatti,False,crossing,23
+41,1034,76,goal kick,2597,2597,A Coppola,False,kicking,23
+42,1041,3,corner,2853,2853,D Gatti,False,crossing,23
+42,1042,8,goal kick,2597,2597,A Coppola,False,kicking,23

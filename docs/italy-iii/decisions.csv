@@ -1,0 +1,1057 @@
+game,opponent,decision,minute,Italy,opposition,context,subs_left,injured,answer,reason,evidence
+1,Yugoslavia,1,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2619, 3034], [2580, 2829], [316, 2583], [2624, 2962], [2633, 2727], [2626, 3022]]}","Refresh starters by role, condition and opponent front line",logs/01.jsonl
+1,Yugoslavia,2,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2562, 2617], [2619, 314], [2621, 2589], [2580, 316], [307, 2624], [3042, 2797]]}","Cover keeper, back four, central and wide midfield and striker",logs/01.jsonl
+1,Yugoslavia,3,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2853"": 6, ""3043"": 13}}",Restore assigned posts after exchanges,logs/01.jsonl
+1,Yugoslavia,4,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 0, ""2620"": 640}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/01.jsonl
+1,Yugoslavia,5,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2807"": {""1"": null}, ""2620"": {""1"": null, ""2"": null, ""4"": true}, ""3034"": {""1"": null, ""2"": null, ""4"": true}, ""2829"": {""1"": false, ""4"": null}, ""2583"": {""1"": false, ""2"": false}, ""2853"": {""2"": false, ""3"": false}, ""2727"": {""1"": true, ""4"": null}, ""3022"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/01.jsonl
+1,Yugoslavia,6,0,0,0,pre_match,5,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/01.jsonl
+1,Yugoslavia,7,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/01.jsonl
+1,Yugoslavia,8,42,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/01.jsonl
+1,Yugoslavia,9,46,0,1,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/01.jsonl
+1,Yugoslavia,10,46,0,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/01.jsonl
+1,Yugoslavia,11,53,0,1,set_piece,5,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/01.jsonl
+1,Yugoslavia,12,58,0,1,set_piece,5,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/01.jsonl
+1,Yugoslavia,13,62,0,1,pause,5,[],"{""edit_only"": true, ""positions"": {""2583"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/01.jsonl
+1,Yugoslavia,14,62,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 7 to 10. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,15,62,0,1,pause,5,[],{},"Post 4 energy 7 to 10. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,16,64,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/01.jsonl
+1,Yugoslavia,17,64,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2682, 2589]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,18,64,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2829, 2821]]}","Post 4 energy 7 to 10. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,19,64,0,1,substitution,3,[],{},"Hold under condition, cover and remaining-budget rules.",logs/01.jsonl
+1,Yugoslavia,20,76,0,1,pause,3,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/01.jsonl
+1,Yugoslavia,21,76,0,1,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 13. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,22,76,0,1,pause,3,[],{},"Post 2 energy 8 to 13. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,23,77,0,2,pause,3,[],{},"Post 2 energy 8 to 13. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,24,77,0,2,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/01.jsonl
+1,Yugoslavia,25,77,0,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[3034, 314]]}","Post 2 energy 8 to 13. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,26,77,0,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[3043, 2797]]}","Post 13 energy 7 to 11. Injury False, booked False.",logs/01.jsonl
+1,Yugoslavia,27,77,0,2,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/01.jsonl
+1,Yugoslavia,28,94,0,2,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/01.jsonl
+2,Poland,29,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2682], [2821, 2829], [2583, 2651], [2727, 2625], [3022, 2838], [2797, 3043]]}","Refresh starters by role, condition and opponent front line",logs/02.jsonl
+2,Poland,30,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2619], [2589, 2707], [2821, 2622], [316, 2632], [2624, 2750], [2797, 2966]]}","Cover keeper, back four, central and wide midfield and striker",logs/02.jsonl
+2,Poland,31,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2962"": 7}}",Restore assigned posts after exchanges,logs/02.jsonl
+2,Poland,32,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/02.jsonl
+2,Poland,33,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2620"": {""4"": null}, ""314"": {""1"": null, ""2"": null}, ""2651"": {""1"": false, ""2"": false}, ""2962"": {""2"": true}, ""2625"": {""2"": true, ""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/02.jsonl
+2,Poland,34,0,0,0,pre_match,2,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/02.jsonl
+2,Poland,35,11,0,0,set_piece,2,[],"{""taker"": 2620}",Best offered kicking with passing as tie-break,logs/02.jsonl
+2,Poland,36,30,0,0,set_piece,2,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/02.jsonl
+2,Poland,37,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/02.jsonl
+2,Poland,38,46,0,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/02.jsonl
+2,Poland,39,62,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/02.jsonl
+2,Poland,40,76,0,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 14. Injury False, booked False.",logs/02.jsonl
+2,Poland,41,76,0,0,pause,2,[],{},"Post 7 energy 7 to 14. Injury False, booked False.",logs/02.jsonl
+2,Poland,42,80,0,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/02.jsonl
+2,Poland,43,80,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2962, 2750]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/02.jsonl
+2,Poland,44,80,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2682, 2707]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/02.jsonl
+2,Poland,45,80,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/02.jsonl
+2,Poland,46,92,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/02.jsonl
+3,Turkey,47,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2628], [2707, 2760], [2829, 3041], [2853, 2759], [2750, 2603], [2625, 2962], [2838, 2612]]}","Refresh starters by role, condition and opponent front line",logs/03.jsonl
+3,Turkey,48,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2617, 2696], [2622, 2821], [2632, 2623], [2625, 2624], [3042, 2642]]}","Cover keeper, back four, central and wide midfield and striker",logs/03.jsonl
+3,Turkey,49,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2962"": 9}}",Restore assigned posts after exchanges,logs/03.jsonl
+3,Turkey,50,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/03.jsonl
+3,Turkey,51,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2628"": {""1"": null}, ""2620"": {""4"": true}, ""314"": {""4"": true}, ""2760"": {""1"": null, ""2"": null, ""4"": true}, ""3041"": {""2"": false, ""3"": false}, ""2759"": {""2"": true}, ""2603"": {""2"": true}, ""2962"": {""2"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/03.jsonl
+3,Turkey,52,0,0,0,pre_match,5,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/03.jsonl
+3,Turkey,53,13,0,0,set_piece,5,[],"{""taker"": 2620}",Best offered kicking with passing as tie-break,logs/03.jsonl
+3,Turkey,54,30,0,0,pause,5,[],"{""edit_only"": true, ""positions"": {""2651"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Opponent down a player.,logs/03.jsonl
+3,Turkey,55,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/03.jsonl
+3,Turkey,56,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/03.jsonl
+3,Turkey,57,62,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 11. Injury False, booked False.",logs/03.jsonl
+3,Turkey,58,62,0,0,pause,5,[],{},"Post 8 energy 8 to 11. Injury False, booked False.",logs/03.jsonl
+3,Turkey,59,62,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/03.jsonl
+3,Turkey,60,62,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2603, 2968]]}","Post 8 energy 8 to 11. Injury False, booked False.",logs/03.jsonl
+3,Turkey,61,62,0,0,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/03.jsonl
+3,Turkey,62,76,0,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 14. Injury False, booked False.",logs/03.jsonl
+3,Turkey,63,76,0,0,pause,4,[],{},"Post 7 energy 7 to 14. Injury False, booked False.",logs/03.jsonl
+3,Turkey,64,76,0,0,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/03.jsonl
+3,Turkey,65,76,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2759, 2624]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/03.jsonl
+3,Turkey,66,76,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2760, 2630]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/03.jsonl
+3,Turkey,67,76,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2612, 2642]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/03.jsonl
+3,Turkey,68,76,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[3043, 2966]]}","Post 13 energy 8 to 12. Injury False, booked False.",logs/03.jsonl
+3,Turkey,69,76,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/03.jsonl
+3,Turkey,70,93,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/03.jsonl
+4,Austria,71,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2628, 2807], [2620, 3034], [2630, 2682], [3041, 2821], [2624, 2632], [2962, 2759], [2642, 2612]]}","Refresh starters by role, condition and opponent front line",logs/04.jsonl
+4,Austria,72,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2760, 2619], [2630, 2621], [2623, 2829], [3041, 316], [2962, 2624], [3043, 2797]]}","Cover keeper, back four, central and wide midfield and striker",logs/04.jsonl
+4,Austria,73,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2651"": 1}}",Restore assigned posts after exchanges,logs/04.jsonl
+4,Austria,74,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 30}}",Set opening instructions for balanced. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/04.jsonl
+4,Austria,75,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2651"": {""1"": null, ""2"": null}, ""314"": {""4"": null}, ""3034"": {""4"": null}, ""2821"": {""1"": false}, ""2632"": {""1"": false, ""2"": false}, ""2968"": {""2"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/04.jsonl
+4,Austria,76,0,0,0,pre_match,2,[],"{""captain"": 314}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/04.jsonl
+4,Austria,77,5,0,0,set_piece,2,[],"{""taker"": 2759}",Best offered crossing with passing as tie-break,logs/04.jsonl
+4,Austria,78,6,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,79,26,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,80,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,81,46,1,1,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,82,59,1,1,set_piece,2,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/04.jsonl
+4,Austria,83,62,1,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,84,62,1,1,pause,2,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,85,62,1,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/04.jsonl
+4,Austria,86,62,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2968, 2828]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,87,62,1,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,88,76,1,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,89,76,1,1,pause,1,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,90,79,1,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/04.jsonl
+4,Austria,91,79,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[3034, 2619]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/04.jsonl
+4,Austria,92,79,1,1,substitution,0,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/04.jsonl
+4,Austria,93,79,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,94,79,1,1,set_piece,0,[],"{""taker"": 2759}",Best offered crossing with passing as tie-break,logs/04.jsonl
+4,Austria,95,81,2,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/04.jsonl
+4,Austria,96,91,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/04.jsonl
+5,Eire,97,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2651, 3034], [314, 2760], [2619, 2583], [2632, 2893], [2759, 2853], [2828, 2633], [2612, 2962]]}","Refresh starters by role, condition and opponent front line",logs/05.jsonl
+5,Eire,98,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2651, 2620], [2619, 2623], [2642, 2612]]}","Cover keeper, back four, central and wide midfield and striker",logs/05.jsonl
+5,Eire,99,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2583"": 5, ""2853"": 7}}",Restore assigned posts after exchanges,logs/05.jsonl
+5,Eire,100,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 159}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/05.jsonl
+5,Eire,101,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": true}, ""2893"": {""2"": false, ""3"": false}, ""2853"": {""2"": true, ""3"": null}, ""2633"": {""2"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/05.jsonl
+5,Eire,102,0,0,0,pre_match,5,[],"{""captain"": 2962}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/05.jsonl
+5,Eire,103,12,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,104,30,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,105,35,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,106,46,1,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,107,58,1,1,set_piece,5,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/05.jsonl
+5,Eire,108,62,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,109,76,1,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,110,76,1,1,pause,5,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,111,87,1,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/05.jsonl
+5,Eire,112,87,1,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[3034, 2620]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,113,87,1,1,substitution,4,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/05.jsonl
+5,Eire,114,87,1,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2966, 2797]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,115,87,1,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2853, 2624]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,116,87,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2821, 2829]]}","Post 4 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,117,87,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2682, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/05.jsonl
+5,Eire,118,87,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/05.jsonl
+5,Eire,119,91,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/05.jsonl
+6,Switzerland,120,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2620, 314], [2621, 2594], [2893, 2968], [2624, 3041], [2633, 2634], [2962, 2612]]}","Refresh starters by role, condition and opponent front line",logs/06.jsonl
+6,Switzerland,121,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2696, 2628], [2620, 2630], [2682, 2589], [2623, 2632], [2893, 2759], [2853, 2633], [2962, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/06.jsonl
+6,Switzerland,122,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2968"": 6}}",Restore assigned posts after exchanges,logs/06.jsonl
+6,Switzerland,123,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""314"": 551}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/06.jsonl
+6,Switzerland,124,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""314"": {""4"": true}, ""2968"": {""2"": false, ""3"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/06.jsonl
+6,Switzerland,125,0,0,0,pre_match,5,[],"{""captain"": 314}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/06.jsonl
+6,Switzerland,126,11,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,127,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,128,38,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,129,46,1,1,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[2797, 2966]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,130,46,1,1,half_time,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,131,62,1,1,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,132,67,1,1,set_piece,4,[],"{""taker"": 2612}",Best offered shooting with passing as tie-break,logs/06.jsonl
+6,Switzerland,133,67,1,1,set_piece,4,[],"{""taker"": 2829}",Best offered crossing with passing as tie-break,logs/06.jsonl
+6,Switzerland,134,67,1,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,135,67,1,1,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,136,72,1,2,pause,4,[],"{""edit_only"": true, ""positions"": {""2583"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/06.jsonl
+6,Switzerland,137,72,1,2,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/06.jsonl
+6,Switzerland,138,72,1,2,pause,4,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/06.jsonl
+6,Switzerland,139,72,1,2,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,140,73,1,2,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/06.jsonl
+6,Switzerland,141,73,1,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2760, 2630]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,142,73,1,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2612, 3042]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,143,73,1,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2594, 2589]]}","Post 3 energy 8 to 13. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,144,73,1,2,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,145,76,1,2,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,146,76,1,2,pause,1,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,147,78,1,2,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/06.jsonl
+6,Switzerland,148,78,1,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2829, 2821]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/06.jsonl
+6,Switzerland,149,78,1,2,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,150,79,1,2,set_piece,0,[],"{""taker"": 2821}",Best offered crossing with passing as tie-break,logs/06.jsonl
+6,Switzerland,151,88,1,2,pause,0,[],"{""edit_only"": true, ""positions"": {""2583"": 2}}",Repair defensive post 2 after dismissal of 314,logs/06.jsonl
+6,Switzerland,152,88,1,2,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/06.jsonl
+6,Switzerland,153,95,1,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/06.jsonl
+7,Cyprus,154,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2617], [2630, 2894], [2583, 2619], [3041, 2829], [2634, 2651], [3042, 2853], [314, 2962]]}","Refresh starters by role, condition and opponent front line",logs/07.jsonl
+7,Cyprus,155,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2760, 2620], [2594, 2682], [2632, 2622], [3041, 316], [2612, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/07.jsonl
+7,Cyprus,156,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2821"": 1, ""2651"": 5, ""2968"": 8}}",Restore assigned posts after exchanges,logs/07.jsonl
+7,Cyprus,157,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/07.jsonl
+7,Cyprus,158,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2617"": {""1"": null}, ""2821"": {""1"": null}, ""2894"": {""2"": null, ""4"": true}, ""2619"": {""1"": null, ""2"": null, ""4"": true}, ""2651"": {""1"": false, ""2"": false}, ""2968"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/07.jsonl
+7,Cyprus,159,0,0,0,pre_match,5,[],"{""captain"": 2962}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/07.jsonl
+7,Cyprus,160,7,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,161,9,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,162,25,1,0,set_piece,5,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/07.jsonl
+7,Cyprus,163,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,164,46,1,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,165,62,1,0,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/07.jsonl
+7,Cyprus,166,62,1,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,167,62,1,0,pause,5,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,168,64,1,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/07.jsonl
+7,Cyprus,169,64,1,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2966, 2627]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,170,64,1,0,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,171,73,1,0,substitution_opportunity,4,[2627],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/07.jsonl
+7,Cyprus,172,73,1,0,substitution,4,[2627],"{""edit_only"": true, ""substitutions"": [[2627, 3042]]}","Post 13 energy 0 to 13. Injury True, booked False.",logs/07.jsonl
+7,Cyprus,173,73,1,0,substitution,3,[],"{""edit_only"": true, ""positions"": {""3042"": 13}}",Restore vacated role after emergency exchange,logs/07.jsonl
+7,Cyprus,174,73,1,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2968, 2633]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,175,73,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2853, 2759]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,176,73,1,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,177,76,1,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,178,76,1,0,pause,1,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,179,80,1,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/07.jsonl
+7,Cyprus,180,80,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2589, 2682]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/07.jsonl
+7,Cyprus,181,80,1,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/07.jsonl
+7,Cyprus,182,94,1,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/07.jsonl
+8,Luxembourg,183,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2617, 2696], [2821, 3034], [2682, 2596], [2829, 2634], [2651, 2727], [2962, 2993], [3042, 2797]]}","Refresh starters by role, condition and opponent front line",logs/08.jsonl
+8,Luxembourg,184,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2622, 2821], [2853, 2624], [2627, 2612]]}","Cover keeper, back four, central and wide midfield and striker",logs/08.jsonl
+8,Luxembourg,185,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": true, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/08.jsonl
+8,Luxembourg,186,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2696"": {""1"": null, ""4"": null}, ""2596"": {""1"": false, ""2"": false}, ""2993"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/08.jsonl
+8,Luxembourg,187,0,0,0,pre_match,5,[],"{""captain"": 2894}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/08.jsonl
+8,Luxembourg,188,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,189,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,190,62,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,191,62,0,0,pause,5,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,192,63,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/08.jsonl
+8,Luxembourg,193,63,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[3034, 2620]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,194,63,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2797, 2966]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,195,63,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2759, 2624]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,196,63,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2633, 2968]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,197,63,0,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,198,73,1,0,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/08.jsonl
+8,Luxembourg,199,73,1,0,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,200,75,1,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Return to starting plan,logs/08.jsonl
+8,Luxembourg,201,75,1,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 7 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,202,75,1,1,pause,1,[],{},"Post 5 energy 7 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,203,75,1,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/08.jsonl
+8,Luxembourg,204,75,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2596, 2632]]}","Post 5 energy 7 to 14. Injury False, booked False.",logs/08.jsonl
+8,Luxembourg,205,75,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,206,76,1,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/08.jsonl
+8,Luxembourg,207,95,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/08.jsonl
+9,Hungary,208,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2894, 2621], [2624, 2829], [2634, 2761], [2727, 2633], [2993, 2962], [2966, 2626]]}","Refresh starters by role, condition and opponent front line",logs/09.jsonl
+9,Hungary,209,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2630], [2589, 2953], [2596, 315], [2624, 2583], [2727, 2828], [2612, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/09.jsonl
+9,Hungary,210,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2968"": 6}}",Restore assigned posts after exchanges,logs/09.jsonl
+9,Hungary,211,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2620"": 270}}",Set opening instructions for balanced. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/09.jsonl
+9,Hungary,212,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2620"": {""4"": null}, ""2619"": {""4"": null}, ""2968"": {""2"": false, ""3"": false}, ""2761"": {""2"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/09.jsonl
+9,Hungary,213,0,0,0,pre_match,2,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/09.jsonl
+9,Hungary,214,1,0,0,pause,2,[],"{""edit_only"": true, ""positions"": {""2632"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Opponent down a player.,logs/09.jsonl
+9,Hungary,215,1,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/09.jsonl
+9,Hungary,216,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/09.jsonl
+9,Hungary,217,46,0,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/09.jsonl
+9,Hungary,218,62,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/09.jsonl
+9,Hungary,219,76,0,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Hungary,220,76,0,0,pause,2,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Hungary,221,80,0,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/09.jsonl
+9,Hungary,222,80,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2829, 315]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Hungary,223,80,0,0,substitution,1,[],"{""edit_only"": true, ""positions"": {""315"": 4}}",Restore vacated role after emergency exchange,logs/09.jsonl
+9,Hungary,224,80,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2633, 2828]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/09.jsonl
+9,Hungary,225,80,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/09.jsonl
+9,Hungary,226,95,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/09.jsonl
+10,Austria,227,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2621, 2651], [2761, 2589], [2828, 2821], [2626, 2853], [315, 2612], [2962, 2966]]}","Refresh starters by role, condition and opponent front line",logs/10.jsonl
+10,Austria,228,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2953, 2682], [2797, 3043]]}","Cover keeper, back four, central and wide midfield and striker",logs/10.jsonl
+10,Austria,229,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2651"": 1, ""2821"": 4, ""2632"": 5, ""2968"": 8}}",Restore assigned posts after exchanges,logs/10.jsonl
+10,Austria,230,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2620"": 30}}",Set opening instructions for balanced. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/10.jsonl
+10,Austria,231,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2651"": {""1"": null, ""2"": null}, ""2821"": {""1"": false}, ""2968"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/10.jsonl
+10,Austria,232,0,0,0,pre_match,2,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/10.jsonl
+10,Austria,233,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/10.jsonl
+10,Austria,234,46,0,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/10.jsonl
+10,Austria,235,62,0,1,pause,2,[],"{""edit_only"": true, ""positions"": {""2651"": 6}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/10.jsonl
+10,Austria,236,62,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/10.jsonl
+10,Austria,237,62,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/10.jsonl
+10,Austria,238,62,0,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,239,62,0,1,pause,2,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,240,63,0,1,pause,2,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,241,63,0,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/10.jsonl
+10,Austria,242,63,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2620, 314]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,243,63,0,1,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/10.jsonl
+10,Austria,244,63,0,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/10.jsonl
+10,Austria,245,76,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/10.jsonl
+10,Austria,246,76,0,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,247,76,0,1,pause,1,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,248,81,0,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/10.jsonl
+10,Austria,249,81,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2966, 3043]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/10.jsonl
+10,Austria,250,81,0,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/10.jsonl
+10,Austria,251,92,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/10.jsonl
+11,Hungary,252,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2696, 2617], [314, 3034], [2632, 2838], [2968, 2665], [2612, 2993], [3043, 2966]]}","Refresh starters by role, condition and opponent front line",logs/11.jsonl
+11,Hungary,253,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2620, 2899], [2829, 2622], [3043, 2797]]}","Cover keeper, back four, central and wide midfield and striker",logs/11.jsonl
+11,Hungary,254,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2651"": 5, ""2853"": 6}}",Restore assigned posts after exchanges,logs/11.jsonl
+11,Hungary,255,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": true, ""2"": false, ""3"": false, ""4"": false, ""5"": true, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 270}}",Set opening instructions for press. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/11.jsonl
+11,Hungary,256,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": null}, ""2651"": {""1"": false, ""2"": false}, ""2853"": {""2"": false, ""3"": false}, ""2665"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/11.jsonl
+11,Hungary,257,0,0,0,pre_match,2,[],"{""captain"": 2838}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/11.jsonl
+11,Hungary,258,4,0,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/11.jsonl
+11,Hungary,259,4,0,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""5"": false}}",Push for a goal,logs/11.jsonl
+11,Hungary,260,4,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,261,7,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/11.jsonl
+11,Hungary,262,7,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Return to starting plan,logs/11.jsonl
+11,Hungary,263,7,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,264,12,1,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/11.jsonl
+11,Hungary,265,12,1,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/11.jsonl
+11,Hungary,266,12,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,267,18,1,1,set_piece,2,[],"{""taker"": 2665}",Best offered shooting with passing as tie-break,logs/11.jsonl
+11,Hungary,268,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,269,46,1,1,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2899]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,Hungary,270,46,1,1,half_time,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/11.jsonl
+11,Hungary,271,46,1,1,half_time,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,272,62,1,1,pause,1,[],"{""edit_only"": true, ""positions"": {""2651"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/11.jsonl
+11,Hungary,273,62,1,1,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,274,68,2,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Protect lead,logs/11.jsonl
+11,Hungary,275,68,2,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/11.jsonl
+11,Hungary,276,68,2,1,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,277,76,2,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,Hungary,278,76,2,1,pause,1,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,Hungary,279,77,2,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/11.jsonl
+11,Hungary,280,77,2,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2589, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/11.jsonl
+11,Hungary,281,77,2,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/11.jsonl
+11,Hungary,282,91,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/11.jsonl
+12,Poland,283,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2617, 2807], [2899, 3034], [2621, 2620], [2821, 2759], [2665, 2968], [2993, 2612]]}","Refresh starters by role, condition and opponent front line",logs/12.jsonl
+12,Poland,284,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2899, 314], [2821, 2624]]}","Cover keeper, back four, central and wide midfield and striker",logs/12.jsonl
+12,Poland,285,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2651"": 5}}",Restore assigned posts after exchanges,logs/12.jsonl
+12,Poland,286,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": true, ""2"": true, ""3"": false, ""4"": false, ""5"": true, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for press. Quick against four or more backs. Zone without an eligible standout threat.,logs/12.jsonl
+12,Poland,287,0,0,0,pre_match,2,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/12.jsonl
+12,Poland,288,13,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/12.jsonl
+12,Poland,289,13,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""5"": false}}",Return to starting plan,logs/12.jsonl
+12,Poland,290,13,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,291,30,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,292,46,1,0,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2651, 2583]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/12.jsonl
+12,Poland,293,46,1,0,half_time,1,[],"{""edit_only"": true, ""positions"": {""2583"": 5}}",Restore vacated role after emergency exchange,logs/12.jsonl
+12,Poland,294,46,1,0,half_time,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,295,51,2,0,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,296,62,2,0,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/12.jsonl
+12,Poland,297,62,2,0,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,298,63,2,0,set_piece,1,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/12.jsonl
+12,Poland,299,74,2,0,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,300,76,2,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Poland,301,76,2,0,pause,1,[],{},"Post 8 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Poland,302,78,3,0,pause,1,[],{},"Post 8 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Poland,303,79,3,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/12.jsonl
+12,Poland,304,79,3,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2968, 2633]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/12.jsonl
+12,Poland,305,79,3,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/12.jsonl
+12,Poland,306,94,3,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/12.jsonl
+13,Denmark,307,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[3034, 2682], [2583, 2829], [2759, 2596], [2633, 2665], [2838, 2993], [2612, 3042]]}","Refresh starters by role, condition and opponent front line",logs/13.jsonl
+13,Denmark,308,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2628, 2696], [314, 2760], [2583, 2622], [2651, 2623], [2612, 2642]]}","Cover keeper, back four, central and wide midfield and striker",logs/13.jsonl
+13,Denmark,309,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""3042"": 12}}",Restore assigned posts after exchanges,logs/13.jsonl
+13,Denmark,310,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2620"": 139}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/13.jsonl
+13,Denmark,311,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2620"": {""4"": true}, ""2619"": {""4"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/13.jsonl
+13,Denmark,312,0,0,0,pre_match,5,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/13.jsonl
+13,Denmark,313,23,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,314,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,315,31,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,316,36,2,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,317,46,2,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,318,52,2,1,set_piece,5,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/13.jsonl
+13,Denmark,319,56,2,1,substitution_opportunity,5,[2596],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/13.jsonl
+13,Denmark,320,56,2,1,substitution,5,[2596],"{""edit_only"": true, ""substitutions"": [[2596, 2623]]}","Post 5 energy 0 to 14. Injury True, booked False.",logs/13.jsonl
+13,Denmark,321,56,2,1,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,322,62,2,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/13.jsonl
+13,Denmark,323,62,2,1,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,324,65,2,1,set_piece,4,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/13.jsonl
+13,Denmark,325,76,2,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/13.jsonl
+13,Denmark,326,76,2,1,pause,4,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/13.jsonl
+13,Denmark,327,77,2,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/13.jsonl
+13,Denmark,328,77,2,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2966, 2797]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/13.jsonl
+13,Denmark,329,77,2,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2829, 2622]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/13.jsonl
+13,Denmark,330,77,2,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[3042, 2642]]}","Post 12 energy 8 to 13. Injury False, booked False.",logs/13.jsonl
+13,Denmark,331,77,2,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2620, 2760]]}","Post 2 energy 8 to 12. Injury False, booked False.",logs/13.jsonl
+13,Denmark,332,77,2,1,substitution,0,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/13.jsonl
+13,Denmark,333,77,2,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/13.jsonl
+13,Denmark,334,93,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/13.jsonl
+14,Scotland,335,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2619, 3034], [2622, 2821], [2623, 2651], [2853, 2706], [2665, 2598], [2993, 2838], [2642, 2727], [2797, 2679]]}","Refresh starters by role, condition and opponent front line",logs/14.jsonl
+14,Scotland,336,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2623, 2632], [2624, 2853], [2828, 2633], [3042, 2612]]}","Cover keeper, back four, central and wide midfield and striker",logs/14.jsonl
+14,Scotland,337,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 499}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/14.jsonl
+14,Scotland,338,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": true}, ""2706"": {""2"": false, ""3"": false}, ""2598"": {""2"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/14.jsonl
+14,Scotland,339,0,0,0,pre_match,5,[],"{""captain"": 3034}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/14.jsonl
+14,Scotland,340,19,0,0,substitution_opportunity,5,[2651],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/14.jsonl
+14,Scotland,341,19,0,0,substitution,5,[2651],"{""edit_only"": true, ""substitutions"": [[2651, 2632]]}","Post 5 energy 0 to 14. Injury True, booked False.",logs/14.jsonl
+14,Scotland,342,19,0,0,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/14.jsonl
+14,Scotland,343,30,0,0,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/14.jsonl
+14,Scotland,344,46,0,0,half_time,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/14.jsonl
+14,Scotland,345,62,0,0,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/14.jsonl
+14,Scotland,346,76,0,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Scotland,347,76,0,0,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Scotland,348,80,0,0,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/14.jsonl
+14,Scotland,349,80,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2760, 2620]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/14.jsonl
+14,Scotland,350,80,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2682, 2589]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/14.jsonl
+14,Scotland,351,80,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2821, 2829]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/14.jsonl
+14,Scotland,352,80,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2679, 2966]]}","Post 13 energy 7 to 12. Injury False, booked False.",logs/14.jsonl
+14,Scotland,353,80,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/14.jsonl
+14,Scotland,354,93,0,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/14.jsonl
+15,Yugoslavia,355,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2696], [3034, 2760], [2620, 2619], [2829, 2821], [2632, 2651], [2706, 2968], [2598, 2635], [2727, 3022]]}","Refresh starters by role, condition and opponent front line",logs/15.jsonl
+15,Yugoslavia,356,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2617], [3034, 2894], [2829, 2597], [2632, 316], [2612, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/15.jsonl
+15,Yugoslavia,357,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2968"": 6}}",Restore assigned posts after exchanges,logs/15.jsonl
+15,Yugoslavia,358,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 631}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/15.jsonl
+15,Yugoslavia,359,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2968"": {""2"": false, ""3"": false}, ""2635"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/15.jsonl
+15,Yugoslavia,360,0,0,0,pre_match,5,[],"{""captain"": 2838}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/15.jsonl
+15,Yugoslavia,361,5,0,0,set_piece,5,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/15.jsonl
+15,Yugoslavia,362,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,363,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,364,55,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/15.jsonl
+15,Yugoslavia,365,55,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,366,55,0,1,pause,5,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,367,56,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Yugoslavia,368,56,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2589, 2682]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,369,56,0,1,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,370,59,0,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/15.jsonl
+15,Yugoslavia,371,59,0,1,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 10 to 12. Injury False, booked True.",logs/15.jsonl
+15,Yugoslavia,372,59,0,1,pause,4,[],{},"Post 5 energy 10 to 12. Injury False, booked True.",logs/15.jsonl
+15,Yugoslavia,373,61,0,1,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Yugoslavia,374,61,0,1,substitution,4,[],"{""edit_only"": true, ""positions"": {""2651"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. No shots against three or more.,logs/15.jsonl
+15,Yugoslavia,375,61,0,1,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,376,62,0,1,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,377,67,0,2,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,378,69,0,2,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Yugoslavia,379,69,0,2,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,380,74,0,3,pause,4,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",No shots against three or more. Push forward.,logs/15.jsonl
+15,Yugoslavia,381,74,0,3,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,382,74,0,3,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Yugoslavia,383,74,0,3,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2760, 2894]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,384,74,0,3,substitution,3,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,385,76,0,3,pause,3,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,386,90,1,3,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,387,90,1,3,pause,3,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,388,91,1,3,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/15.jsonl
+15,Yugoslavia,389,91,1,3,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2821, 2597]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,390,91,1,3,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2966, 2636]]}","Post 13 energy 7 to 12. Injury False, booked False.",logs/15.jsonl
+15,Yugoslavia,391,91,1,3,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/15.jsonl
+15,Yugoslavia,392,92,1,3,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/15.jsonl
+16,Luxembourg,393,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2894, 3034], [2682, 2760], [2597, 2956], [2651, 2853], [2838, 2633], [2635, 2634], [3022, 3042], [2636, 2797]]}","Refresh starters by role, condition and opponent front line",logs/16.jsonl
+16,Luxembourg,394,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2617, 2628], [2589, 314], [2597, 2623], [2838, 2761], [2651, 2828], [3022, 2891], [2636, 2752]]}","Cover keeper, back four, central and wide midfield and striker",logs/16.jsonl
+16,Luxembourg,395,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2853"": 7}}",Restore assigned posts after exchanges,logs/16.jsonl
+16,Luxembourg,396,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": true, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/16.jsonl
+16,Luxembourg,397,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2956"": {""1"": false, ""2"": false}, ""2853"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/16.jsonl
+16,Luxembourg,398,0,0,0,pre_match,5,[],"{""captain"": 3042}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/16.jsonl
+16,Luxembourg,399,8,0,0,set_piece,5,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/16.jsonl
+16,Luxembourg,400,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/16.jsonl
+16,Luxembourg,401,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/16.jsonl
+16,Luxembourg,402,62,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 12 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,403,62,0,0,pause,5,[],{},"Post 12 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,404,66,0,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/16.jsonl
+16,Luxembourg,405,66,0,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[3042, 2891]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,406,66,0,0,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/16.jsonl
+16,Luxembourg,407,76,0,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,408,76,0,0,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,409,76,0,0,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/16.jsonl
+16,Luxembourg,410,76,0,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[3034, 314]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,411,76,0,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2956, 2623]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,412,76,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2853, 2761]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,413,76,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2797, 2752]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/16.jsonl
+16,Luxembourg,414,76,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/16.jsonl
+16,Luxembourg,415,79,0,0,set_piece,0,[],"{""taker"": 2752}",Best offered shooting with passing as tie-break,logs/16.jsonl
+16,Luxembourg,416,80,0,0,set_piece,0,[],"{""taker"": 2968}",Best offered crossing with passing as tie-break,logs/16.jsonl
+16,Luxembourg,417,82,0,0,set_piece,0,[],"{""taker"": 2752}",Best offered shooting with passing as tie-break,logs/16.jsonl
+16,Luxembourg,418,93,0,1,pause,0,[],"{""edit_only"": true, ""positions"": {""2623"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/16.jsonl
+16,Luxembourg,419,93,0,1,pause,0,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/16.jsonl
+16,Luxembourg,420,93,0,1,pause,0,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/16.jsonl
+16,Luxembourg,421,93,0,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/16.jsonl
+16,Luxembourg,422,95,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/16.jsonl
+17,Cyprus,423,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[314, 3034], [2760, 2589], [2968, 2829], [2633, 2596], [2623, 2893], [2634, 2598], [2891, 2983], [2752, 2966]]}","Refresh starters by role, condition and opponent front line",logs/17.jsonl
+17,Cyprus,424,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2628, 2617], [314, 2620], [2956, 2632], [2828, 2633], [3042, 2612], [2797, 2752]]}","Cover keeper, back four, central and wide midfield and striker",logs/17.jsonl
+17,Cyprus,425,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/17.jsonl
+17,Cyprus,426,0,0,0,pre_match,5,[],"{""captain"": 3034}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/17.jsonl
+17,Cyprus,427,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/17.jsonl
+17,Cyprus,428,34,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/17.jsonl
+17,Cyprus,429,46,0,1,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/17.jsonl
+17,Cyprus,430,46,0,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/17.jsonl
+17,Cyprus,431,62,0,1,pause,5,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/17.jsonl
+17,Cyprus,432,62,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/17.jsonl
+17,Cyprus,433,76,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/17.jsonl
+17,Cyprus,434,76,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,435,76,0,1,pause,5,[],{},"Post 7 energy 7 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,436,79,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/17.jsonl
+17,Cyprus,437,79,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2966, 2752]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,438,79,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2761, 2624]]}","Post 7 energy 7 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,439,79,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2598, 2633]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,440,79,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2620]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,441,79,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2589, 2682]]}","Post 3 energy 7 to 13. Injury False, booked False.",logs/17.jsonl
+17,Cyprus,442,79,0,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/17.jsonl
+17,Cyprus,443,92,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/17.jsonl
+18,Albania,444,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2619, 3034], [2682, 2589], [2893, 2706], [2624, 2968], [2633, 2612], [2752, 3043]]}","Refresh starters by role, condition and opponent front line",logs/18.jsonl
+18,Albania,445,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2619, 314], [2682, 2621], [2761, 2759], [2633, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/18.jsonl
+18,Albania,446,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2596"": 5}}",Restore assigned posts after exchanges,logs/18.jsonl
+18,Albania,447,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Keep ball against a thinner defence. Zone without an eligible standout threat.,logs/18.jsonl
+18,Albania,448,0,0,0,pre_match,5,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/18.jsonl
+18,Albania,449,6,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,450,13,0,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/18.jsonl
+18,Albania,451,13,0,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/18.jsonl
+18,Albania,452,13,0,2,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,453,23,0,2,set_piece,5,[],"{""taker"": 2983}",Best offered crossing with passing as tie-break,logs/18.jsonl
+18,Albania,454,27,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/18.jsonl
+18,Albania,455,27,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Return to starting plan,logs/18.jsonl
+18,Albania,456,27,1,2,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,457,30,1,2,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,458,37,1,3,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/18.jsonl
+18,Albania,459,37,1,3,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Push for a goal,logs/18.jsonl
+18,Albania,460,37,1,3,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,461,45,1,3,set_piece,5,[],"{""taker"": 3043}",Best offered shooting with passing as tie-break,logs/18.jsonl
+18,Albania,462,46,1,3,half_time,5,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Opponent down a player.,logs/18.jsonl
+18,Albania,463,46,1,3,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,464,62,1,3,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,465,62,1,3,pause,5,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,466,64,1,3,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/18.jsonl
+18,Albania,467,64,1,3,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2620, 314]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,468,64,1,3,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,469,67,1,3,set_piece,4,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/18.jsonl
+18,Albania,470,69,1,4,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,471,69,1,4,pause,4,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,472,70,1,4,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/18.jsonl
+18,Albania,473,70,1,4,substitution,4,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/18.jsonl
+18,Albania,474,70,1,4,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2589, 2621]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,475,70,1,4,substitution,3,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,476,76,1,4,pause,3,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,477,76,1,4,pause,3,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,478,80,1,4,substitution_opportunity,3,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/18.jsonl
+18,Albania,479,80,1,4,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[3043, 2966]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,480,80,1,4,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2829, 2821]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,481,80,1,4,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2612, 3042]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/18.jsonl
+18,Albania,482,80,1,4,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,483,92,1,4,pause,0,[],"{""edit_only"": true, ""own_tactics"": {""314"": {""4"": false}}}",Booked player on hard tackling. Switch him to avoid injury.,logs/18.jsonl
+18,Albania,484,92,1,4,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/18.jsonl
+18,Albania,485,93,1,4,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/18.jsonl
+19,Russia,486,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2760], [2621, 2589], [2706, 2829], [2966, 2598], [314, 3043]]}","Refresh starters by role, condition and opponent front line",logs/19.jsonl
+19,Russia,487,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2821"": 2, ""2596"": 5, ""2983"": 7, ""3042"": 9}}",Restore assigned posts after exchanges,logs/19.jsonl
+19,Russia,488,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2821"": 591}}",Set opening instructions for balanced. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/19.jsonl
+19,Russia,489,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2760"": {""4"": null}, ""2821"": {""1"": null}, ""2983"": {""2"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/19.jsonl
+19,Russia,490,0,0,0,pre_match,2,[],"{""captain"": 3042}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/19.jsonl
+19,Russia,491,14,0,0,set_piece,2,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/19.jsonl
+19,Russia,492,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/19.jsonl
+19,Russia,493,46,0,0,half_time,2,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. No shots against three or more.,logs/19.jsonl
+19,Russia,494,46,0,0,half_time,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",No shots against three or more. Push forward.,logs/19.jsonl
+19,Russia,495,46,0,0,half_time,2,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",No shots against three or more. Push forward.,logs/19.jsonl
+19,Russia,496,46,0,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/19.jsonl
+19,Russia,497,62,0,0,set_piece,2,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/19.jsonl
+19,Russia,498,62,0,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/19.jsonl
+19,Russia,499,62,0,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Return to starting plan,logs/19.jsonl
+19,Russia,500,62,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/19.jsonl
+19,Russia,501,72,0,0,set_piece,2,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/19.jsonl
+19,Russia,502,76,0,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/19.jsonl
+19,Russia,503,76,0,0,pause,2,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/19.jsonl
+19,Russia,504,76,0,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/19.jsonl
+19,Russia,505,76,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2621]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/19.jsonl
+19,Russia,506,76,0,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/19.jsonl
+19,Russia,507,91,0,0,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/19.jsonl
+20,Sweden,508,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2621, 2589]]}","Refresh starters by role, condition and opponent front line",logs/20.jsonl
+20,Sweden,509,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2596"": 5, ""2598"": 6, ""2983"": 9, ""3042"": 12}}",Restore assigned posts after exchanges,logs/20.jsonl
+20,Sweden,510,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2821"": 540}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/20.jsonl
+20,Sweden,511,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2598"": {""2"": false, ""3"": false}, ""2983"": {""2"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/20.jsonl
+20,Sweden,512,0,0,0,pre_match,2,[],"{""captain"": 3042}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/20.jsonl
+20,Sweden,513,4,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,514,19,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,515,22,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,516,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,517,31,1,2,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,518,41,1,3,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/20.jsonl
+20,Sweden,519,41,1,3,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,520,46,1,3,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,521,62,1,3,pause,2,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/20.jsonl
+20,Sweden,522,62,1,3,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,523,74,2,3,pause,2,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/20.jsonl
+20,Sweden,524,74,2,3,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Sweden,525,74,2,3,pause,2,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Sweden,526,75,2,3,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/20.jsonl
+20,Sweden,527,75,2,3,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2621]]}","Post 3 energy 8 to 14. Injury False, booked False.",logs/20.jsonl
+20,Sweden,528,75,2,3,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[3042, 2612]]}","Post 12 energy 8 to 12. Injury False, booked False.",logs/20.jsonl
+20,Sweden,529,75,2,3,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,530,76,2,3,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/20.jsonl
+20,Sweden,531,91,2,3,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/20.jsonl
+21,N.Ireland,532,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2821"": 1, ""2829"": 2, ""2968"": 4, ""2596"": 5, ""2983"": 7, ""2598"": 8}}",Restore assigned posts after exchanges,logs/21.jsonl
+21,N.Ireland,533,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2829"": 371}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/21.jsonl
+21,N.Ireland,534,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2829"": {""1"": null}, ""2968"": {""1"": false, ""2"": null, ""3"": null}, ""2983"": {""2"": true}, ""2598"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/21.jsonl
+21,N.Ireland,535,0,0,0,pre_match,2,[],"{""captain"": 3043}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/21.jsonl
+21,N.Ireland,536,21,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,537,30,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,538,43,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,539,46,2,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,540,62,2,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/21.jsonl
+21,N.Ireland,541,62,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,542,71,2,0,set_piece,2,[],"{""taker"": 2696}",Best offered kicking with passing as tie-break,logs/21.jsonl
+21,N.Ireland,543,76,2,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 13. Injury False, booked False.",logs/21.jsonl
+21,N.Ireland,544,76,2,0,pause,2,[],{},"Post 3 energy 7 to 13. Injury False, booked False.",logs/21.jsonl
+21,N.Ireland,545,79,3,0,pause,2,[],{},"Post 3 energy 7 to 13. Injury False, booked False.",logs/21.jsonl
+21,N.Ireland,546,79,3,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/21.jsonl
+21,N.Ireland,547,79,3,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2621, 2589]]}","Post 3 energy 7 to 13. Injury False, booked False.",logs/21.jsonl
+21,N.Ireland,548,79,3,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2612, 3042]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/21.jsonl
+21,N.Ireland,549,79,3,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,550,86,4,0,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/21.jsonl
+21,N.Ireland,551,91,4,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/21.jsonl
+22,Germany,552,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2821"": 2, ""2829"": 4, ""2968"": 6, ""3042"": 9}}",Restore assigned posts after exchanges,logs/22.jsonl
+22,Germany,553,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2821"": 240}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/22.jsonl
+22,Germany,554,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2829"": {""1"": false}, ""2968"": {""1"": null, ""2"": false, ""3"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/22.jsonl
+22,Germany,555,0,0,0,pre_match,2,[],"{""captain"": 3042}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/22.jsonl
+22,Germany,556,5,0,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,557,25,0,1,set_piece,2,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/22.jsonl
+22,Germany,558,29,0,2,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/22.jsonl
+22,Germany,559,29,0,2,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,560,30,0,2,pause,2,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. No shots against three or more.,logs/22.jsonl
+22,Germany,561,30,0,2,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,562,46,0,2,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,563,52,1,2,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,564,62,1,2,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,565,76,1,2,pause,2,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/22.jsonl
+22,Germany,566,76,1,2,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Germany,567,76,1,2,pause,2,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/22.jsonl
+22,Germany,568,79,1,2,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/22.jsonl
+22,Germany,569,79,1,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/22.jsonl
+22,Germany,570,79,1,2,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/22.jsonl
+22,Germany,571,92,1,2,set_piece,1,[],"{""taker"": 2696}",Best offered kicking with passing as tie-break,logs/22.jsonl
+22,Germany,572,92,1,2,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/22.jsonl
+23,Sweden,573,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2621, 2589]]}","Refresh starters by role, condition and opponent front line",logs/23.jsonl
+23,Sweden,574,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2596"": 5, ""2598"": 6, ""2983"": 9, ""3042"": 12}}",Restore assigned posts after exchanges,logs/23.jsonl
+23,Sweden,575,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2821"": 540}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/23.jsonl
+23,Sweden,576,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2598"": {""2"": false, ""3"": false}, ""2983"": {""2"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/23.jsonl
+23,Sweden,577,0,0,0,pre_match,2,[],"{""captain"": 3042}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/23.jsonl
+23,Sweden,578,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/23.jsonl
+23,Sweden,579,35,0,0,set_piece,2,[],"{""taker"": 2589}",Best offered kicking with passing as tie-break,logs/23.jsonl
+23,Sweden,580,39,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/23.jsonl
+23,Sweden,581,46,1,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/23.jsonl
+23,Sweden,582,62,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/23.jsonl
+23,Sweden,583,62,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/23.jsonl
+23,Sweden,584,76,1,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/23.jsonl
+23,Sweden,585,76,1,1,pause,2,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/23.jsonl
+23,Sweden,586,91,2,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/23.jsonl
+23,Sweden,587,91,2,1,pause,2,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/23.jsonl
+23,Sweden,588,91,2,1,post_match,2,[],"{""post_match_exit"": true}",Close review and complete round,logs/23.jsonl
+24,England,589,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2829, 2896], [2968, 2594], [3042, 2853]]}","Refresh starters by role, condition and opponent front line",logs/24.jsonl
+24,England,590,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2628, 2807], [3034, 2630], [3052, 2829], [2706, 2761], [2759, 2968], [2966, 2636]]}","Cover keeper, back four, central and wide midfield and striker",logs/24.jsonl
+24,England,591,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2589"": 1, ""2821"": 4, ""2598"": 8}}",Restore assigned posts after exchanges,logs/24.jsonl
+24,England,592,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": true, ""8"": true}, ""marking"": {""2760"": 171}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/24.jsonl
+24,England,593,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2589"": {""1"": null}, ""2760"": {""4"": true}, ""2896"": {""1"": null, ""2"": null, ""4"": true}, ""2821"": {""1"": false}, ""2598"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/24.jsonl
+24,England,594,0,0,0,pre_match,5,[],"{""captain"": 3043}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/24.jsonl
+24,England,595,14,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,596,25,0,0,set_piece,5,[],"{""taker"": 3043}",Best offered penalties with passing as tie-break,logs/24.jsonl
+24,England,597,25,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,598,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,599,46,1,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,600,53,1,0,set_piece,5,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/24.jsonl
+24,England,601,62,1,0,pause,5,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/24.jsonl
+24,England,602,62,1,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 4 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,603,62,1,0,pause,5,[],{},"Post 4 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,604,66,2,0,pause,5,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,605,67,2,0,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/24.jsonl
+24,England,606,67,2,0,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2594, 2621]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,607,67,2,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2821, 2829]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,608,67,2,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2598, 2968]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/24.jsonl
+24,England,609,67,2,0,substitution,2,[],"{""edit_only"": true, ""positions"": {""2968"": 8}}",Restore vacated role after emergency exchange,logs/24.jsonl
+24,England,610,67,2,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2896, 2630]]}","Post 2 energy 8 to 13. Injury False, booked False.",logs/24.jsonl
+24,England,611,67,2,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,612,76,2,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 7 to 11. Injury False, booked False.",logs/24.jsonl
+24,England,613,76,2,0,pause,1,[],{},"Post 7 energy 7 to 11. Injury False, booked False.",logs/24.jsonl
+24,England,614,77,2,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/24.jsonl
+24,England,615,77,2,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2853, 2761]]}","Post 7 energy 7 to 11. Injury False, booked False.",logs/24.jsonl
+24,England,616,77,2,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,617,87,2,0,pause,0,[2829],{},"Hold under condition, cover and remaining-budget rules.",logs/24.jsonl
+24,England,618,94,2,0,post_match,0,[2829],"{""post_match_exit"": true}",Close review and complete round,logs/24.jsonl
+25,Spain,619,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2696, 2628], [2589, 2631], [2829, 2706], [2761, 2853], [2983, 2603], [2968, 2838]]}","Refresh starters by role, condition and opponent front line",logs/25.jsonl
+25,Spain,620,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2896, 2899], [2821, 3056], [2761, 2759], [2612, 2642], [2636, 2966]]}","Cover keeper, back four, central and wide midfield and striker",logs/25.jsonl
+25,Spain,621,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2630"": 520}}",Set opening instructions for balanced. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/25.jsonl
+25,Spain,622,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2760"": {""4"": null}, ""2630"": {""2"": null}, ""2631"": {""1"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/25.jsonl
+25,Spain,623,0,0,0,pre_match,2,[],"{""captain"": 3043}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/25.jsonl
+25,Spain,624,4,0,0,set_piece,2,[],"{""taker"": 2630}",Best offered kicking with passing as tie-break,logs/25.jsonl
+25,Spain,625,17,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,626,24,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,627,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,628,46,1,1,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,629,54,2,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,630,62,2,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,631,76,2,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/25.jsonl
+25,Spain,632,76,2,1,pause,2,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/25.jsonl
+25,Spain,633,78,2,2,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/25.jsonl
+25,Spain,634,78,2,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2630, 2899]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Spain,635,78,2,2,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/25.jsonl
+25,Spain,636,78,2,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2621, 2594]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/25.jsonl
+25,Spain,637,78,2,2,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,638,86,3,2,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/25.jsonl
+25,Spain,639,91,3,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/25.jsonl
+26,Turkey,640,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2628, 2696], [2899, 3034], [2631, 2821], [2853, 2759]]}","Refresh starters by role, condition and opponent front line",logs/26.jsonl
+26,Turkey,641,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2807, 2875], [2621, 2589], [3056, 2597], [2853, 2761], [2598, 2968], [2642, 2612]]}","Cover keeper, back four, central and wide midfield and striker",logs/26.jsonl
+26,Turkey,642,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/26.jsonl
+26,Turkey,643,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/26.jsonl
+26,Turkey,644,0,0,0,pre_match,2,[],"{""captain"": 3034}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/26.jsonl
+26,Turkey,645,22,0,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,646,30,0,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,647,35,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,648,43,2,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,649,43,2,1,pause,2,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,650,44,2,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/26.jsonl
+26,Turkey,651,44,2,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[3043, 2966]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,652,44,2,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,653,46,2,1,half_time,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,654,62,2,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/26.jsonl
+26,Turkey,655,62,2,1,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,656,76,2,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,657,76,2,1,pause,1,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,658,76,2,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/26.jsonl
+26,Turkey,659,76,2,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2594, 2589]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/26.jsonl
+26,Turkey,660,76,2,1,substitution,0,[],"{""edit_only"": true, ""positions"": {""2589"": 3}}",Restore vacated role after emergency exchange,logs/26.jsonl
+26,Turkey,661,76,2,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/26.jsonl
+26,Turkey,662,93,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/26.jsonl
+27,Malta,663,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2589, 2899], [2821, 2598], [2706, 2641], [2603, 3022]]}","Refresh starters by role, condition and opponent front line",logs/27.jsonl
+27,Malta,664,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2589, 2894], [2623, 2583]]}","Cover keeper, back four, central and wide midfield and striker",logs/27.jsonl
+27,Malta,665,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/27.jsonl
+27,Malta,666,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": true}, ""2760"": {""4"": true}, ""2899"": {""2"": null, ""4"": true}, ""2641"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/27.jsonl
+27,Malta,667,0,0,0,pre_match,5,[],"{""captain"": 2899}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/27.jsonl
+27,Malta,668,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,669,46,0,0,half_time,5,[],"{""edit_only"": true, ""substitutions"": [[2759, 2761]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,670,46,0,0,half_time,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,671,59,0,1,pause,4,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/27.jsonl
+27,Malta,672,59,0,1,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,673,62,0,1,pause,4,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/27.jsonl
+27,Malta,674,62,0,1,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,675,72,0,2,pause,4,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/27.jsonl
+27,Malta,676,72,0,2,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,677,72,0,2,pause,4,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,678,73,0,2,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/27.jsonl
+27,Malta,679,73,0,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[3034, 2894]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,680,73,0,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2966, 3043]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,681,73,0,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2598, 2968]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/27.jsonl
+27,Malta,682,73,0,2,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,683,76,0,2,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/27.jsonl
+27,Malta,684,93,0,2,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/27.jsonl
+28,Wales,685,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2899, 2589], [2761, 2821], [2968, 2893], [2838, 2665], [2641, 2612], [3043, 2966]]}","Refresh starters by role, condition and opponent front line",logs/28.jsonl
+28,Wales,686,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[3034, 2619], [2899, 2682], [2583, 2623], [2759, 2761], [2641, 2642], [3043, 2797]]}","Cover keeper, back four, central and wide midfield and striker",logs/28.jsonl
+28,Wales,687,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2596"": 5}}",Restore assigned posts after exchanges,logs/28.jsonl
+28,Wales,688,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": true, ""8"": true}, ""marking"": {""2894"": 620}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/28.jsonl
+28,Wales,689,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2589"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/28.jsonl
+28,Wales,690,0,0,0,pre_match,5,[],"{""captain"": 2894}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/28.jsonl
+28,Wales,691,12,0,0,set_piece,5,[],"{""taker"": 2665}",Best offered shooting with passing as tie-break,logs/28.jsonl
+28,Wales,692,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,693,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,694,52,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/28.jsonl
+28,Wales,695,52,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,696,55,1,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": false}}",Return to starting plan,logs/28.jsonl
+28,Wales,697,55,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,698,62,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,699,75,1,1,set_piece,5,[],"{""taker"": 2894}",Best offered kicking with passing as tie-break,logs/28.jsonl
+28,Wales,700,76,1,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,701,76,1,1,pause,5,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,702,78,1,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/28.jsonl
+28,Wales,703,78,1,1,substitution,5,[],"{""edit_only"": true, ""own_tactics"": {""2894"": {""4"": false}}}",Booked player on hard tackling. Switch him to avoid injury.,logs/28.jsonl
+28,Wales,704,78,1,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2894, 2619]]}","Post 2 energy 7 to 14. Injury False, booked True.",logs/28.jsonl
+28,Wales,705,78,1,1,substitution,4,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/28.jsonl
+28,Wales,706,78,1,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2966, 2797]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,707,78,1,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2821, 2597]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,708,78,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2612, 2642]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,709,78,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2596, 2623]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/28.jsonl
+28,Wales,710,78,1,1,substitution,0,[],"{""edit_only"": true, ""positions"": {""2623"": 5}}",Restore vacated role after emergency exchange,logs/28.jsonl
+28,Wales,711,78,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,712,95,1,2,pause,0,[],"{""edit_only"": true, ""positions"": {""2623"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/28.jsonl
+28,Wales,713,95,1,2,pause,0,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/28.jsonl
+28,Wales,714,95,1,2,pause,0,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/28.jsonl
+28,Wales,715,95,1,2,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/28.jsonl
+28,Wales,716,95,1,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/28.jsonl
+29,Romania,717,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2696, 2807], [2760, 3034], [2589, 2594], [2597, 2631], [2665, 2598], [2642, 2962], [3022, 2641]]}","Refresh starters by role, condition and opponent front line",logs/29.jsonl
+29,Romania,718,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2696, 2628], [2682, 2707], [2761, 2853], [2665, 2968], [2612, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/29.jsonl
+29,Romania,719,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2623"": 5}}",Restore assigned posts after exchanges,logs/29.jsonl
+29,Romania,720,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 470}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/29.jsonl
+29,Romania,721,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2623"": {""1"": false, ""2"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/29.jsonl
+29,Romania,722,0,0,0,pre_match,5,[],"{""captain"": 2962}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/29.jsonl
+29,Romania,723,13,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,724,21,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,725,29,1,0,set_piece,5,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/29.jsonl
+29,Romania,726,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,727,44,1,0,set_piece,5,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/29.jsonl
+29,Romania,728,45,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,729,46,1,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,730,59,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/29.jsonl
+29,Romania,731,59,1,2,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,732,62,1,2,pause,5,[],"{""edit_only"": true, ""positions"": {""2623"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/29.jsonl
+29,Romania,733,62,1,2,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,734,76,1,2,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/29.jsonl
+29,Romania,735,76,1,2,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,736,76,1,2,pause,5,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,737,77,1,2,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/29.jsonl
+29,Romania,738,77,1,2,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[3034, 2894]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,739,77,1,2,substitution,4,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/29.jsonl
+29,Romania,740,77,1,2,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2797, 2966]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,741,77,1,2,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2594, 2707]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,742,77,1,2,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2598, 2968]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/29.jsonl
+29,Romania,743,77,1,2,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2631, 2821]]}","Post 4 energy 8 to 11. Injury False, booked False.",logs/29.jsonl
+29,Romania,744,77,1,2,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/29.jsonl
+29,Romania,745,92,1,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/29.jsonl
+30,Iceland,746,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2807, 2628], [2894, 3034], [2707, 2589], [2821, 2829], [2893, 2956], [2968, 2706], [2623, 2838], [2962, 2727], [2641, 3022]]}","Refresh starters by role, condition and opponent front line",logs/30.jsonl
+30,Iceland,747,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2894, 2760], [2594, 2621], [2821, 2597], [2853, 2624], [2598, 2968], [2797, 3043]]}","Cover keeper, back four, central and wide midfield and striker",logs/30.jsonl
+30,Iceland,748,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""3034"": 291}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/30.jsonl
+30,Iceland,749,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": null}, ""2619"": {""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/30.jsonl
+30,Iceland,750,0,0,0,pre_match,2,[],"{""captain"": 3034}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/30.jsonl
+30,Iceland,751,6,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,752,14,1,0,set_piece,2,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/30.jsonl
+30,Iceland,753,23,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,754,30,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,755,44,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,756,46,2,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,757,55,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,758,62,2,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/30.jsonl
+30,Iceland,759,62,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,760,71,2,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,761,71,2,1,pause,2,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,762,71,2,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/30.jsonl
+30,Iceland,763,71,2,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2760]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,764,71,2,1,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/30.jsonl
+30,Iceland,765,71,2,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,766,76,2,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,767,76,2,1,pause,1,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,768,83,2,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/30.jsonl
+30,Iceland,769,83,2,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2966, 3043]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/30.jsonl
+30,Iceland,770,83,2,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/30.jsonl
+30,Iceland,771,94,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/30.jsonl
+31,Iceland,772,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2589, 2594], [2829, 2821], [2838, 2853], [2727, 2828], [3022, 2678], [3043, 2966]]}","Refresh starters by role, condition and opponent front line",logs/31.jsonl
+31,Iceland,773,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2807, 2696], [2632, 2596], [2624, 2759], [3042, 2612], [3043, 2752]]}","Cover keeper, back four, central and wide midfield and striker",logs/31.jsonl
+31,Iceland,774,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": false, ""7"": false, ""8"": true}, ""marking"": {""2760"": 291}}",Set opening instructions for guard. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/31.jsonl
+31,Iceland,775,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2760"": {""4"": null}, ""2828"": {""2"": true, ""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/31.jsonl
+31,Iceland,776,0,0,0,pre_match,2,[],"{""captain"": 2828}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/31.jsonl
+31,Iceland,777,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/31.jsonl
+31,Iceland,778,42,0,1,pause,2,[],"{""edit_only"": true, ""positions"": {""2956"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. No shots against three or more.,logs/31.jsonl
+31,Iceland,779,42,0,1,pause,2,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",No shots against three or more. Push forward.,logs/31.jsonl
+31,Iceland,780,42,0,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 11. Injury False, booked False.",logs/31.jsonl
+31,Iceland,781,42,0,1,pause,2,[],{},"Post 2 energy 8 to 11. Injury False, booked False.",logs/31.jsonl
+31,Iceland,782,43,0,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/31.jsonl
+31,Iceland,783,43,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2760, 3034]]}","Post 2 energy 8 to 11. Injury False, booked False.",logs/31.jsonl
+31,Iceland,784,43,0,1,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/31.jsonl
+31,Iceland,785,43,0,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/31.jsonl
+31,Iceland,786,46,0,1,half_time,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/31.jsonl
+31,Iceland,787,62,0,1,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/31.jsonl
+31,Iceland,788,76,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/31.jsonl
+31,Iceland,789,76,0,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Iceland,790,76,0,1,pause,1,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Iceland,791,79,0,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/31.jsonl
+31,Iceland,792,79,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2966, 2752]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/31.jsonl
+31,Iceland,793,79,0,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/31.jsonl
+31,Iceland,794,91,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/31.jsonl
+32,Turkey,795,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2619, 2620], [2594, 2589], [2821, 2631], [2706, 2651], [2956, 2968], [2678, 2634], [2752, 3043]]}","Refresh starters by role, condition and opponent front line",logs/32.jsonl
+32,Turkey,796,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2760, 2586], [2594, 2953], [2596, 2583], [2759, 2624], [2956, 2662], [2966, 2752]]}","Cover keeper, back four, central and wide midfield and striker",logs/32.jsonl
+32,Turkey,797,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2651"": 5, ""2968"": 6}}",Restore assigned posts after exchanges,logs/32.jsonl
+32,Turkey,798,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": false, ""7"": false, ""8"": false}}",Set opening instructions for guard. Quick against four or more backs. Zone without an eligible standout threat.,logs/32.jsonl
+32,Turkey,799,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2620"": {""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/32.jsonl
+32,Turkey,800,0,0,0,pre_match,2,[],"{""captain"": 2620}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/32.jsonl
+32,Turkey,801,23,0,0,set_piece,2,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/32.jsonl
+32,Turkey,802,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/32.jsonl
+32,Turkey,803,46,0,0,half_time,2,[],"{""edit_only"": true, ""substitutions"": [[2853, 2624]]}","Post 7 energy 6 to 14. Injury False, booked False.",logs/32.jsonl
+32,Turkey,804,46,0,0,half_time,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/32.jsonl
+32,Turkey,805,62,0,0,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/32.jsonl
+32,Turkey,806,76,0,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/32.jsonl
+32,Turkey,807,76,0,0,pause,1,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/32.jsonl
+32,Turkey,808,80,0,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/32.jsonl
+32,Turkey,809,80,0,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2589, 2953]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/32.jsonl
+32,Turkey,810,80,0,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/32.jsonl
+32,Turkey,811,89,1,0,pause,0,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/32.jsonl
+32,Turkey,812,89,1,0,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/32.jsonl
+32,Turkey,813,95,1,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/32.jsonl
+33,Spain,814,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[3034, 2760], [2620, 2619], [2953, 2589], [2651, 2632], [2624, 2706], [2828, 2759]]}","Refresh starters by role, condition and opponent front line",logs/33.jsonl
+33,Spain,815,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2696, 2617], [3034, 2894], [2953, 2621], [2829, 2597], [2583, 2596], [2853, 2750], [2662, 2603], [2752, 2797]]}","Cover keeper, back four, central and wide midfield and striker",logs/33.jsonl
+33,Spain,816,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2968"": 8}}",Restore assigned posts after exchanges,logs/33.jsonl
+33,Spain,817,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": false, ""3"": false, ""4"": false, ""5"": false, ""6"": false, ""7"": false, ""8"": true}, ""marking"": {""2760"": 510}}",Set opening instructions for guard. Keep ball against a thinner defence. Best central marker tracks strongest finisher.,logs/33.jsonl
+33,Spain,818,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2968"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/33.jsonl
+33,Spain,819,0,0,0,pre_match,2,[],"{""captain"": 3043}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/33.jsonl
+33,Spain,820,12,0,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,821,17,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,822,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,823,46,1,1,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,824,62,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,825,76,1,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 8 to 14. Injury False, booked False.",logs/33.jsonl
+33,Spain,826,76,1,1,pause,2,[],{},"Post 8 energy 8 to 14. Injury False, booked False.",logs/33.jsonl
+33,Spain,827,77,1,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/33.jsonl
+33,Spain,828,77,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2968, 2603]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/33.jsonl
+33,Spain,829,77,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2760, 2894]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/33.jsonl
+33,Spain,830,77,1,1,substitution,0,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/33.jsonl
+33,Spain,831,77,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,832,79,2,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,833,85,2,2,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/33.jsonl
+33,Spain,834,91,2,2,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/33.jsonl
+34,Argentina,835,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2628, 2807], [2894, 2760], [2619, 2586], [2589, 2594], [2631, 2821], [2632, 2956], [2706, 2893], [2759, 2838], [2603, 2641], [2634, 2982]]}","Refresh starters by role, condition and opponent front line",logs/34.jsonl
+34,Argentina,836,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2617, 2696], [2621, 2953], [2597, 3056], [2750, 2853], [2968, 2603], [2797, 2966]]}","Cover keeper, back four, central and wide midfield and striker",logs/34.jsonl
+34,Argentina,837,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2956"": 5}}",Restore assigned posts after exchanges,logs/34.jsonl
+34,Argentina,838,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 671}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/34.jsonl
+34,Argentina,839,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2760"": {""4"": true}, ""2586"": {""1"": null, ""2"": null, ""4"": true}, ""2982"": {""1"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/34.jsonl
+34,Argentina,840,0,0,0,pre_match,5,[],"{""captain"": 2893}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/34.jsonl
+34,Argentina,841,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,842,30,0,0,substitution_opportunity,5,[2641],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/34.jsonl
+34,Argentina,843,30,0,0,substitution,5,[2641],"{""edit_only"": true, ""positions"": {""2956"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Opponent down a player.,logs/34.jsonl
+34,Argentina,844,30,0,0,substitution,5,[2641],"{""edit_only"": true, ""substitutions"": [[2641, 2853]]}","Post 10 energy 0 to 13. Injury True, booked False.",logs/34.jsonl
+34,Argentina,845,30,0,0,substitution,4,[],"{""edit_only"": true, ""positions"": {""2853"": 10}}",Restore vacated role after emergency exchange,logs/34.jsonl
+34,Argentina,846,30,0,0,substitution,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,847,37,1,0,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,848,43,1,0,set_piece,4,[],"{""taker"": 3043}",Best offered shooting with passing as tie-break,logs/34.jsonl
+34,Argentina,849,43,2,0,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,850,46,2,0,half_time,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,851,62,2,0,pause,4,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/34.jsonl
+34,Argentina,852,62,2,0,pause,4,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,853,73,2,0,set_piece,4,[],"{""taker"": 2760}",Best offered kicking with passing as tie-break,logs/34.jsonl
+34,Argentina,854,76,2,0,pause,4,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,855,76,2,0,pause,4,[],{},"Post 2 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,856,86,2,0,substitution_opportunity,4,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/34.jsonl
+34,Argentina,857,86,2,0,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[3043, 2966]]}","Post 13 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,858,86,2,0,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2760, 2894]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,859,86,2,0,substitution,2,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/34.jsonl
+34,Argentina,860,86,2,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2594, 2953]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,861,86,2,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2821, 3056]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/34.jsonl
+34,Argentina,862,86,2,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/34.jsonl
+34,Argentina,863,93,2,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/34.jsonl
+35,Kenya,864,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2894, 2760], [2953, 2619], [3056, 2603], [2982, 2642], [2966, 2752]]}","Refresh starters by role, condition and opponent front line",logs/35.jsonl
+35,Kenya,865,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2696, 2617], [2894, 2620], [2594, 2589], [2821, 2597], [3056, 2759], [2641, 2598], [2982, 3042]]}","Cover keeper, back four, central and wide midfield and striker",logs/35.jsonl
+35,Kenya,866,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2956"": 5, ""2853"": 7}}",Restore assigned posts after exchanges,logs/35.jsonl
+35,Kenya,867,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 1520}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/35.jsonl
+35,Kenya,868,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2619"": {""4"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/35.jsonl
+35,Kenya,869,0,0,0,pre_match,5,[],"{""captain"": 2642}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/35.jsonl
+35,Kenya,870,6,0,0,set_piece,5,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/35.jsonl
+35,Kenya,871,17,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,872,28,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,873,30,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,874,46,1,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,875,62,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,876,76,1,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,877,76,1,1,pause,5,[],{},"Post 5 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,878,76,1,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/35.jsonl
+35,Kenya,879,76,1,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2956, 2623]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,880,76,1,1,substitution,4,[],"{""edit_only"": true, ""positions"": {""2623"": 5}}",Restore vacated role after emergency exchange,logs/35.jsonl
+35,Kenya,881,76,1,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2853, 2759]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,882,76,1,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2760, 2620]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,883,76,1,1,substitution,2,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/35.jsonl
+35,Kenya,884,76,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2642, 3042]]}","Post 12 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,885,76,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2603, 2598]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/35.jsonl
+35,Kenya,886,76,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/35.jsonl
+35,Kenya,887,91,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/35.jsonl
+36,Brazil,888,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2696], [2620, 2760], [2623, 2594], [2759, 2821], [3042, 2956], [2752, 2853], [2619, 2636]]}","Refresh starters by role, condition and opponent front line",logs/36.jsonl
+36,Brazil,889,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2620, 2894], [2597, 2953], [3042, 3056], [2752, 2750]]}","Cover keeper, back four, central and wide midfield and striker",logs/36.jsonl
+36,Brazil,890,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": true, ""4"": false, ""5"": false, ""6"": true, ""7"": true, ""8"": true}, ""marking"": {""2760"": 751}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/36.jsonl
+36,Brazil,891,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2636"": {""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/36.jsonl
+36,Brazil,892,0,0,0,pre_match,5,[],"{""captain"": 2893}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/36.jsonl
+36,Brazil,893,17,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,894,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,895,39,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,896,46,0,1,half_time,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/36.jsonl
+36,Brazil,897,46,0,1,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,898,62,0,1,pause,5,[],"{""edit_only"": true, ""positions"": {""2956"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/36.jsonl
+36,Brazil,899,62,0,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,900,76,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/36.jsonl
+36,Brazil,901,76,0,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Brazil,902,76,0,1,pause,5,[],{},"Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Brazil,903,77,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/36.jsonl
+36,Brazil,904,77,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2853, 2750]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Brazil,905,77,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[2760, 2894]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Brazil,906,77,0,1,substitution,3,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/36.jsonl
+36,Brazil,907,77,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2598, 2603]]}","Post 8 energy 8 to 14. Injury False, booked False.",logs/36.jsonl
+36,Brazil,908,77,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2821, 3056]]}","Post 4 energy 8 to 13. Injury False, booked False.",logs/36.jsonl
+36,Brazil,909,77,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2636, 3043]]}","Post 13 energy 8 to 11. Injury False, booked False.",logs/36.jsonl
+36,Brazil,910,77,0,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/36.jsonl
+36,Brazil,911,82,0,1,set_piece,0,[],"{""taker"": 2894}",Best offered kicking with passing as tie-break,logs/36.jsonl
+36,Brazil,912,88,0,1,set_piece,0,[],"{""taker"": 2894}",Best offered kicking with passing as tie-break,logs/36.jsonl
+36,Brazil,913,91,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/36.jsonl
+37,Indonesia,914,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2696, 2807], [2894, 3034], [3056, 2821], [2750, 2706], [2603, 2962], [2838, 2642]]}","Refresh starters by role, condition and opponent front line",logs/37.jsonl
+37,Indonesia,915,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[3056, 2631], [2838, 3042], [2636, 2966]]}","Cover keeper, back four, central and wide midfield and striker",logs/37.jsonl
+37,Indonesia,916,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2956"": 5}}",Restore assigned posts after exchanges,logs/37.jsonl
+37,Indonesia,917,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": false}}",Set opening instructions for balanced. Quick against four or more backs. Zone without an eligible standout threat.,logs/37.jsonl
+37,Indonesia,918,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""3034"": {""4"": true}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/37.jsonl
+37,Indonesia,919,0,0,0,pre_match,5,[],"{""captain"": 2642}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/37.jsonl
+37,Indonesia,920,23,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,921,30,1,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,922,30,1,0,set_piece,5,[],"{""taker"": 3034}",Best offered kicking with passing as tie-break,logs/37.jsonl
+37,Indonesia,923,46,1,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,924,53,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,925,62,1,1,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,926,76,1,1,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,927,76,1,1,pause,5,[],{},"Post 3 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,928,80,1,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/37.jsonl
+37,Indonesia,929,80,1,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2594, 2953]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,930,80,1,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[3043, 2966]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,931,80,1,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[3034, 2894]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,932,80,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2956, 2623]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,933,80,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2642, 3042]]}","Post 12 energy 8 to 12. Injury False, booked False.",logs/37.jsonl
+37,Indonesia,934,80,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,935,87,2,1,pause,0,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/37.jsonl
+37,Indonesia,936,87,2,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/37.jsonl
+37,Indonesia,937,93,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/37.jsonl
+38,Germany,938,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2617], [2894, 2597], [2953, 2760], [2821, 2589], [2623, 2929], [2706, 2956], [2893, 2853], [2962, 2603], [3042, 2838], [2966, 3043]]}","Refresh starters by role, condition and opponent front line",logs/38.jsonl
+38,Germany,939,0,0,0,pre_match,5,[],"{""edit_only"": true, ""substitutions"": [[2807, 2628], [2706, 2596], [2893, 2761], [2962, 2968], [2966, 2752]]}","Cover keeper, back four, central and wide midfield and striker",logs/38.jsonl
+38,Germany,940,0,0,0,pre_match,5,[],"{""edit_only"": true, ""positions"": {""2597"": 1}}",Restore assigned posts after exchanges,logs/38.jsonl
+38,Germany,941,0,0,0,pre_match,5,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 240}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/38.jsonl
+38,Germany,942,0,0,0,pre_match,5,[],"{""edit_only"": true, ""own_tactics"": {""2597"": {""1"": null}, ""2929"": {""1"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/38.jsonl
+38,Germany,943,0,0,0,pre_match,5,[],"{""captain"": 3043}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/38.jsonl
+38,Germany,944,30,0,0,set_piece,5,[],"{""taker"": 2597}",Best offered kicking with passing as tie-break,logs/38.jsonl
+38,Germany,945,30,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/38.jsonl
+38,Germany,946,46,0,0,half_time,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/38.jsonl
+38,Germany,947,62,0,0,pause,5,[],{},"Hold under condition, cover and remaining-budget rules.",logs/38.jsonl
+38,Germany,948,76,0,0,pause,5,[],"{""edit_only"": true, ""request_substitution"": true}","Post 8 energy 7 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,949,76,0,0,pause,5,[],{},"Post 8 energy 7 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,950,77,0,1,pause,5,[],"{""edit_only"": true, ""positions"": {""2597"": 6}}",Use the spare defender in midfield or move the holder behind the strikers. No shots against three or more.,logs/38.jsonl
+38,Germany,951,77,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",No shots against three or more. Push forward.,logs/38.jsonl
+38,Germany,952,77,0,1,pause,5,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",No shots against three or more. Push forward.,logs/38.jsonl
+38,Germany,953,77,0,1,pause,5,[],{},"Post 8 energy 7 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,954,78,0,1,substitution_opportunity,5,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/38.jsonl
+38,Germany,955,78,0,1,substitution,5,[],"{""edit_only"": true, ""substitutions"": [[2603, 2968]]}","Post 8 energy 7 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,956,78,0,1,substitution,4,[],"{""edit_only"": true, ""substitutions"": [[3043, 2752]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,957,78,0,1,substitution,3,[],"{""edit_only"": true, ""substitutions"": [[2956, 2596]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,958,78,0,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2929, 2631]]}","Post 4 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,959,78,0,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2853, 2761]]}","Post 7 energy 8 to 14. Injury False, booked False.",logs/38.jsonl
+38,Germany,960,78,0,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/38.jsonl
+38,Germany,961,91,0,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/38.jsonl
+39,Denmark,962,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2631, 2853], [2761, 2642], [2838, 3043]]}","Refresh starters by role, condition and opponent front line",logs/39.jsonl
+39,Denmark,963,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2597"": 4, ""2968"": 6, ""2853"": 6, ""2752"": 9}}",Restore assigned posts after exchanges,logs/39.jsonl
+39,Denmark,964,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 139}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/39.jsonl
+39,Denmark,965,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2760"": {""4"": null}, ""2586"": {""4"": null}, ""2597"": {""1"": false}, ""2968"": {""2"": false, ""3"": false}, ""2853"": {""2"": false, ""3"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/39.jsonl
+39,Denmark,966,0,0,0,pre_match,2,[],"{""captain"": 2752}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/39.jsonl
+39,Denmark,967,13,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,968,26,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,969,30,1,1,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,970,46,1,1,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,971,54,1,1,pause,2,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Opponent down a player.,logs/39.jsonl
+39,Denmark,972,54,1,1,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,973,54,1,1,pause,2,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,974,59,1,1,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/39.jsonl
+39,Denmark,975,59,1,1,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2760, 2896]]}","Post 2 energy 7 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,976,59,1,1,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/39.jsonl
+39,Denmark,977,59,1,1,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,978,62,1,1,pause,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,979,76,1,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 3 energy 8 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,980,76,1,1,pause,1,[],{},"Post 3 energy 8 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,981,78,1,1,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/39.jsonl
+39,Denmark,982,78,1,1,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2589, 2594]]}","Post 3 energy 7 to 14. Injury False, booked False.",logs/39.jsonl
+39,Denmark,983,78,1,1,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,984,85,2,1,pause,0,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/39.jsonl
+39,Denmark,985,85,2,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/39.jsonl
+39,Denmark,986,93,2,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/39.jsonl
+40,Trinidad/Tobago,987,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2586, 2760]]}","Refresh starters by role, condition and opponent front line",logs/40.jsonl
+40,Trinidad/Tobago,988,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2596"": 5}}",Restore assigned posts after exchanges,logs/40.jsonl
+40,Trinidad/Tobago,989,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 1220}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/40.jsonl
+40,Trinidad/Tobago,990,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2896"": {""4"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/40.jsonl
+40,Trinidad/Tobago,991,0,0,0,pre_match,2,[],"{""captain"": 2752}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/40.jsonl
+40,Trinidad/Tobago,992,21,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,993,30,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,994,46,1,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,995,62,1,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/40.jsonl
+40,Trinidad/Tobago,996,62,1,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 13. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,997,62,1,0,pause,2,[],{},"Post 2 energy 8 to 13. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,998,65,1,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/40.jsonl
+40,Trinidad/Tobago,999,65,1,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2896, 2586]]}","Post 2 energy 8 to 13. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,1000,65,1,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,1001,76,1,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 8 to 14. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,1002,76,1,0,pause,1,[],{},"Post 5 energy 8 to 14. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,1003,76,1,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/40.jsonl
+40,Trinidad/Tobago,1004,76,1,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[2596, 2956]]}","Post 5 energy 8 to 14. Injury False, booked False.",logs/40.jsonl
+40,Trinidad/Tobago,1005,76,1,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,1006,76,1,0,set_piece,0,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/40.jsonl
+40,Trinidad/Tobago,1007,90,1,1,pause,0,[],"{""edit_only"": true, ""tactics"": {""2"": true}}",Return to starting plan,logs/40.jsonl
+40,Trinidad/Tobago,1008,90,1,1,pause,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/40.jsonl
+40,Trinidad/Tobago,1009,93,1,1,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/40.jsonl
+41,Egypt,1010,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2752, 2631]]}","Refresh starters by role, condition and opponent front line",logs/41.jsonl
+41,Egypt,1011,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2597"": 1, ""2853"": 7, ""2968"": 8}}",Restore assigned posts after exchanges,logs/41.jsonl
+41,Egypt,1012,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 1390}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/41.jsonl
+41,Egypt,1013,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2597"": {""1"": null}, ""2853"": {""2"": true, ""3"": null}, ""2968"": {""2"": true, ""3"": null}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/41.jsonl
+41,Egypt,1014,0,0,0,pre_match,2,[],"{""captain"": 2642}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/41.jsonl
+41,Egypt,1015,8,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1016,14,1,0,set_piece,2,[],"{""taker"": 2597}",Best offered kicking with passing as tie-break,logs/41.jsonl
+41,Egypt,1017,30,1,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1018,46,1,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1019,52,1,0,set_piece,2,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/41.jsonl
+41,Egypt,1020,53,2,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1021,62,2,0,pause,2,[],"{""edit_only"": true, ""tactics"": {""2"": false}}",Protect lead,logs/41.jsonl
+41,Egypt,1022,62,2,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1023,62,2,0,pause,2,[],{},"Post 2 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1024,63,2,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/41.jsonl
+41,Egypt,1025,63,2,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2760, 2896]]}","Post 2 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1026,63,2,0,substitution,1,[],"{""edit_only"": true, ""tactics"": {""8"": false}}",Marker or target left the field. Revert to zone.,logs/41.jsonl
+41,Egypt,1027,63,2,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1028,76,2,0,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 13 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1029,76,2,0,pause,1,[],{},"Post 13 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1030,76,2,0,substitution_opportunity,1,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/41.jsonl
+41,Egypt,1031,76,2,0,substitution,1,[],"{""edit_only"": true, ""substitutions"": [[3043, 2752]]}","Post 13 energy 8 to 14. Injury False, booked False.",logs/41.jsonl
+41,Egypt,1032,76,2,0,substitution,0,[],"{""edit_only"": true, ""positions"": {""2752"": 13}}",Restore vacated role after emergency exchange,logs/41.jsonl
+41,Egypt,1033,76,2,0,substitution,0,[],{},"Hold under condition, cover and remaining-budget rules.",logs/41.jsonl
+41,Egypt,1034,76,2,0,set_piece,0,[],"{""taker"": 2597}",Best offered kicking with passing as tie-break,logs/41.jsonl
+41,Egypt,1035,91,2,0,post_match,0,[],"{""post_match_exit"": true}",Close review and complete round,logs/41.jsonl
+42,Paraguay,1036,0,0,0,pre_match,2,[],"{""edit_only"": true, ""substitutions"": [[2896, 2760], [2631, 3043]]}","Refresh starters by role, condition and opponent front line",logs/42.jsonl
+42,Paraguay,1037,0,0,0,pre_match,2,[],"{""edit_only"": true, ""positions"": {""2597"": 4, ""2968"": 6, ""2853"": 6, ""2752"": 9}}",Restore assigned posts after exchanges,logs/42.jsonl
+42,Paraguay,1038,0,0,0,pre_match,2,[],"{""edit_only"": true, ""tactics"": {""1"": false, ""2"": true, ""3"": false, ""4"": false, ""5"": false, ""6"": true, ""7"": false, ""8"": true}, ""marking"": {""2760"": 1131}}",Set opening instructions for balanced. Quick against four or more backs. Best central marker tracks strongest finisher.,logs/42.jsonl
+42,Paraguay,1039,0,0,0,pre_match,2,[],"{""edit_only"": true, ""own_tactics"": {""2597"": {""1"": false}, ""2968"": {""2"": false, ""3"": false}, ""2853"": {""2"": false, ""3"": false}}}","Push left, hold right. Short central distribution and quick flanks. Clear stale overrides. Trial hard centre-back tackling in friendlies.",logs/42.jsonl
+42,Paraguay,1040,0,0,0,pre_match,2,[],"{""captain"": 2642}","XI, posts and team tactics verified. Captain by leadership, then energy and caps.",logs/42.jsonl
+42,Paraguay,1041,3,0,0,set_piece,2,[],"{""taker"": 2853}",Best offered crossing with passing as tie-break,logs/42.jsonl
+42,Paraguay,1042,8,0,0,set_piece,2,[],"{""taker"": 2597}",Best offered kicking with passing as tie-break,logs/42.jsonl
+42,Paraguay,1043,30,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/42.jsonl
+42,Paraguay,1044,46,0,0,half_time,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/42.jsonl
+42,Paraguay,1045,62,0,0,pause,2,[],{},"Hold under condition, cover and remaining-budget rules.",logs/42.jsonl
+42,Paraguay,1046,76,0,0,pause,2,[],"{""edit_only"": true, ""request_substitution"": true}","Post 5 energy 8 to 13. Injury False, booked False.",logs/42.jsonl
+42,Paraguay,1047,76,0,0,pause,2,[],{},"Post 5 energy 8 to 13. Injury False, booked False.",logs/42.jsonl
+42,Paraguay,1048,78,0,0,substitution_opportunity,2,[],"{""opportunity"": ""accept""}",Open the bench to recheck availability,logs/42.jsonl
+42,Paraguay,1049,78,0,0,substitution,2,[],"{""edit_only"": true, ""substitutions"": [[2956, 2596]]}","Post 5 energy 7 to 13. Injury False, booked False.",logs/42.jsonl
+42,Paraguay,1050,78,0,0,substitution,1,[],{},"Hold under condition, cover and remaining-budget rules.",logs/42.jsonl
+42,Paraguay,1051,91,0,1,pause,1,[],"{""edit_only"": true, ""positions"": {""2596"": 9}}",Use the spare defender in midfield or move the holder behind the strikers. Chasing the match.,logs/42.jsonl
+42,Paraguay,1052,91,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""1"": true}}",Push for a goal,logs/42.jsonl
+42,Paraguay,1053,91,0,1,pause,1,[],"{""edit_only"": true, ""tactics"": {""5"": true}}",Push for a goal,logs/42.jsonl
+42,Paraguay,1054,91,0,1,pause,1,[],"{""edit_only"": true, ""request_substitution"": true}","Post 2 energy 7 to 13. Injury False, booked False.",logs/42.jsonl
+42,Paraguay,1055,91,0,1,pause,1,[],{},"Post 2 energy 7 to 13. Injury False, booked False.",logs/42.jsonl
+42,Paraguay,1056,91,0,1,post_match,1,[],"{""post_match_exit"": true}",Close review and complete round,logs/42.jsonl

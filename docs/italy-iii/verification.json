@@ -1,0 +1,104 @@
+{
+  "start": "3b6c0addbce2d22dbd434840c9008273b61ae84ee0f09f369078cd19e8d056ab",
+  "previous_finish": "3b6c0addbce2d22dbd434840c9008273b61ae84ee0f09f369078cd19e8d056ab",
+  "finish": "57f58ab8239a709605b08feb747bce3e07b92ef0f456bb2504b0da01700187d3",
+  "calendar": {
+    "stage": 2,
+    "season": 6,
+    "year": 2040,
+    "sacked": false
+  },
+  "results": [
+    {
+      "year": 2036,
+      "competition": "3rd place",
+      "count": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0
+    },
+    {
+      "year": 2036,
+      "competition": "friendly",
+      "count": 12,
+      "won": 2,
+      "drawn": 4,
+      "lost": 6
+    },
+    {
+      "year": 2036,
+      "competition": "group stage",
+      "count": 3,
+      "won": 1,
+      "drawn": 1,
+      "lost": 1
+    },
+    {
+      "year": 2036,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1
+    },
+    {
+      "year": 2036,
+      "competition": "semi-final",
+      "count": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1
+    },
+    {
+      "year": 2038,
+      "competition": "friendly",
+      "count": 9,
+      "won": 3,
+      "drawn": 1,
+      "lost": 5
+    },
+    {
+      "year": 2038,
+      "competition": "group stage",
+      "count": 3,
+      "won": 2,
+      "drawn": 1,
+      "lost": 0
+    },
+    {
+      "year": 2038,
+      "competition": "last 16",
+      "count": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1
+    },
+    {
+      "year": 2038,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1
+    }
+  ],
+  "total_matches": 42,
+  "decisions": 1056,
+  "changes": 139,
+  "screenshots": 428,
+  "history_matches": true,
+  "continuous_checkpoints": true,
+  "desk_attempts": 42,
+  "desk_accepted": 34,
+  "desk_outside": 0,
+  "restart_choices": 54,
+  "changed_defaults": 16,
+  "restart_types": {
+    "corner": 16,
+    "goal kick": 30,
+    "free kick": 7,
+    "penalty": 1
+  },
+  "captains": 13,
+  "boards": 665
+}
