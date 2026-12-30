@@ -67,7 +67,7 @@ for year,rs in byyear.items():
  if fin:
   groups=rd(f"logs/{rs[-1]['game']:02}-competition.json")['finals']
   if groups:fg=leader(groups[0]['rows'])
-  stage=fin[-1]['kind']
+  stage=fin[-1]['kind'].replace('qtr-final','quarter-final').replace('last 16','round of 16')
   outcome='Group stage · '+fg if stage=='group stage' else ('Eliminated in '+stage if fin[-1]['outcome']=='L' else 'Won '+stage)
  else:outcome='Did not qualify' if done else 'In progress'
  top.append(f"[{year}](cup-{year}.md) | {cup} | {pos} | {outcome} | {lastgame}")

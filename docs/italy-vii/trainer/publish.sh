@@ -1,6 +1,6 @@
 set -eu
 export THROUGH="$1"
-bash render.sh
+if [ ! -f "logs/$1-competition.json" ];then bash render.sh;fi
 python report.py
 python check.py
 python summary.py

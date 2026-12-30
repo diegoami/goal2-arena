@@ -138,4 +138,35 @@ game,year,kind,player,word,energy,came_on,next_game,next_energy,next_start
 58,2032,friendly,G Giuliani,2629,14,False,59,14,False
 58,2032,friendly,E Giordano,2817,14,False,59,14,False
 59,2032,group stage,L Pellegrini,2614,11,False,60,10,False
-61,2032,group stage,C Moretti,2580,13,False,,,
+61,2032,group stage,C Moretti,2580,13,False,62,13,False
+62,2034,friendly,P Vierchowod,314,14,False,63,9,False
+62,2034,friendly,E Russo,2562,14,False,63,14,False
+62,2034,friendly,P Fontana,2582,14,False,63,11,False
+62,2034,friendly,D Amato,2622,14,False,63,8,False
+62,2034,friendly,S Rossi,2641,14,True,63,7,False
+62,2034,friendly,P Martino,2718,13,False,63,4,False
+62,2034,friendly,F Farina,3017,14,True,63,10,False
+64,2034,friendly,G Stroppa,315,14,False,65,10,False
+64,2034,friendly,L Mazza,2624,14,False,65,13,False
+65,2034,friendly,R Baggio,318,14,False,66,4,False
+65,2034,friendly,S Rossi,2561,14,False,66,14,True
+65,2034,friendly,D Greco,2570,14,False,66,14,False
+65,2034,friendly,G Cattaneo,2620,14,True,66,14,True
+65,2034,friendly,B Grasso,2768,13,False,66,14,False
+65,2034,friendly,L Mazza,2784,13,False,66,11,False
+65,2034,friendly,E Giordano,2817,14,False,66,6,False
+67,2034,friendly,D Albertini,307,14,False,68,6,False
+67,2034,friendly,G Stroppa,315,10,False,68,14,True
+67,2034,friendly,L Sanna,2616,14,False,68,3,False
+67,2034,friendly,L Mazza,2624,14,False,68,14,True
+67,2034,friendly,E Russo,2882,14,False,68,5,False
+69,2034,qualifying,L Galli,2668,14,False,70,8,False
+69,2034,qualifying,L Galli,2828,14,False,70,11,False
+70,2034,qualifying,L Galli,2828,11,True,71,14,True
+72,2034,friendly,P Palmieri,2636,14,True,73,14,True
+75,2034,friendly,L Mazza,2784,14,False,76,13,False
+76,2034,friendly,L Montanari,2634,13,False,77,8,False
+76,2034,friendly,E Giordano,2817,14,False,77,9,False
+76,2034,friendly,V De Santis,2998,13,False,77,14,True
+77,2034,group stage,P Vierchowod,314,14,True,78,14,True
+77,2034,group stage,C Moretti,3060,14,True,78,14,True
