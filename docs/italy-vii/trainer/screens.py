@@ -28,7 +28,7 @@ def desk(path,name):
 for file in sorted(Path('logs').glob('*.jsonl')):
  k=file.stem
  if int(k)>int(os.environ.get("THROUGH",999)):continue
- if not Path('states/'+k+'.native').exists() or Path('logs/'+k+'-names.json').exists():continue
+ if (not Path('states/'+k+'.native').exists() and not Path('logs/'+k+'-terminal.json').exists()) or Path('logs/'+k+'-names.json').exists():continue
  rows=[json.loads(l) for l in file.read_text().splitlines()]
  if not rows or rows[-1]['kind'] not in ['result','end']:continue
  path=Path('states/%02d.native'%(int(k)-1))

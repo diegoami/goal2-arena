@@ -317,6 +317,7 @@ try:
    print('END',cal);break
   fixtures=country_fixtures(a.calendar()[0],16)
   play(m)
+  if a.calendar()[1]['sacked']:break
   past.append(learning.memo(path,7))
   i+=1
 finally:a.worker.close()

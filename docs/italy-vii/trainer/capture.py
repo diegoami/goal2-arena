@@ -26,6 +26,17 @@ def roster(i,a,n,d):
 def end(i,a,m):
  r=m.result()
  a.send('resume')
+ image,cal=a.calendar()
+ if cal["sacked"]:
+  # A dismissed manager has no playable native save. Preserve the final result first.
+  state=a.worker.session.state
+  h=canonical_hash(state)
+  terminal=dict(**cal,active=image.managed_countries(),hash=h)
+  Path(f'private/{i:02}-terminal.json').write_text(json.dumps(state))
+  Path(f'logs/{i:02}-terminal.json').write_text(json.dumps(terminal))
+  log(i,'result',side=m.side,opponent=a.names.country_name(r['first' if m.side else 'second']),competition=a.names.kind_name(r['kind']),result=r,hash=h,status=a.worker.session.observe().status,terminal=terminal)
+  print('END',cal,flush=True)
+  return
  h=save(i,a.worker.session.state)
  log(i,'result',side=m.side,opponent=a.names.country_name(r['first' if m.side else 'second']),competition=a.names.kind_name(r['kind']),result=r,hash=h,status=a.worker.session.observe().status)
  print(i,r['index'],r['score'],h,flush=True)

@@ -1,0 +1,21 @@
+{
+  "year": 2036,
+  "stage": 2,
+  "sacked": true,
+  "rating": "none",
+  "team": {
+    "country": 16,
+    "name": "Italy",
+    "continent": "Europe",
+    "world_rank": 7,
+    "continent_rank": 7
+  },
+  "active": [],
+  "matched": 113,
+  "decisions": 22,
+  "ignored": [
+    "decision sequence number",
+    "worker request number"
+  ],
+  "hash": "f5c416510e29576b19fcdcd76ee71e01bb0eb698f64ab8178f305d6a7b32c153"
+}
