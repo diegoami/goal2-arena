@@ -1,0 +1,23 @@
+match,decision,minute,restart,offered,chosen,player,changed,criterion,rating
+1,15,25,penalty,2700,2700,G Cattaneo,False,penalties,21
+3,75,38,goal kick,2929,2586,F Caruso,True,kicking,24
+3,87,71,goal kick,2586,2586,F Caruso,False,kicking,24
+5,141,7,goal kick,2928,2586,F Caruso,True,kicking,24
+5,151,65,corner,2675,3056,S Costa,True,crossing,23
+7,208,42,goal kick,2929,2586,F Caruso,True,kicking,24
+7,222,70,goal kick,2929,2894,L De Luca,True,kicking,22
+9,287,81,goal kick,2929,2929,B Valentini,False,kicking,22
+10,297,22,corner,2929,2929,B Valentini,False,crossing,23
+11,319,15,goal kick,2894,2586,F Caruso,True,kicking,24
+12,347,42,goal kick,2700,2586,F Caruso,True,kicking,24
+13,377,4,goal kick,2699,2586,F Caruso,True,kicking,24
+14,424,32,corner,2929,2929,B Valentini,False,crossing,23
+15,476,79,goal kick,2929,2929,B Valentini,False,kicking,22
+16,498,64,corner,2929,2929,B Valentini,False,crossing,23
+18,557,12,goal kick,2697,2875,D Guerra,True,kicking,21
+18,581,79,goal kick,2875,2875,D Guerra,False,kicking,21
+19,589,5,goal kick,2929,2929,B Valentini,False,kicking,22
+19,598,30,goal kick,2929,2929,B Valentini,False,kicking,22
+19,608,60,goal kick,2929,2929,B Valentini,False,kicking,22
+21,649,25,goal kick,2928,2586,F Caruso,True,kicking,24
+21,656,35,goal kick,2586,2586,F Caruso,False,kicking,24

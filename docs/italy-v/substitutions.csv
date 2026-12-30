@@ -1,0 +1,76 @@
+match,opponent,minute,decision,outgoing,incoming,post,natural,direct,energy_off,energy_on,injured,booked,budget
+1,Belgium,64,23,L De Luca,S Costa,2,2,True,8,12,False,False,4
+1,Belgium,64,24,E Russo,M De Angelis,12,12,True,7,10,False,False,3
+1,Belgium,81,31,L Sala,G Pellegrino,3,3,True,8,14,False,False,2
+1,Belgium,81,32,B Valentini,A Coppola,4,4,True,8,13,False,False,1
+2,Greece,84,53,P Palmieri,B Rossetti,5,5,True,7,14,False,False,1
+2,Greece,84,54,G Mancini,A Romano,13,13,True,7,14,False,False,0
+3,R.C.S,31,71,M Ferraro,V De Santis,13,9,False,0,14,True,False,4
+3,R.C.S,65,84,B Valentini,A Coppola,4,4,True,8,14,False,False,3
+3,R.C.S,74,91,S Costa,P Monti,2,2,True,8,14,False,False,2
+3,R.C.S,74,92,L Bruno,F Caruso,12,12,True,8,14,False,False,1
+3,R.C.S,94,99,G Pellegrino,L Sala,3,3,True,7,14,False,False,0
+4,Poland,77,126,B Valentini,S Costa,4,4,True,8,14,False,False,4
+4,Poland,77,127,L Bruno,M De Angelis,12,12,True,8,14,False,False,3
+4,Poland,77,128,P Monti,S Costa,2,2,True,8,14,False,False,2
+4,Poland,77,129,B Ferri,A Caputo,3,3,True,8,14,False,False,1
+5,Albania,66,155,S Costa,B Valentini,4,4,True,8,14,False,False,4
+5,Albania,66,156,M Ferraro,G Mancini,13,13,True,8,14,False,False,3
+5,Albania,66,157,E Russo,F Caruso,12,12,True,8,14,False,False,2
+5,Albania,66,158,M Ferraro,V De Santis,8,8,True,8,14,False,False,1
+5,Albania,86,170,G Pellegrino,B Ferri,3,3,True,7,14,False,False,0
+6,Turkey,2,183,V De Santis,M Ferraro,9,8,False,0,14,True,False,1
+7,Spain,46,209,F Caruso,S Costa,2,2,True,7,14,False,False,4
+7,Spain,46,210,G Cattaneo,B Rossetti,5,5,True,8,14,False,False,3
+7,Spain,81,228,C Messina,G Leone,7,7,True,7,14,False,False,2
+7,Spain,81,229,L Sala,G Martini,3,3,True,8,14,False,False,1
+8,Yugoslavia,68,247,G Leone,C Messina,7,7,True,8,14,False,True,4
+8,Yugoslavia,68,248,P Monti,F Farina,4,4,True,8,14,False,False,3
+8,Yugoslavia,68,249,G Mancini,M Ferraro,13,13,True,8,14,False,False,2
+8,Yugoslavia,68,250,S Costa,F Caruso,2,2,True,8,12,False,False,1
+8,Yugoslavia,88,262,G Martini,A Caputo,3,3,True,7,14,False,False,0
+9,Scotland,76,284,L De Luca,S Costa,2,2,True,7,14,False,False,1
+10,Greece,44,302,L Sala,D Vitale,3,3,True,8,14,False,False,1
+11,Scotland,46,322,F Caruso,F Lombardi,2,2,True,6,14,False,False,1
+12,Turkey,46,348,F Lombardi,P Monti,2,2,True,10,14,False,True,1
+12,Turkey,90,366,G Cattaneo,E Fabbri,5,5,True,6,14,False,False,0
+13,Sweden,55,393,S Costa,A Coppola,4,4,True,8,14,False,False,4
+13,Sweden,88,406,G Leone,R Lombardo,7,7,True,7,14,False,False,3
+13,Sweden,88,408,P Monti,C Colombo,2,2,True,7,14,False,False,2
+13,Sweden,88,409,M Ferraro,A Marino,13,13,True,7,14,False,False,1
+13,Sweden,88,410,B Ferri,L Sala,3,3,True,7,14,False,False,0
+14,France,71,432,L Sala,G Pellegrino,3,3,True,8,14,False,False,4
+14,France,71,433,L Bruno,E Russo,12,12,True,8,14,False,False,3
+14,France,71,434,G Cattaneo,E Fabbri,5,5,True,8,14,False,False,2
+14,France,71,435,C Colombo,F Farina,2,2,True,8,14,False,False,1
+14,France,92,449,M Ferraro,B Rizzo,13,13,True,0,13,True,False,0
+15,Turkey,79,467,P Monti,S Costa,2,2,True,7,14,False,False,4
+15,Turkey,79,468,A Marchetti,M Ferraro,8,8,True,7,14,False,False,3
+15,Turkey,79,469,R Lombardo,C Messina,7,7,True,7,14,False,False,2
+15,Turkey,79,470,B Ferri,G Martini,3,3,True,7,14,False,False,1
+16,Iceland,90,507,F Caruso,L Bruno,12,12,True,7,14,False,False,4
+16,Iceland,90,508,B Ferri,L Sala,3,3,True,7,14,False,False,3
+16,Iceland,90,509,G Mancini,B Rizzo,13,13,True,7,14,False,False,2
+16,Iceland,90,510,C Colombo,P Monti,2,2,True,7,12,False,False,1
+16,Iceland,90,511,B Valentini,S Costa,4,4,True,7,10,False,False,0
+17,Poland,41,527,F Caruso,G Gallo,2,2,True,5,14,False,False,4
+17,Poland,86,538,S Costa,B Valentini,4,4,True,7,14,False,False,3
+17,Poland,86,539,L Bruno,E Russo,12,12,True,7,14,False,False,2
+17,Poland,86,540,G Pellegrino,D Gatti,3,3,True,7,14,False,False,1
+17,Poland,86,541,M Ferraro,G Mancini,13,13,True,6,9,False,False,0
+18,Switzerland,78,573,G Leone,V Mariani,7,7,True,8,14,False,False,4
+18,Switzerland,78,574,A Marchetti,E Ferrari,8,8,True,8,14,False,False,3
+18,Switzerland,78,575,G Mancini,M Ferraro,13,13,True,8,14,False,False,2
+19,R.C.S,26,591,L Bruno,F Caruso,12,12,True,0,14,True,False,4
+19,R.C.S,60,606,M Ferraro,A Marino,13,13,True,7,13,False,False,3
+19,R.C.S,79,613,B Valentini,F Farina,4,4,True,7,13,False,False,2
+19,R.C.S,79,614,A Marchetti,E Ferrari,8,8,True,8,14,False,False,1
+20,Eire,81,633,S Costa,P Monti,2,2,True,7,14,False,False,4
+20,Eire,81,634,R Lombardo,V Mariani,7,7,True,7,14,False,False,3
+20,Eire,81,635,S Rizzi,M Ferraro,13,13,True,8,14,False,False,2
+20,Eire,81,636,B Ferri,G Pellegrino,3,3,True,8,14,False,False,1
+21,England,79,666,S Costa,B Valentini,4,4,True,8,14,False,False,4
+21,England,79,667,E Fabbri,P Palmieri,5,5,True,8,14,False,False,3
+21,England,79,669,C Messina,G Leone,7,7,True,8,14,False,False,2
+21,England,79,670,L Bruno,E Russo,12,12,True,8,14,False,False,1
+21,England,88,684,F Farina,S Costa,2,2,True,7,14,False,False,0

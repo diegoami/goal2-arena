@@ -1,0 +1,22 @@
+match,opponent,changed,retained,previous_unavailable,previous_tired,players_out,players_in
+1,Belgium,,0,0,0,,E Russo | R Lombardo | V De Santis | G Cattaneo | L Grassi | B Grasso | L De Luca | F Lombardi | C Moretti | B Valentini | L Sala
+2,Greece,8,3,0,3,E Russo | R Lombardo | G Cattaneo | B Grasso | L De Luca | C Moretti | B Valentini | L Sala,G Mancini | A Coppola | M Ferraro | G Pellegrino | G Giuliani | D Guerra | S Costa | P Palmieri
+3,R.C.S,9,2,0,4,G Mancini | A Coppola | M Ferraro | V De Santis | L Grassi | G Giuliani | D Guerra | F Lombardi | P Palmieri,F Caruso | G Cattaneo | C Colombo | L Bruno | F Conti | M Ferraro | B Grasso | B Valentini | P Fontana
+4,Poland,7,4,1,4,G Cattaneo | G Pellegrino | 2727 | F Conti | S Costa | M Ferraro | P Fontana,B Ferri | V De Santis | M Ferraro | P Monti | L Grassi | E Fabbri | M Silvestri
+5,Albania,6,5,0,3,B Ferri | P Monti | L Grassi | L Bruno | B Valentini | M Silvestri,M Ferraro | E Russo | C Colombo | R Lombardo | G Pellegrino | S Costa
+6,Turkey,7,4,0,3,M Ferraro | E Russo | C Colombo | M Ferraro | G Pellegrino | B Grasso | S Costa,G Mancini | V De Santis | F Farina | D Guerra | L Bruno | L De Luca | C Messina
+7,Spain,4,7,0,2,V De Santis | R Lombardo | F Farina | L Bruno,M Ferraro | G Cattaneo | B Valentini | L Sala
+8,Yugoslavia,6,5,0,3,F Caruso | M Ferraro | B Valentini | C Messina | L Sala | E Fabbri,G Leone | P Monti | G Martini | S Costa | A Martinelli | S Rossi
+9,Scotland,6,5,1,4,G Leone | P Monti | G Martini | S Costa | 2993 | S Rossi,R D'Angelo | P Monti | B Valentini | L Sala | V Mariani | E Fabbri
+10,Greece,3,8,0,2,R D'Angelo | P Monti | E Fabbri,F Caruso | V De Santis | L Bruno
+11,Scotland,9,2,0,7,G Mancini | V De Santis | V De Santis | G Cattaneo | D Guerra | L Bruno | B Valentini | L Sala | V Mariani,G Pellegrino | V De Santis | C Messina | A Romano | P Fontana | E Fabbri | S Rossi | S Costa | E Giordano
+12,Turkey,6,5,0,2,V De Santis | L De Luca | C Messina | P Fontana | E Fabbri | S Rossi,M Ferraro | V De Santis | G Cattaneo | G Leone | L Bruno | F Lombardi
+13,Sweden,8,3,2,4,M Ferraro | V De Santis | G Cattaneo | G Pellegrino | L Bruno | F Lombardi | 2966 | E Giordano,C Longo | B Ferri | M Ferraro | P Monti | B Grasso | B Grasso | P Palmieri | S Rossi
+14,France,9,2,0,2,C Longo | B Ferri | M Ferraro | P Monti | G Leone | B Grasso | B Grasso | P Palmieri | S Costa,C Colombo | E Fabbri | G Cattaneo | L Bruno | F Conti | C Moretti | M Ferraro | B Valentini | L Sala
+15,Turkey,8,3,0,5,F Caruso | G Cattaneo | L Bruno | F Conti | C Moretti | M Ferraro | L Sala | S Rossi,B Ferri | R Lombardo | A Marchetti | P Monti | F Caruso | D Guerra | E Fabbri | B Rizzo
+16,Iceland,6,5,0,1,R Lombardo | A Marchetti | E Fabbri | P Monti | E Fabbri | B Rizzo,G Mancini | F Caruso | C Longo | A Esposito | G Cattaneo | S Rossi
+17,Poland,8,3,0,2,G Mancini | C Longo | B Ferri | A Esposito | C Colombo | F Caruso | D Guerra | B Valentini,M Ferraro | E Fabbri | F Farina | G Pellegrino | B Grasso | L Bruno | S Costa | E Giordano
+18,Switzerland,5,6,0,0,F Caruso | M Ferraro | B Grasso | S Rossi | E Giordano,G Mancini | C Colombo | A Marchetti | G Leone | D Guerra
+19,R.C.S,6,5,0,4,G Mancini | C Colombo | G Pellegrino | G Leone | D Guerra | S Costa,B Ferri | M Ferraro | S Costa | B Grasso | B Valentini | C Messina
+20,Eire,6,5,0,3,A Marchetti | M Ferraro | G Cattaneo | L Bruno | B Valentini | C Messina,S Costa | R Lombardo | P Fontana | S Rizzi | S Rossi | S Costa
+21,England,8,3,0,2,S Costa | B Ferri | R Lombardo | E Fabbri | S Costa | P Fontana | S Rizzi | S Rossi,F Caruso | A Marchetti | M Ferraro | G Cattaneo | L Bruno | C Messina | D Gatti | E Fabbri

@@ -1,0 +1,25 @@
+game,opponent,goal,scorer,scorer_id,prior,stop,minute,current,baseline,preferred,changed,posted,seen,marker_id,held
+1,Belgium,15,N Cz'atynski,51,F Lombardi,12,15,F Lombardi,F Lombardi,L De Luca,True,12,13,2894,False
+3,R.C.S,93,B Volkov,120,F Caruso,97,94,F Caruso,F Caruso,F Caruso,False,,99,2586,True
+4,Poland,28,D Kosecki,431,P Monti,110,28,P Monti,P Monti,P Monti,False,,111,2699,True
+4,Poland,48,K Strejlau,439,L Grassi,117,48,L Grassi,L Grassi,L Grassi,False,,118,2706,True
+5,Albania,86,W Kola,11,B Valentini,168,86,B Valentini,B Valentini,B Valentini,False,,170,2929,True
+5,Albania,90,W Kola,11,B Valentini,172,90,B Valentini,B Valentini,F Caruso,True,172,173,2586,False
+6,Turkey,78,J Feyyaz,579,F Caruso,195,78,F Caruso,F Caruso,F Caruso,False,,,2586,True
+7,Spain,7,L Sala (OG),2931,—,203,7,—,—,—,False,,,,True
+8,Yugoslavia,87,K Pancev,630,L De Luca,260,87,L De Luca,L De Luca,L De Luca,False,,262,2894,True
+11,Scotland,26,M Ferguson,500,L De Luca,320,27,L De Luca,L De Luca,L De Luca,False,,321,2894,True
+11,Scotland,69,V McCoist,491,L De Luca,332,69,L De Luca,L De Luca,L De Luca,False,,333,2894,True
+12,Turkey,11,J Feyyaz,579,F Caruso,344,11,F Caruso,F Caruso,F Caruso,False,,345,2586,True
+12,Turkey,89,M Bulent,564,M Ferraro,364,89,M Ferraro,M Ferraro,M Ferraro,False,,366,2603,True
+13,Sweden,20,L Dahlin,531,F Caruso,378,21,F Caruso,F Caruso,P Monti,True,378,379,2699,False
+13,Sweden,49,D Rehn,536,S Rossi,389,49,S Rossi,S Rossi,S Rossi,False,,390,3041,True
+16,Iceland,11,K Gudmansson,300,F Caruso,487,11,F Caruso,F Caruso,F Caruso,False,,488,2586,True
+16,Iceland,25,R Sverisson,290,G Cattaneo,490,26,G Cattaneo,G Cattaneo,G Cattaneo,False,,491,2700,True
+17,Poland,40,D Kosecki,431,F Caruso,525,41,F Caruso,F Caruso,F Caruso,False,,527,2586,True
+18,Switzerland,16,J Turkyilmaz,550,F Farina,558,16,F Farina,F Farina,F Farina,False,,559,2697,True
+18,Switzerland,21,J Turkyilmaz,550,F Farina,560,21,F Farina,F Farina,C Colombo,True,560,561,2647,False
+18,Switzerland,34,S Piffaretti,548,G Cattaneo,566,35,G Cattaneo,G Cattaneo,G Cattaneo,False,,567,2700,True
+21,England,7,D Wright,171,F Caruso,648,7,F Caruso,F Caruso,F Caruso,False,,650,2586,True
+21,England,77,Shearer,179,F Caruso,664,78,F Caruso,F Caruso,F Caruso,False,,666,2586,True
+21,England,81,Shearer,179,F Caruso,678,81,F Caruso,F Caruso,F Farina,True,679,680,2697,False

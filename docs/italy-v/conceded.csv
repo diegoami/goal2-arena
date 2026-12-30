@@ -1,0 +1,25 @@
+game,opponent,scorer,minute,last_review,stop,post,marker,observed
+1,Belgium,51,15,6,10,13,2899,named
+3,R.C.S,120,93,76,95,12,2586,named
+4,Poland,431,28,0,0,13,2699,named
+4,Poland,439,48,46,115,9,2706,named
+5,Albania,11,86,78,166,13,2929,named
+5,Albania,11,90,86,171,13,2929,named
+6,Turkey,579,78,76,194,13,2586,named
+7,Spain,2931,7,0,0,,,own goal
+8,Yugoslavia,630,87,77,258,12,2894,named
+11,Scotland,500,26,0,0,12,2894,named
+11,Scotland,491,69,63,331,13,2894,named
+12,Turkey,579,11,6,343,13,2586,named
+12,Turkey,564,89,76,360,3,2603,named
+13,Sweden,531,20,0,0,13,2586,named
+13,Sweden,536,49,46,387,6,3041,named
+16,Iceland,300,11,0,0,13,2586,named
+16,Iceland,290,25,11,487,9,2700,named
+17,Poland,431,40,30,523,13,2586,named
+18,Switzerland,550,16,0,0,12,2697,named
+18,Switzerland,550,21,16,558,12,2697,named
+18,Switzerland,548,34,30,564,9,2700,named
+21,England,171,7,0,0,13,2586,named
+21,England,179,77,76,663,12,2586,named
+21,England,179,81,79,675,12,2586,named

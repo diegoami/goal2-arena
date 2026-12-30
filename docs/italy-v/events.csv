@@ -1,0 +1,77 @@
+match,opponent,minute,event,team,id,name,review,at,remaining,replaced_at
+1,Belgium,6,sending_off,Belgium,58,C Claeson,pause,6,5,
+1,Belgium,15,goal,Belgium,51,N Cz'atynski,pause,15,5,
+1,Belgium,25,goal,Italy,2700,G Cattaneo,pause,26,5,
+1,Belgium,42,booking,Italy,2678,V De Santis,pause,42,5,
+2,Greece,36,disallowed,Italy,0,,pause,36,2,
+2,Greece,74,booking,Greece,250,J Borbokis,pause,74,2,
+3,R.C.S,11,goal,Italy,2891,L Bruno,pause,12,5,74
+3,R.C.S,23,goal,Italy,2891,L Bruno,pause,23,5,74
+3,R.C.S,31,booking,R.C.S,113,V Luhovy,substitution,31,5,
+3,R.C.S,31,injury,Italy,2923,M Ferraro,substitution,31,5,31
+3,R.C.S,46,booking,R.C.S,120,B Volkov,pause,46,4,
+3,R.C.S,73,booking,R.C.S,110,B Knoflicek,pause,73,3,
+3,R.C.S,93,goal,R.C.S,120,B Volkov,pause,94,1,
+4,Poland,28,goal,Poland,431,D Kosecki,pause,28,5,
+4,Poland,48,goal,Poland,439,K Strejlau,pause,48,5,
+5,Albania,20,goal,Italy,2642,E Russo,pause,20,5,66
+5,Albania,25,booking,Albania,3,S Zmijani,pause,25,5,
+5,Albania,30,goal,Italy,2642,E Russo,pause,31,5,66
+5,Albania,65,goal,Italy,2647,C Colombo,pause,65,5,
+5,Albania,70,goal,Italy,2575,G Mancini,pause,70,1,
+5,Albania,78,goal,Italy,2575,G Mancini,pause,78,1,
+5,Albania,86,goal,Albania,11,W Kola,pause,86,1,
+5,Albania,90,goal,Albania,11,W Kola,pause,90,0,
+6,Turkey,2,booking,Turkey,568,E Unal,substitution,2,2,
+6,Turkey,2,injury,Italy,2678,V De Santis,substitution,2,2,2
+6,Turkey,53,booking,Turkey,564,M Bulent,pause,53,1,
+6,Turkey,78,goal,Turkey,579,J Feyyaz,pause,78,1,
+7,Spain,7,goal,Spain,2931,L Sala,pause,7,5,
+7,Spain,25,goal,Italy,2678,V De Santis,pause,25,5,
+7,Spain,35,disallowed,Spain,0,,pause,35,5,
+7,Spain,38,booking,Spain,508,A Fonseca,pause,38,5,
+8,Yugoslavia,68,booking,Italy,2750,G Leone,pause,68,5,68
+8,Yugoslavia,87,goal,Yugoslavia,630,K Pancev,pause,87,1,
+9,Scotland,1,booking,Scotland,486,G McCall,pause,1,2,
+9,Scotland,21,goal,Italy,2575,G Mancini,pause,21,2,
+9,Scotland,89,booking,Scotland,483,K McPherson,pause,89,1,
+10,Greece,43,goal,Italy,2575,G Mancini,pause,43,2,
+10,Greece,58,disallowed,Italy,0,,pause,58,1,
+11,Scotland,26,goal,Scotland,500,M Ferguson,pause,27,2,
+11,Scotland,69,goal,Scotland,491,V McCoist,pause,69,1,
+11,Scotland,75,sending_off,Scotland,497,W Durrant,pause,75,1,
+12,Turkey,4,goal,Italy,2678,V De Santis,pause,4,2,
+12,Turkey,6,booking,Italy,2899,F Lombardi,pause,6,2,46
+12,Turkey,11,goal,Turkey,579,J Feyyaz,pause,11,2,
+12,Turkey,25,goal,Italy,2966,A Romano,pause,26,2,
+12,Turkey,48,goal,Italy,2700,G Cattaneo,pause,48,1,90
+12,Turkey,89,goal,Turkey,564,M Bulent,pause,89,1,
+13,Sweden,20,goal,Sweden,531,L Dahlin,pause,21,5,
+13,Sweden,49,goal,Sweden,536,D Rehn,pause,49,5,
+13,Sweden,55,booking,Sweden,524,V Bjorklund,pause,55,5,
+13,Sweden,56,goal,Italy,2683,M Ferraro,pause,56,4,88
+13,Sweden,60,goal,Italy,2683,M Ferraro,pause,60,4,88
+14,France,7,booking,France,216,O Fernandez,pause,7,5,
+14,France,92,booking,France,213,D Petit,substitution,92,1,
+14,France,92,injury,Italy,2923,M Ferraro,substitution,92,1,92
+15,Turkey,10,goal,Italy,3058,B Rizzo,pause,10,5,
+15,Turkey,90,goal,Italy,2746,F Caruso,pause,90,1,
+16,Iceland,11,goal,Iceland,300,K Gudmansson,pause,11,5,
+16,Iceland,25,goal,Iceland,290,R Sverisson,pause,26,5,
+17,Poland,40,goal,Poland,431,D Kosecki,pause,41,5,
+17,Poland,87,booking,Poland,423,D Jegor,pause,87,0,
+17,Poland,91,goal,Italy,2642,E Russo,pause,91,0,
+18,Switzerland,16,goal,Switzerland,550,J Turkyilmaz,pause,16,5,
+18,Switzerland,21,goal,Switzerland,550,J Turkyilmaz,pause,21,5,
+18,Switzerland,34,goal,Switzerland,548,S Piffaretti,pause,35,5,
+18,Switzerland,46,booking,Italy,2700,G Cattaneo,pause,47,5,
+19,R.C.S,26,injury,Italy,2891,L Bruno,substitution,26,5,26
+19,R.C.S,46,injury,R.C.S,120,B Volkov,pause,46,4,
+20,Eire,9,goal,Italy,3018,S Rizzi,pause,9,5,81
+20,Eire,28,goal,Italy,3018,S Rizzi,pause,28,5,81
+20,Eire,53,goal,Italy,3018,S Rizzi,pause,54,5,81
+21,England,7,goal,England,171,D Wright,pause,7,5,
+21,England,77,goal,England,179,Shearer,pause,78,5,
+21,England,79,booking,England,171,D Wright,pause,79,1,
+21,England,81,goal,England,179,Shearer,pause,81,1,
+21,England,88,goal,Italy,2683,M Ferraro,pause,88,1,

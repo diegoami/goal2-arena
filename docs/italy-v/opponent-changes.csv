@@ -1,0 +1,24 @@
+game,decision,minute,prior,current,changes,italy_before,response
+1,11,15,254,234,"short passes, half pitch",134,Match current opposition settings
+3,67,12,247,199,"half pitch, sag back to box",134,"Hold under condition, cover and remaining-budget rules."
+3,68,23,199,239,"go in hard, stand ground",134,"Hold under condition, cover and remaining-budget rules."
+3,96,94,239,199,"avoid injury, sag back to box",132,"Post 3 energy 7 to 14. Injury False, booked False."
+4,109,28,251,234,"stay back, half pitch",134,Match current opposition settings
+4,116,48,234,232,keep ball,135,Respond to shot drought
+8,259,87,141,189,"full pitch, stand ground",151,"Post 3 energy 7 to 14. Injury False, booked False."
+11,332,69,78,74,short passes,131,"Hold under condition, cover and remaining-budget rules."
+12,354,48,200,234,"quick pass, stand ground",163,Match current opposition settings
+12,361,89,234,200,"keep ball, sag back to box",132,Protect lead
+13,378,21,119,103,half pitch,134,"Reassess after conceding. Refresh legal pairs for current players, positions, fatigue and bookings."
+13,388,49,103,67,"short passes, sag back to box",135,Respond to shot drought
+13,396,56,67,111,"long passes, go in hard, stand ground",131,Push for a goal
+13,398,60,111,103,avoid injury,135,Match current opposition settings
+15,477,90,200,237,"push forward, long passes, stand ground",160,Protect lead
+16,488,26,135,134,stay back,134,Push for a goal
+18,559,21,201,193,avoid injury,166,Push for a goal
+18,565,35,193,192,stay back,167,Respond to shot drought
+20,623,9,103,119,full pitch,134,"Hold under condition, cover and remaining-budget rules."
+20,624,28,119,127,go in hard,134,"Hold under condition, cover and remaining-budget rules."
+21,648,7,220,223,"push forward, quick pass",134,"Hold under condition, cover and remaining-budget rules."
+21,664,78,223,220,"stay back, keep ball",135,"Post 4 energy 8 to 14. Injury False, booked False."
+21,676,81,220,200,"short passes, half pitch",135,Respond to shot drought

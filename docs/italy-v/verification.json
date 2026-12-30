@@ -1,0 +1,79 @@
+{
+  "start": "270dac6dd13dd4d5873861ed354ef09ea1920b331d90ead8503aa4ee04711a48",
+  "previous_finish": "270dac6dd13dd4d5873861ed354ef09ea1920b331d90ead8503aa4ee04711a48",
+  "finish": "4aca4eb921e280c819bd2aa9be65b2caf0467391bf9fe5c52327f6a11f3087ea",
+  "calendar": {
+    "stage": 5,
+    "season": 9,
+    "year": 2046,
+    "sacked": false
+  },
+  "results": [
+    {
+      "year": 2044,
+      "competition": "friendly",
+      "count": 15,
+      "won": 4,
+      "drawn": 6,
+      "lost": 5
+    },
+    {
+      "year": 2044,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2
+    }
+  ],
+  "total_matches": 21,
+  "decisions": 687,
+  "changes": 75,
+  "screenshots": 328,
+  "history_matches": true,
+  "continuous_checkpoints": true,
+  "desk_attempts": 21,
+  "desk_accepted": 21,
+  "desk_outside": 1,
+  "restart_choices": 22,
+  "changed_defaults": 10,
+  "restart_types": {
+    "penalty": 1,
+    "goal kick": 17,
+    "corner": 4
+  },
+  "captains": 8,
+  "boards": 492,
+  "targets": 159,
+  "pairs": 159,
+  "gaps_on": [],
+  "opponent_changes": 23,
+  "reassignments_including_clears": 117,
+  "immediate_confirmations": 113,
+  "later_matching_views": 4,
+  "last_observation_before_conceding": {
+    "named": 23,
+    "own goal": 1
+  },
+  "formation_candidates": 294,
+  "formations": {
+    "Diamond": 4,
+    "Left overload": 1,
+    "4-2-4": 2,
+    "4-4-2": 7,
+    "5-4-1": 2,
+    "High right": 4,
+    "5-3-2": 1
+  },
+  "traps": 19,
+  "stand_ground": 8,
+  "both": 8,
+  "review_audit": {
+    "visible_reviews": 24,
+    "named_choices": 23,
+    "held": 18,
+    "changed_from_baseline": 5,
+    "changed_later_seen": 5,
+    "penalty_choices_reproduced": 24
+  }
+}
