@@ -1,0 +1,19 @@
+match,opponent,changed,retained,previous_unavailable,previous_tired,players_out,players_in
+1,Poland,,0,0,0,,A Esposito | F Lombardi | P Monti | G Cattaneo | A Caputo | G Martini | B Valentini | G Gallo | S Rizzi | S Rossi | F Lombardi
+2,Greece,6,5,0,3,A Esposito | F Lombardi | G Cattaneo | A Caputo | G Gallo | F Lombardi,F Caruso | C Longo | D Amato | D Guerra | C Messina | E Fabbri
+3,R.C.S,6,5,0,3,F Caruso | C Longo | D Amato | C Messina | E Fabbri | S Rizzi,G Mancini | A Esposito | F Testa | S Costa | F Testa | L Montanari
+4,Norway,6,5,0,5,A Esposito | P Monti | G Martini | D Guerra | B Valentini | F Testa,R Lombardo | G Cattaneo | G Pellegrino | B Grasso | G Gallo | S Costa
+5,Iceland,7,4,0,3,G Mancini | R Lombardo | G Pellegrino | B Grasso | L Montanari | G Gallo | S Costa,F Caruso | A Esposito | G Martini | L Bruno | B Valentini | S Rizzi | F Lombardi
+6,Bulgaria,8,3,0,7,A Esposito | F Testa | G Martini | L Bruno | S Costa | B Valentini | S Rizzi | F Lombardi,G Mancini | C Colombo | R Lombardo | A Caputo | C Moretti | L Sala | L Montanari | M Rinaldi
+7,Sweden,7,4,1,1,G Mancini | C Colombo | G Cattaneo | A Caputo | C Moretti | L Sala | S Rossi,P Monti | G Pellegrino | G Gallo | L Sala | D Guerra | P Fontana | E Fabbri
+8,Sweden,7,4,0,4,G Gallo | L Sala | D Guerra | L Montanari | P Fontana | M Rinaldi | E Fabbri,G Mancini | C Longo | E Fabbri | G Cattaneo | S Rossi | S Costa | F Lombardi
+9,Bulgaria,5,6,0,3,C Longo | E Fabbri | G Pellegrino | S Costa | F Lombardi,A Marchetti | C Moretti | B Valentini | L Sala | L Montanari
+10,Norway,2,9,0,1,A Marchetti | B Valentini,M Silvestri | M Rinaldi
+11,Neth. Antilles,5,6,1,3,M Silvestri | G Cattaneo | C Moretti | M Rinaldi | S Rossi,A Caputo | L Bruno | B Valentini | E Fabbri | F Lombardi
+12,Nepal,7,4,0,5,G Mancini | F Caruso | R Lombardo | P Monti | A Caputo | L Bruno | E Fabbri,G Pellegrino | C Colombo | G Cattaneo | L Sala | D Greco | F Testa | G Gallo
+13,Ecuador,6,5,0,2,G Pellegrino | C Colombo | B Valentini | L Sala | F Testa | G Gallo,F Caruso | P Monti | F Farina | D Gatti | P Fontana | S Rossi
+14,New Zealand,3,8,0,1,F Farina | D Greco | P Fontana,C Longo | R Lombardo | B Valentini
+15,Hungary,7,4,0,2,C Longo | R Lombardo | G Cattaneo | L Sala | B Valentini | D Gatti | S Rossi,G Mancini | B Ferri | G Gallo | B Grasso | L Bruno | M Rinaldi | E Fabbri
+16,Portugal,5,6,0,5,F Caruso | G Gallo | L Montanari | M Rinaldi | E Fabbri,R Lombardo | A Marchetti | G Cattaneo | B Valentini | G Gallo
+17,Uruguay,1,10,0,0,B Ferri,G Martini
+18,North Korea,1,10,0,0,G Martini,B Ferri

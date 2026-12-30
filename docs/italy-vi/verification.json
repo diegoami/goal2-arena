@@ -1,0 +1,98 @@
+{
+  "start": "4aca4eb921e280c819bd2aa9be65b2caf0467391bf9fe5c52327f6a11f3087ea",
+  "previous_finish": "4aca4eb921e280c819bd2aa9be65b2caf0467391bf9fe5c52327f6a11f3087ea",
+  "finish": "5a4e38d014557f76ff471058f76ff68c8883bb3d22773be0353be4f1d9ab7de0",
+  "calendar": {
+    "stage": 2,
+    "season": 10,
+    "year": 2048,
+    "sacked": false
+  },
+  "results": [
+    {
+      "year": 2046,
+      "competition": "friendly",
+      "count": 9,
+      "won": 5,
+      "drawn": 2,
+      "lost": 2
+    },
+    {
+      "year": 2046,
+      "competition": "group stage",
+      "count": 3,
+      "won": 0,
+      "drawn": 2,
+      "lost": 1
+    },
+    {
+      "year": 2046,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1
+    }
+  ],
+  "total_matches": 18,
+  "decisions": 589,
+  "changes": 52,
+  "screenshots": 293,
+  "history_matches": true,
+  "continuous_checkpoints": true,
+  "desk_attempts": 17,
+  "desk_accepted": 15,
+  "desk_outside": 1,
+  "restart_choices": 16,
+  "changed_defaults": 8,
+  "restart_types": {
+    "goal kick": 11,
+    "corner": 3,
+    "free kick": 2
+  },
+  "captains": 5,
+  "boards": 431,
+  "targets": 136,
+  "pairs": 136,
+  "gaps_on": [],
+  "opponent_changes": 9,
+  "reassignments_including_clears": 93,
+  "immediate_confirmations": 92,
+  "later_matching_views": 1,
+  "last_observation_before_conceding": {
+    "named": 14,
+    "excluded role": 1
+  },
+  "formation_candidates": 252,
+  "formations": {
+    "Left overload": 1,
+    "High right": 7,
+    "4-3-3": 1,
+    "4-2-4": 2,
+    "4-5-1": 2,
+    "4-4-2": 3,
+    "5-4-1": 1,
+    "Diamond": 1
+  },
+  "traps": 11,
+  "stand_ground": 6,
+  "both": 5,
+  "review_audit": {
+    "visible_reviews": 15,
+    "named_choices": 14,
+    "held": 10,
+    "changed_from_baseline": 0,
+    "changed_later_seen": 0,
+    "penalty_choices_reproduced": 15
+  },
+  "new_rules": {
+    "opening_maps_reproduced": 36,
+    "prior_meetings_available": 11,
+    "cross_alerts": 1,
+    "Cross-assignment cover": 1,
+    "Early attacking change": 8,
+    "different_map_same_XI": 1,
+    "outside_old_condition_thresholds": 7,
+    "bench_requests": 29
+  }
+}

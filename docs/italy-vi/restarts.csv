@@ -1,0 +1,17 @@
+match,decision,minute,restart,offered,chosen,player,changed,criterion,rating
+1,7,3,goal kick,2929,2929,B Valentini,False,kicking,22
+4,116,29,goal kick,2928,2896,S Costa,True,kicking,21
+8,254,5,goal kick,2586,2586,F Caruso,False,kicking,24
+10,304,11,corner,2675,2675,R Lombardo,False,crossing,23
+10,307,17,goal kick,2699,2586,F Caruso,True,kicking,24
+11,335,3,corner,2713,2675,R Lombardo,True,crossing,25
+12,371,44,goal kick,3059,3052,G Gallo,True,kicking,25
+14,454,55,free kick,2700,2575,G Mancini,True,shooting,22
+14,461,57,free kick,2575,2575,G Mancini,False,shooting,22
+14,476,90,goal kick,3059,2586,F Caruso,True,kicking,24
+15,483,19,corner,2954,2954,L Montanari,False,crossing,21
+15,489,53,goal kick,2699,2586,F Caruso,True,kicking,24
+16,528,26,goal kick,2699,3052,G Gallo,True,kicking,25
+16,529,27,goal kick,3052,3052,G Gallo,False,kicking,25
+16,543,62,goal kick,3052,3052,G Gallo,False,kicking,25
+16,551,83,goal kick,3052,3052,G Gallo,False,kicking,25

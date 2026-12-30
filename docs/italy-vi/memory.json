@@ -1,0 +1,892 @@
+[
+  {
+    "report": 4,
+    "game": 1,
+    "country": 3,
+    "opponent": "Belgium",
+    "mask": 234,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 2,
+    "country": 28,
+    "opponent": "Switzerland",
+    "mask": 207,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 3,
+    "country": 23,
+    "opponent": "Portugal",
+    "mask": 255,
+    "pairs": [
+      [
+        3056,
+        "L Carbon",
+        451,
+        "K Rui Aguas"
+      ],
+      [
+        3056,
+        "L Carbon",
+        451,
+        "K Rui Aguas"
+      ],
+      [
+        2899,
+        "E Daniel",
+        460,
+        "W Cadete"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 4,
+    "country": 11,
+    "opponent": "France",
+    "mask": 203,
+    "pairs": [
+      [
+        2893,
+        "N Richard",
+        206,
+        "B Amoros"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 5,
+    "country": 17,
+    "opponent": "Luxembourg",
+    "mask": 75,
+    "pairs": [
+      [
+        3022,
+        "S Reay",
+        324,
+        "A Bossi"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 6,
+    "country": 32,
+    "opponent": "Yugoslavia",
+    "mask": 159,
+    "pairs": [
+      [
+        2899,
+        "E Daniel",
+        631,
+        "I Susic"
+      ],
+      [
+        2707,
+        "E Walker",
+        629,
+        "J Stojkovic"
+      ],
+      [
+        2894,
+        "I Sheppard",
+        630,
+        "K Pancev"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 7,
+    "country": 8,
+    "opponent": "Eire",
+    "mask": 71,
+    "pairs": [
+      [
+        2894,
+        "I Sheppard",
+        160,
+        "T Coyne"
+      ],
+      [
+        2894,
+        "I Sheppard",
+        160,
+        "T Coyne"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 8,
+    "country": 17,
+    "opponent": "Luxembourg",
+    "mask": 75,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 9,
+    "country": 13,
+    "opponent": "Greece",
+    "mask": 92,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 10,
+    "country": 2,
+    "opponent": "Austria",
+    "mask": 71,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 11,
+    "country": 2,
+    "opponent": "Austria",
+    "mask": 71,
+    "pairs": [
+      [
+        2759,
+        "R Roantree",
+        28,
+        "P Prosenik"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 12,
+    "country": 28,
+    "opponent": "Switzerland",
+    "mask": 201,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 13,
+    "country": 6,
+    "opponent": "R.C.S",
+    "mask": 199,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 14,
+    "country": 21,
+    "opponent": "Norway",
+    "mask": 141,
+    "pairs": [
+      [
+        2634,
+        "C Megaw",
+        416,
+        "F Halle"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 15,
+    "country": 10,
+    "opponent": "Finland",
+    "mask": 133,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 16,
+    "country": 26,
+    "opponent": "Spain",
+    "mask": 199,
+    "pairs": [
+      [
+        2760,
+        "B Dyson",
+        510,
+        "B Beguristan"
+      ],
+      [
+        2962,
+        "W Pearson",
+        520,
+        "D Villaroya"
+      ],
+      [
+        2760,
+        "B Dyson",
+        510,
+        "B Beguristan"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 17,
+    "country": 1,
+    "opponent": "Albania",
+    "mask": 247,
+    "pairs": [
+      [
+        2894,
+        "I Sheppard",
+        18,
+        "O Canaj"
+      ],
+      [
+        3056,
+        "L Carbon",
+        7,
+        "S Omuri"
+      ],
+      [
+        3056,
+        "L Carbon",
+        7,
+        "S Omuri"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 18,
+    "country": 29,
+    "opponent": "Turkey",
+    "mask": 200,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        570,
+        "P Oguz"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 19,
+    "country": 23,
+    "opponent": "Portugal",
+    "mask": 247,
+    "pairs": [
+      [
+        2597,
+        "D Blair",
+        460,
+        "W Cadete"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 20,
+    "country": 31,
+    "opponent": "Wales",
+    "mask": 141,
+    "pairs": [
+      [
+        2700,
+        "L White",
+        607,
+        "N Horne"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 21,
+    "country": 12,
+    "opponent": "Germany",
+    "mask": 254,
+    "pairs": [
+      [
+        2760,
+        "B Dyson",
+        230,
+        "M Riedle"
+      ],
+      [
+        2586,
+        "T Pritchard",
+        240,
+        "J Klinsmann"
+      ],
+      [
+        2586,
+        "T Pritchard",
+        240,
+        "J Klinsmann"
+      ],
+      [
+        2760,
+        "B Dyson",
+        230,
+        "M Riedle"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 22,
+    "country": 28,
+    "opponent": "Switzerland",
+    "mask": 201,
+    "pairs": [
+      [
+        2760,
+        "B Dyson",
+        559,
+        "K Dietlin"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 23,
+    "country": 30,
+    "opponent": "Russia",
+    "mask": 186,
+    "pairs": [
+      [
+        2699,
+        "B Ledgerwood",
+        591,
+        "F Kolyvanov"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 24,
+    "country": 8,
+    "opponent": "Eire",
+    "mask": 71,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 25,
+    "country": 9,
+    "opponent": "England",
+    "mask": 221,
+    "pairs": [
+      [
+        2699,
+        "B Ledgerwood",
+        171,
+        "D Wright"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 26,
+    "country": 24,
+    "opponent": "Romania",
+    "mask": 207,
+    "pairs": [
+      [
+        2838,
+        "T Archer",
+        466,
+        "J Pana"
+      ],
+      [
+        2896,
+        "D Woodhall",
+        470,
+        "T Rotariu"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 27,
+    "country": 3,
+    "opponent": "Belgium",
+    "mask": 234,
+    "pairs": [
+      [
+        2896,
+        "D Woodhall",
+        51,
+        "P Cz'atynski"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 28,
+    "country": 5,
+    "opponent": "Cyprus",
+    "mask": 141,
+    "pairs": [
+      [
+        2894,
+        "I Sheppard",
+        91,
+        "P Ioannu"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 29,
+    "country": 8,
+    "opponent": "Eire",
+    "mask": 71,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 30,
+    "country": 3,
+    "opponent": "Belgium",
+    "mask": 234,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 31,
+    "country": 5,
+    "opponent": "Cyprus",
+    "mask": 141,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 32,
+    "country": 63,
+    "opponent": "Uruguay",
+    "mask": 246,
+    "pairs": [
+      [
+        2623,
+        "V Wilks",
+        1251,
+        "G Mendez"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 33,
+    "country": 102,
+    "opponent": "Hong Kong",
+    "mask": 136,
+    "pairs": [
+      [
+        2896,
+        "D Woodhall",
+        2029,
+        "P Kow-Lee"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 34,
+    "country": 38,
+    "opponent": "Brazil",
+    "mask": 241,
+    "pairs": [
+      [
+        2896,
+        "D Woodhall",
+        750,
+        "T Bebeto"
+      ],
+      [
+        2962,
+        "W Pearson",
+        746,
+        "H Branco"
+      ],
+      [
+        2896,
+        "D Woodhall",
+        750,
+        "T Bebeto"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 35,
+    "country": 65,
+    "opponent": "Algeria",
+    "mask": 55,
+    "pairs": [
+      [
+        2899,
+        "E Daniel",
+        1300,
+        "H Lounici"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 36,
+    "country": 12,
+    "opponent": "Germany",
+    "mask": 255,
+    "pairs": [
+      [
+        2899,
+        "E Daniel",
+        230,
+        "M Riedle"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "game": 37,
+    "country": 75,
+    "opponent": "Ivory Coast",
+    "mask": 136,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 38,
+    "country": 64,
+    "opponent": "Venezuela",
+    "mask": 215,
+    "pairs": []
+  },
+  {
+    "report": 4,
+    "game": 39,
+    "country": 27,
+    "opponent": "Sweden",
+    "mask": 110,
+    "pairs": [
+      [
+        2899,
+        "E Daniel",
+        540,
+        "O Ekstrom"
+      ],
+      [
+        2899,
+        "E Daniel",
+        540,
+        "O Ekstrom"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 1,
+    "country": 3,
+    "opponent": "Belgium",
+    "mask": 254,
+    "pairs": [
+      [
+        2899,
+        "E Daniel",
+        51,
+        "N Cz'atynski"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 2,
+    "country": 13,
+    "opponent": "Greece",
+    "mask": 92,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 3,
+    "country": 6,
+    "opponent": "R.C.S",
+    "mask": 247,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        120,
+        "B Volkov"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 4,
+    "country": 22,
+    "opponent": "Poland",
+    "mask": 251,
+    "pairs": [
+      [
+        2699,
+        "B Ledgerwood",
+        431,
+        "D Kosecki"
+      ],
+      [
+        2706,
+        "D Alexander",
+        439,
+        "K Strejlau"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 5,
+    "country": 1,
+    "opponent": "Albania",
+    "mask": 247,
+    "pairs": [
+      [
+        2929,
+        "B Graystone",
+        11,
+        "W Kola"
+      ],
+      [
+        2929,
+        "B Graystone",
+        11,
+        "W Kola"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 6,
+    "country": 29,
+    "opponent": "Turkey",
+    "mask": 200,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        579,
+        "J Feyyaz"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 7,
+    "country": 26,
+    "opponent": "Spain",
+    "mask": 199,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 8,
+    "country": 32,
+    "opponent": "Yugoslavia",
+    "mask": 141,
+    "pairs": [
+      [
+        2894,
+        "I Sheppard",
+        630,
+        "K Pancev"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 9,
+    "country": 25,
+    "opponent": "Scotland",
+    "mask": 78,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 10,
+    "country": 13,
+    "opponent": "Greece",
+    "mask": 92,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 11,
+    "country": 25,
+    "opponent": "Scotland",
+    "mask": 78,
+    "pairs": [
+      [
+        2894,
+        "I Sheppard",
+        500,
+        "M Ferguson"
+      ],
+      [
+        2894,
+        "I Sheppard",
+        491,
+        "V McCoist"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 12,
+    "country": 29,
+    "opponent": "Turkey",
+    "mask": 200,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        579,
+        "J Feyyaz"
+      ],
+      [
+        2603,
+        "A Davies",
+        564,
+        "M Bulent"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 13,
+    "country": 27,
+    "opponent": "Sweden",
+    "mask": 119,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        531,
+        "L Dahlin"
+      ],
+      [
+        3041,
+        "R Leigh",
+        536,
+        "D Rehn"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 14,
+    "country": 11,
+    "opponent": "France",
+    "mask": 235,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 15,
+    "country": 29,
+    "opponent": "Turkey",
+    "mask": 200,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 16,
+    "country": 15,
+    "opponent": "Iceland",
+    "mask": 135,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        300,
+        "K Gudmansson"
+      ],
+      [
+        2700,
+        "L White",
+        290,
+        "R Sverisson"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 17,
+    "country": 22,
+    "opponent": "Poland",
+    "mask": 234,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        431,
+        "D Kosecki"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 18,
+    "country": 28,
+    "opponent": "Switzerland",
+    "mask": 201,
+    "pairs": [
+      [
+        2697,
+        "I Johnson",
+        550,
+        "J Turkyilmaz"
+      ],
+      [
+        2697,
+        "I Johnson",
+        550,
+        "J Turkyilmaz"
+      ],
+      [
+        2700,
+        "L White",
+        548,
+        "S Piffaretti"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "game": 19,
+    "country": 6,
+    "opponent": "R.C.S",
+    "mask": 215,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 20,
+    "country": 8,
+    "opponent": "Eire",
+    "mask": 103,
+    "pairs": []
+  },
+  {
+    "report": 5,
+    "game": 21,
+    "country": 9,
+    "opponent": "England",
+    "mask": 220,
+    "pairs": [
+      [
+        2586,
+        "T Pritchard",
+        171,
+        "D Wright"
+      ]
+    ]
+  }
+]

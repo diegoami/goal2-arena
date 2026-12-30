@@ -1,0 +1,30 @@
+game,opponent,stop,requested,score,next_screen,at,wait,first_later_change
+1,Poland,18,66,"[2, 0]",substitution_opportunity,72,6,72
+2,Greece,45,58,"[2, 0]",substitution_opportunity,58,0,58
+2,Greece,54,71,"[2, 1]",substitution_opportunity,72,1,72
+2,Greece,61,76,"[2, 1]",substitution_opportunity,77,1,77
+3,R.C.S,89,31,"[0, 3]",substitution_opportunity,31,0,31
+3,R.C.S,101,76,"[1, 4]",substitution_opportunity,80,4,80
+4,Norway,135,88,"[0, 2]",substitution_opportunity,91,3,91
+5,Iceland,157,71,"[1, 1]",substitution_opportunity,73,2,73
+5,Iceland,176,88,"[1, 2]",post_match,91,,
+6,Bulgaria,189,52,"[0, 0]",substitution_opportunity,58,6,67
+6,Bulgaria,204,86,"[1, 0]",substitution_opportunity,89,3,89
+7,Sweden,224,61,"[1, 1]",substitution_opportunity,64,3,64
+7,Sweden,238,82,"[1, 1]",substitution_opportunity,86,4,86
+9,Bulgaria,294,90,"[0, 0]",post_match,92,,
+10,Norway,314,62,"[1, 0]",substitution_opportunity,63,1,63
+10,Norway,320,83,"[1, 0]",substitution_opportunity,87,4,87
+11,Neth. Antilles,346,52,"[2, 0]",substitution_opportunity,52,0,52
+12,Nepal,379,67,"[0, 0]",substitution_opportunity,78,11,78
+12,Nepal,393,85,"[0, 0]",substitution_opportunity,87,2,87
+13,Ecuador,418,67,"[1, 0]",substitution_opportunity,69,2,69
+13,Ecuador,425,76,"[1, 0]",substitution_opportunity,78,2,78
+13,Ecuador,433,82,"[1, 0]",substitution_opportunity,82,0,82
+14,New Zealand,464,74,"[0, 0]",substitution_opportunity,88,14,88
+15,Hungary,491,71,"[1, 1]",substitution_opportunity,71,0,71
+15,Hungary,501,76,"[1, 1]",substitution_opportunity,78,2,78
+15,Hungary,515,86,"[2, 2]",substitution_opportunity,87,1,87
+16,Portugal,544,76,"[0, 2]",substitution_opportunity,78,2,78
+17,Uruguay,563,75,"[0, 0]",substitution_opportunity,77,2,77
+18,North Korea,586,86,"[1, 1]",post_match,91,,

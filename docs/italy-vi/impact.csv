@@ -1,0 +1,10 @@
+game,opponent,decision,minute,rule,off,on,energy_out,energy_in,booked,old_condition_met,lead,shots_before,against_before,shots_after,against_after,next_check,new_attempts_at_check,goals_by_sub
+3,R.C.S,92,31,Cross-assignment cover,P Monti,G Gallo,11,14,False,False,-3,0,8,2,3,46,0,
+3,R.C.S,95,46,Early attacking change,G Mancini,S Rizzi,10,14,False,False,-3,0,9,2,2,62,1,64
+4,Norway,118,46,Early attacking change,G Mancini,M Ferraro,11,14,False,False,0,2,1,0,6,62,0,
+6,Bulgaria,197,67,Early attacking change,G Mancini,L Sala,9,14,False,False,0,1,0,1,0,86,1,72
+7,Sweden,231,64,Early attacking change,L Sala,M Ferraro,9,14,False,False,0,2,2,2,2,82,1,89
+9,Bulgaria,284,46,Early attacking change,G Mancini,L Sala,10,14,False,False,0,0,1,0,0,62,0,
+12,Nepal,385,78,Early attacking change,L Sala,G Mancini,8,14,False,True,0,1,5,1,1,FT,1,90
+14,New Zealand,451,46,Early attacking change,L Sala,G Mancini,10,14,False,False,0,1,2,3,1,62,1,
+15,Hungary,504,78,Early attacking change,G Mancini,L Sala,8,12,False,True,0,4,5,1,1,FT,1,80

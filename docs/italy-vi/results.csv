@@ -1,0 +1,19 @@
+game,fixture,year,prior_desk_stage,competition,opponent,lines,venue,shape,tactics,changes,called_up,eligible,energy,lowest,ht_for,ht_against,gf,ga,extra_time,shootout,outcome,shots,faced,target,target_against,subs,yellow,red,injuries,decisions,state
+1,1374,2046,5,friendly,Poland,4-5-1,away,Left overload,135,,13,100,13.7,11,2,0,2,0,False,,W,2,4,2,2,4,0,0,0,29,e8e7bd20133d1f893839a2909c39df6c14a3ac5368754ba2b14b0f59927d96c9
+2,1477,2046,5,friendly,Greece,4-5-1,home,High right,134,6,12,100,13.5,11,1,0,2,1,False,,W,6,1,4,1,4,0,0,0,41,cfea13078ca898f24c24044122981816594c66613333d2d68ce69b9d4384044a
+3,1573,2046,5,friendly,R.C.S,4-5-1,home,4-3-3,128,6,7,100,13.8,12,0,3,1,4,False,,L,2,11,1,10,4,0,0,0,39,50d3aa8c49accc5de36e34619af5037edac374f2337c12bc0a4f35334b6537ba
+4,1576,2046,5,qualifying,Norway,4-5-1,away,High right,134,6,10,100,13.5,11,0,0,0,2,False,,L,2,7,0,4,2,0,0,0,33,826f718b9b1e787e89ea6621fe075fa938642fe95414839cf417355eee71e08f
+5,1652,2046,5,friendly,Iceland,4-4-2,away,4-2-4,134,7,11,100,13.9,13,0,0,1,2,False,,L,4,5,2,3,4,0,0,0,37,d796d800182b6bf78bd71ad7802a314925e399fc8ad4413dfd390234b265fcbe
+6,1672,2046,5,qualifying,Bulgaria,4-5-1,home,4-5-1,179,8,13,100,13.5,11,0,0,1,0,False,,W,2,0,1,0,2,1,0,0,33,34f72687bf8297081ec31624a8d720cd6a2b28c3462586789281401e317406d6
+7,1752,2046,5,qualifying,Sweden,4-5-1,away,High right,134,7,10,99,13.7,12,1,1,2,1,False,,W,4,4,3,2,2,0,0,0,36,a909b5e88732578364956537dfbe7a65efd31a70b4393b10ff12bf1c501de9d6
+8,1816,2046,5,qualifying,Sweden,4-5-1,home,High right,134,7,8,100,13.3,8,0,0,1,0,False,,W,2,5,1,4,1,0,0,1,29,660f7b3ba5acef4e300a81a30964bca67ad86b9a38b7dc82c1fa24a0f673ce8e
+9,1848,2046,5,qualifying,Bulgaria,4-5-1,away,4-5-1,130,5,9,100,13.7,11,0,0,0,0,False,,D,0,1,0,1,1,0,0,0,19,3fa71b29c5c34bb5ee29192be1b048cf7b6f983de26e030d64cd02031fc3d640
+10,1912,2046,5,qualifying,Norway,4-5-1,home,High right,134,2,6,100,13.8,12,1,0,1,0,False,,W,2,4,2,1,2,1,1,0,32,4066283c99757a3a7995959bd78e5b27f5ca70d53a69d33950de1c25daf18756
+11,2043,2046,5,friendly,Neth. Antilles,4-4-2,home,4-4-2,134,5,9,98,12.7,10,2,0,2,0,False,,W,8,2,3,1,4,0,0,0,33,c23aae3f2e23c7edae99b9fe0d7273a73fd798e2433e829a51f8788d5ec9ddda
+12,2075,2046,7,friendly,Nepal,5-4-1,home,5-4-1,134,7,7,100,13.8,13,0,0,1,0,False,,W,2,6,2,4,5,0,0,0,42,167fd3cff046ec00971fa287bbd944edaca39c8f5961d2cd70354134e94c15c9
+13,2167,2046,7,friendly,Ecuador,4-5-1,home,High right,130,6,7,100,14.0,14,1,0,2,0,False,,W,3,0,2,0,5,0,0,0,38,bb33dba50afba422181cf8b5c06a5b97ccf0321b9176f0e9b9383284cf6402f5
+14,2199,2046,7,friendly,New Zealand,4-5-1,home,High right,134,3,7,100,14.0,14,0,0,0,0,False,,D,4,3,0,2,5,0,0,1,36,ecf701a20930ea5f05c935e1e6e3297eb6eaf747af927b66c6882f41b6dfbf0e
+15,2280,2046,7,friendly,Hungary,4-4-2,away,Diamond,135,7,8,100,13.8,12,1,1,2,2,False,,D,5,6,5,5,5,0,0,0,45,daf18a3e5b5f34156fecc78050e67d64c34f7f138266681efb8f7b1174dd40a7
+16,2344,2046,7,group stage,Portugal,4-4-2,away,4-4-2,134,5,0,100,14.0,14,0,1,0,2,False,,L,0,8,0,3,1,0,0,0,30,41168f3049257addfdb0a851dbf91197b6604a184c4c60e6fa946250dad63594
+17,2360,2046,7,group stage,Uruguay,4-4-2,away,4-4-2,134,1,0,100,14.0,14,0,0,0,0,False,,D,0,2,0,2,1,1,0,0,19,d132f93cbfd5e6404355747766f6c73488e9f0f0cc06524abff3b5bfe4912407
+18,2376,2046,7,group stage,North Korea,4-4-2,away,4-2-4,135,1,0,100,14.0,14,1,1,1,1,False,,D,1,1,1,1,0,0,0,0,18,0a0cdabee2c4914b7f048d243ae57e334150e577224f858dc8449867d6fedaac

@@ -1,0 +1,16 @@
+game,opponent,goal,scorer,scorer_id,prior,stop,minute,current,baseline,preferred,changed,posted,seen,marker_id,held
+2,Greece,71,C Donis,260,S Costa,55,71,S Costa,S Costa,S Costa,False,,57,2896,True
+3,R.C.S,6,O Glonec,104,—,76,6,—,—,—,False,,,,True
+3,R.C.S,16,H Skuhravy,111,P Monti,80,17,P Monti,S Costa,S Costa,False,80,81,2896,False
+3,R.C.S,30,J Moravcik,109,P Monti,90,31,P Monti,P Monti,P Monti,False,,92,2699,True
+3,R.C.S,60,H Skuhravy,111,S Costa,98,60,S Costa,S Costa,S Costa,False,,99,2896,True
+4,Norway,58,G Sorloth,420,S Costa,122,58,S Costa,G Gallo,G Gallo,False,123,124,2972,False
+4,Norway,67,G Sorloth,420,G Gallo,130,68,G Gallo,G Gallo,G Gallo,False,,131,2972,True
+5,Iceland,71,L Bjarnasson,287,S Rossi,158,71,S Rossi,S Rossi,S Rossi,False,,160,3041,True
+5,Iceland,80,R Sverisson,290,G Cattaneo,173,80,G Cattaneo,F Caruso,F Caruso,False,173,174,2586,False
+7,Sweden,32,R Nilsson,538,G Pellegrino,221,33,G Pellegrino,G Pellegrino,G Pellegrino,False,,222,2707,True
+15,Hungary,39,O Fischer,280,P Monti,485,39,P Monti,P Monti,P Monti,False,,486,2699,True
+15,Hungary,86,O Fischer,280,G Gallo,516,86,G Gallo,G Gallo,G Gallo,False,,518,3052,True
+16,Portugal,3,T Xavier,449,G Gallo,527,4,G Gallo,G Gallo,G Gallo,False,,530,3052,True
+16,Portugal,49,K Futre,450,P Monti,538,50,P Monti,G Gallo,G Gallo,False,538,539,3052,False
+18,North Korea,17,W Yong Bin,2311,P Monti,576,18,P Monti,P Monti,P Monti,False,,577,2699,True

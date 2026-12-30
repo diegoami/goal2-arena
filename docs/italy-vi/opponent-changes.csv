@@ -1,0 +1,10 @@
+game,decision,minute,prior,current,changes,italy_before,response
+1,10,36,234,235,push forward,135,Match current opposition settings
+2,43,52,92,93,push forward,134,"Hold under condition, cover and remaining-budget rules."
+2,54,71,93,92,stay back,132,"Post 4 energy 8 to 14. Injury False, booked False."
+3,78,17,199,197,keep ball,128,Push for a goal
+3,88,31,197,192,"stay back, short passes",131,Respond to shot drought
+7,219,5,119,103,half pitch,134,"Hold under condition, cover and remaining-budget rules."
+7,246,89,103,102,stay back,134,Protect lead
+11,337,29,150,159,"push forward, go in hard",134,"Hold under condition, cover and remaining-budget rules."
+16,537,50,247,207,"go in hard, half pitch, sag back to box",135,Respond to shot drought

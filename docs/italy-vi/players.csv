@@ -1,0 +1,1801 @@
+match,opponent,id,player,age,caps,goals,morale,leadership,role,foot,energy,fitness,availability,eligible,from_pool,selected,post
+1,Poland,2928,B Grasso,32,7,0,assured,2,0,right,7,7,selected,True,False,out,
+1,Poland,2586,F Caruso,28,42,0,none,2,2,right,3,3,selected,True,False,out,
+1,Poland,2896,S Costa,30,28,0,acceptable,0,2,left,10,10,selected,True,False,out,
+1,Poland,2933,D Gatti,21,2,0,shaky,2,3,left,13,13,selected,True,False,out,
+1,Poland,2929,B Valentini,27,24,1,positive,6,4,right,14,14,selected,True,False,XI,4
+1,Poland,2956,P Palmieri,29,26,0,none,2,5,left,14,14,selected,True,False,out,
+1,Poland,2700,G Cattaneo,27,34,3,none,8,5,right,11,11,selected,True,False,XI,5
+1,Poland,2750,G Leone,31,14,0,none,0,7,left,14,14,selected,True,False,out,
+1,Poland,2680,A Marchetti,22,4,0,lacking,0,8,right,7,7,selected,True,False,out,
+1,Poland,2905,M Rinaldi,18,0,0,scared,2,12,left,6,6,selected,True,False,out,
+1,Poland,2683,M Ferraro,22,9,3,none,0,13,left,5,5,selected,True,False,out,
+1,Poland,3057,E Giordano,36,12,0,anxious,6,0,right,14,14,on the bench,True,False,out,
+1,Poland,2697,F Farina,24,6,0,acceptable,4,2,right,14,14,on the bench,True,False,bench,2
+1,Poland,2931,L Sala,24,14,0,none,8,3,left,14,14,on the bench,True,False,bench,3
+1,Poland,3056,S Costa,33,35,0,none,10,4,right,8,8,on the bench,True,False,out,
+1,Poland,3005,E Fabbri,23,13,0,none,8,5,right,13,13,on the bench,True,False,bench,5
+1,Poland,2930,C Messina,30,10,0,none,0,7,left,14,14,on the bench,True,False,bench,7
+1,Poland,2603,M Ferraro,33,30,0,demoralised,2,8,right,14,14,on the bench,True,False,bench,8
+1,Poland,2891,L Bruno,30,15,2,none,12,12,right,7,7,on the bench,True,False,out,
+1,Poland,2575,G Mancini,28,12,4,demoralised,6,13,left,9,9,on the bench,True,False,out,
+1,Poland,2937,F Farina,26,0,0,ok,0,0,right,14,14,,True,True,out,
+1,Poland,2900,C Moretti,25,2,0,lacking,6,0,right,14,14,,True,True,bench,0
+1,Poland,2862,D Amato,30,0,0,overawed,10,0,right,10,10,,True,True,out,
+1,Poland,3059,F Lombardi,28,0,0,fine,12,0,right,14,14,,True,True,XI,0
+1,Poland,2763,M Ferraro,26,0,0,worried,2,0,right,14,14,,True,True,out,
+1,Poland,2875,D Guerra,32,13,0,none,8,0,left,1,1,,True,True,out,
+1,Poland,2809,A Marino,27,0,0,assured,6,1,left,6,6,,True,True,out,
+1,Poland,2732,G Gallo,26,0,0,acceptable,6,1,right,5,5,,True,True,out,
+1,Poland,2847,C Marini,30,0,0,concerned,4,1,two footed,11,11,,True,True,out,
+1,Poland,2803,E Ferrari,31,0,0,overawed,10,1,left,14,14,,True,True,out,
+1,Poland,2582,P Fontana,28,0,0,sky high,6,1,right,14,14,,True,True,out,
+1,Poland,2723,E Ferrari,29,0,0,worried,4,1,two footed,11,11,,True,True,out,
+1,Poland,2702,D Amato,23,0,0,none,8,1,right,10,10,,True,True,out,
+1,Poland,2760,A Marchetti,33,52,0,concerned,6,2,right,14,14,,True,True,out,
+1,Poland,2899,F Lombardi,31,29,0,none,14,2,left,12,12,,True,True,out,
+1,Poland,2699,P Monti,26,22,0,jocular,0,2,right,14,14,,True,True,XI,2
+1,Poland,2894,L De Luca,33,30,0,worried,14,2,right,14,14,,True,True,out,
+1,Poland,2647,C Colombo,23,6,1,overawed,6,2,left,2,2,,True,True,out,
+1,Poland,3052,G Gallo,26,3,0,nervous,14,2,left,14,14,,True,True,out,
+1,Poland,2972,G Gallo,23,0,0,positive,12,2,right,14,14,,True,True,XI,2
+1,Poland,2619,P Monti,21,0,0,not bad,6,3,left,11,11,,True,True,out,
+1,Poland,2707,G Pellegrino,31,31,0,overawed,2,3,left,5,5,,True,True,out,
+1,Poland,2829,G Martini,23,3,0,shaky,6,3,left,14,14,,True,True,XI,3
+1,Poland,2604,B Ferri,23,7,0,tearful,0,3,left,14,14,,True,True,out,
+1,Poland,2779,P Monti,24,1,0,lacking,12,4,right,6,6,,True,True,out,
+1,Poland,2985,M Rinaldi,30,0,0,none,8,4,right,4,4,,True,True,out,
+1,Poland,2597,A Coppola,33,36,1,demoralised,0,4,right,11,11,,True,True,out,
+1,Poland,2637,A Bernardi,31,2,0,could be worse,12,4,right,14,14,,True,True,bench,4
+1,Poland,2974,L De Luca,21,0,0,tearful,4,4,right,14,14,,True,True,out,
+1,Poland,2832,M Gentile,24,0,0,ok,14,4,right,12,12,,True,True,out,
+1,Poland,2777,F Farina,27,4,0,terrified,0,4,right,7,7,,True,True,out,
+1,Poland,2945,F Testa,25,0,0,positive,4,5,right,4,4,,True,True,out,
+1,Poland,2728,F Ricci,20,0,0,fine,0,5,left,11,11,,True,True,out,
+1,Poland,2576,S Costa,27,1,0,nervous,8,5,two footed,5,5,,True,True,out,
+1,Poland,2596,A Serra,32,29,0,could be worse,4,5,left,14,14,,True,True,out,
+1,Poland,3007,C Marini,28,0,0,ok,10,5,left,14,14,,True,True,out,
+1,Poland,3032,B Rossetti,30,2,0,scared,0,5,right,3,3,,True,True,out,
+1,Poland,3023,M Silvestri,28,5,0,overawed,10,6,right,14,14,,True,True,out,
+1,Poland,2893,F Conti,29,13,1,terrified,14,6,left,11,11,,True,True,out,
+1,Poland,3041,S Rossi,30,17,0,average,14,6,right,14,14,,True,True,XI,6
+1,Poland,2848,B Grasso,24,3,0,brimming,0,1,left,14,14,,True,True,out,
+1,Poland,2706,L Grassi,32,26,1,demoralised,12,6,right,13,13,,True,True,out,
+1,Poland,2768,B Grasso,22,0,0,unbeatable,6,7,left,9,9,,True,True,out,
+1,Poland,2984,V Mariani,31,4,0,shaky,0,7,left,8,8,,True,True,out,
+1,Poland,2640,B De Rosa,22,0,0,overawed,8,7,left,13,13,,True,True,out,
+1,Poland,2810,D Greco,21,0,0,could be worse,6,7,two footed,14,14,,True,True,out,
+1,Poland,2675,R Lombardo,25,13,0,sky high,12,7,left,2,2,,True,True,out,
+1,Poland,2643,E Ferrari,29,2,0,below par,6,8,right,2,2,,True,True,out,
+1,Poland,2713,A Caputo,23,0,0,phenomenal,4,8,right,14,14,,True,True,XI,8
+1,Poland,2655,G Mancini,20,0,0,could be worse,0,8,right,14,14,,True,True,out,
+1,Poland,2627,G Pellegrino,21,0,0,acceptable,8,8,right,8,8,,True,True,out,
+1,Poland,2598,V De Santis,31,20,0,anxious,0,8,right,7,7,,True,True,out,
+1,Poland,2599,R D'Angelo,32,2,0,over-confident,10,8,right,2,2,,True,True,out,
+1,Poland,2911,C Longo,21,0,0,below par,2,8,right,14,14,,True,True,out,
+1,Poland,2659,F Lombardi,20,0,0,lacking,2,9,left,14,14,,True,True,XI,9
+1,Poland,2971,L Bruno,19,0,0,phenomenal,0,9,left,6,6,,True,True,out,
+1,Poland,2954,L Montanari,28,1,0,brimming,0,9,right,13,13,,True,True,out,
+1,Poland,2685,E Fabbri,24,6,0,worried,2,9,right,14,14,,True,True,out,
+1,Poland,2678,V De Santis,34,17,2,average,2,9,right,14,14,,True,True,out,
+1,Poland,2932,M De Angelis,22,0,0,positive,12,9,left,14,14,,True,True,out,
+1,Poland,2709,G Giuliani,30,1,0,concerned,2,10,left,14,14,,True,True,out,
+1,Poland,2644,A Esposito,23,1,0,assured,2,10,left,14,14,,True,True,XI,10
+1,Poland,2987,A Ferrara,21,0,0,not bad,6,10,left,14,14,,True,True,out,
+1,Poland,2870,A Benedetti,20,0,0,confident,2,10,left,14,14,,True,True,out,
+1,Poland,2907,A Ferrara,22,0,0,over-confident,14,10,left,14,14,,True,True,out,
+1,Poland,2762,G Villa,27,1,0,none,2,10,left,5,5,,True,True,out,
+1,Poland,2591,C Longo,21,2,0,nervous,0,11,two footed,14,14,,True,True,out,
+1,Poland,2785,F Testa,19,0,0,over-confident,0,11,right,14,14,,True,True,out,
+1,Poland,2982,P Fontana,29,6,1,very confident,6,11,right,14,14,,True,True,out,
+1,Poland,2820,C Moretti,33,1,0,below par,6,11,right,3,3,,True,True,out,
+1,Poland,2746,F Caruso,21,5,1,tearful,6,12,left,8,8,,True,True,out,
+1,Poland,2722,E Russo,20,0,0,average,6,12,left,14,14,,True,True,bench,12
+1,Poland,2833,A Martinelli,20,0,0,brimming,2,13,left,14,14,,True,True,out,
+1,Poland,2923,M Ferraro,23,2,0,worried,10,13,two footed,7,7,,True,True,out,
+1,Poland,2741,L Barbieri,19,0,0,concerned,2,13,right,14,14,,True,True,out,
+1,Poland,2649,A Marino,29,2,0,assured,6,13,right,12,12,,True,True,out,
+1,Poland,3058,B Rizzo,22,3,1,acceptable,10,13,left,14,14,,True,True,bench,13
+1,Poland,3018,S Rizzi,21,1,3,below par,14,13,two footed,14,14,,True,True,XI,13
+1,Poland,2771,L Sala,22,0,0,shaky,14,13,two footed,6,6,,True,True,out,
+1,Poland,3036,P Palmieri,20,0,0,unbeatable,4,13,right,4,4,,True,True,out,
+2,Greece,3059,F Lombardi,28,1,0,confident,12,0,right,11,11,selected,True,False,out,
+2,Greece,2699,P Monti,26,23,0,brimming,0,2,right,14,14,selected,True,False,XI,2
+2,Greece,2697,F Farina,24,7,0,jocular,4,2,right,14,14,selected,True,False,out,
+2,Greece,2829,G Martini,23,4,0,below par,6,3,left,13,13,selected,True,False,XI,3
+2,Greece,2637,A Bernardi,31,3,0,fine,12,4,right,6,6,selected,True,False,out,
+2,Greece,3005,E Fabbri,23,14,0,tearful,8,5,right,11,11,selected,True,False,XI,5
+2,Greece,3041,S Rossi,30,18,1,jocular,14,6,right,14,14,selected,True,False,XI,6
+2,Greece,2713,A Caputo,23,1,0,over-confident,4,8,right,5,5,selected,True,False,out,
+2,Greece,2659,F Lombardi,20,1,0,ok,2,9,left,10,10,selected,True,False,out,
+2,Greece,2644,A Esposito,23,2,1,ebullient,2,10,left,8,8,selected,True,False,out,
+2,Greece,3058,B Rizzo,22,4,1,jocular,10,13,left,6,6,selected,True,False,out,
+2,Greece,2900,C Moretti,25,2,0,tentative,6,0,right,7,7,on the bench,True,False,out,
+2,Greece,2972,G Gallo,23,1,0,jocular,12,2,right,10,10,on the bench,True,False,out,
+2,Greece,2931,L Sala,24,14,0,none,8,3,left,3,3,on the bench,True,False,out,
+2,Greece,2929,B Valentini,27,25,1,bold,6,4,right,14,14,on the bench,True,False,XI,4
+2,Greece,2700,G Cattaneo,27,35,3,scared,8,5,right,3,3,on the bench,True,False,out,
+2,Greece,2930,C Messina,30,10,0,none,0,7,left,14,14,on the bench,True,False,XI,7
+2,Greece,2680,A Marchetti,22,4,0,concerned,0,8,right,14,14,on the bench,True,False,bench,8
+2,Greece,2722,E Russo,20,0,0,ok,6,12,left,14,14,on the bench,True,False,out,
+2,Greece,3018,S Rizzi,21,2,3,not bad,14,13,two footed,14,14,on the bench,True,False,XI,13
+2,Greece,2937,F Farina,26,0,0,ok,0,0,right,14,14,,True,True,bench,0
+2,Greece,3057,E Giordano,36,12,0,shaky,6,0,right,14,14,,True,True,out,
+2,Greece,2862,D Amato,30,0,0,none,10,0,right,9,9,,True,True,out,
+2,Greece,2928,B Grasso,32,7,0,confident,2,0,right,10,10,,True,True,out,
+2,Greece,2763,M Ferraro,26,0,0,scared,2,0,right,13,13,,True,True,out,
+2,Greece,2875,D Guerra,32,13,0,none,8,0,left,14,14,,True,True,XI,0
+2,Greece,2809,A Marino,27,0,0,positive,6,1,left,4,4,,True,True,out,
+2,Greece,2732,G Gallo,26,0,0,fine,6,1,right,14,14,,True,True,out,
+2,Greece,2847,C Marini,30,0,0,lacking,4,1,two footed,14,14,,True,True,out,
+2,Greece,2737,E Giordano,18,0,0,overawed,6,1,left,5,5,,True,True,out,
+2,Greece,2582,P Fontana,28,0,0,phenomenal,6,1,right,10,10,,True,True,out,
+2,Greece,2723,E Ferrari,29,0,0,nervous,4,1,two footed,14,14,,True,True,out,
+2,Greece,2702,D Amato,23,0,0,none,8,1,right,14,14,,True,True,XI,9
+2,Greece,2760,A Marchetti,33,52,0,shaky,6,2,right,14,14,,True,True,out,
+2,Greece,2899,F Lombardi,31,29,0,none,14,2,left,5,5,,True,True,out,
+2,Greece,2586,F Caruso,28,42,0,overawed,2,2,right,13,13,,True,True,XI,2
+2,Greece,2894,L De Luca,33,30,0,nervous,14,2,right,14,14,,True,True,out,
+2,Greece,2647,C Colombo,23,6,1,scared,6,2,left,12,12,,True,True,out,
+2,Greece,3052,G Gallo,26,3,0,worried,14,2,left,0,0,,True,True,out,
+2,Greece,2896,S Costa,30,28,0,not bad,0,2,left,14,14,,True,True,bench,2
+2,Greece,2619,P Monti,21,0,0,acceptable,6,3,left,14,14,,True,True,out,
+2,Greece,2707,G Pellegrino,31,31,0,scared,2,3,left,9,9,,True,True,bench,3
+2,Greece,2933,D Gatti,21,2,0,tentative,2,3,left,3,3,,True,True,out,
+2,Greece,2604,B Ferri,23,7,0,tearful,0,3,left,10,10,,True,True,out,
+2,Greece,2779,P Monti,24,1,0,below par,12,4,right,14,14,,True,True,bench,4
+2,Greece,2985,M Rinaldi,30,0,0,none,8,4,right,4,4,,True,True,out,
+2,Greece,2597,A Coppola,33,36,1,none,0,4,right,14,14,,True,True,out,
+2,Greece,3056,S Costa,33,35,0,demoralised,10,4,right,11,11,,True,True,out,
+2,Greece,2974,L De Luca,21,0,0,tearful,4,4,right,14,14,,True,True,out,
+2,Greece,2832,M Gentile,24,0,0,below par,14,4,right,14,14,,True,True,out,
+2,Greece,2777,F Farina,27,4,0,terrified,0,4,right,5,5,,True,True,out,
+2,Greece,2945,F Testa,25,0,0,average,4,5,right,13,13,,True,True,bench,5
+2,Greece,2728,F Ricci,20,0,0,not bad,0,5,left,14,14,,True,True,out,
+2,Greece,2576,S Costa,27,1,0,shaky,8,5,two footed,14,14,,True,True,out,
+2,Greece,2596,A Serra,32,29,0,average,4,5,left,14,14,,True,True,out,
+2,Greece,3007,C Marini,28,0,0,tentative,10,5,left,5,5,,True,True,out,
+2,Greece,3032,B Rossetti,30,2,0,worried,0,5,right,14,14,,True,True,out,
+2,Greece,2956,P Palmieri,29,26,0,overawed,2,5,left,14,14,,True,True,out,
+2,Greece,3023,M Silvestri,28,5,0,terrified,10,6,right,7,7,,True,True,out,
+2,Greece,2893,F Conti,29,13,1,terrified,14,6,left,1,1,,True,True,out,
+2,Greece,2848,B Grasso,24,3,0,sky high,0,1,left,3,3,,True,True,out,
+2,Greece,2706,L Grassi,32,26,1,demoralised,12,6,right,14,14,,True,True,out,
+2,Greece,2768,B Grasso,22,0,0,phenomenal,6,7,left,7,7,,True,True,out,
+2,Greece,2984,V Mariani,31,4,0,anxious,0,7,left,5,5,,True,True,out,
+2,Greece,2640,B De Rosa,22,0,0,terrified,8,7,left,14,14,,True,True,out,
+2,Greece,2810,D Greco,21,0,0,lacking,6,7,two footed,10,10,,True,True,out,
+2,Greece,2675,R Lombardo,25,13,0,unbeatable,12,7,left,3,3,,True,True,out,
+2,Greece,2750,G Leone,31,14,0,overawed,0,7,left,14,14,,True,True,bench,7
+2,Greece,2643,E Ferrari,29,2,0,concerned,6,8,right,14,14,,True,True,out,
+2,Greece,2655,G Mancini,20,0,0,could be worse,0,8,right,14,14,,True,True,out,
+2,Greece,2627,G Pellegrino,21,0,0,fine,8,8,right,14,14,,True,True,out,
+2,Greece,2598,V De Santis,31,20,0,shaky,0,8,right,13,13,,True,True,out,
+2,Greece,2599,R D'Angelo,32,2,0,over-confident,10,8,right,14,14,,True,True,out,
+2,Greece,2911,C Longo,21,0,0,ok,2,8,right,13,13,,True,True,out,
+2,Greece,2603,M Ferraro,33,30,0,none,2,8,right,4,4,,True,True,out,
+2,Greece,2971,L Bruno,19,0,0,sky high,0,9,left,4,4,,True,True,out,
+2,Greece,2954,L Montanari,28,1,0,ebullient,0,9,right,4,4,,True,True,out,
+2,Greece,2685,E Fabbri,24,6,0,nervous,2,9,right,12,12,,True,True,out,
+2,Greece,2678,V De Santis,34,17,2,not bad,2,9,right,3,3,,True,True,out,
+2,Greece,2932,M De Angelis,22,0,0,acceptable,12,9,left,3,3,,True,True,out,
+2,Greece,2709,G Giuliani,30,1,0,lacking,2,10,left,11,11,,True,True,out,
+2,Greece,2987,A Ferrara,21,0,0,not bad,6,10,left,2,2,,True,True,out,
+2,Greece,2762,G Villa,27,1,0,terrified,2,10,left,14,14,,True,True,out,
+2,Greece,2870,A Benedetti,20,0,0,assured,2,10,left,9,9,,True,True,out,
+2,Greece,2907,A Ferrara,22,0,0,over-confident,14,10,left,14,14,,True,True,out,
+2,Greece,2785,F Testa,19,0,0,over-confident,0,11,right,10,10,,True,True,out,
+2,Greece,2591,C Longo,21,2,0,nervous,0,11,two footed,14,14,,True,True,XI,11
+2,Greece,2982,P Fontana,29,6,1,very confident,6,11,right,14,14,,True,True,out,
+2,Greece,2820,C Moretti,33,1,0,lacking,6,11,right,1,1,,True,True,out,
+2,Greece,2905,M Rinaldi,18,0,0,worried,2,12,left,14,14,,True,True,out,
+2,Greece,2746,F Caruso,21,5,1,worried,6,12,left,14,14,,True,True,out,
+2,Greece,2891,L Bruno,30,15,2,none,12,12,right,14,14,,True,True,bench,12
+2,Greece,2833,A Martinelli,20,0,0,sky high,2,13,left,3,3,,True,True,out,
+2,Greece,2923,M Ferraro,23,2,0,worried,10,13,two footed,14,14,,True,True,out,
+2,Greece,2741,L Barbieri,19,0,0,lacking,2,13,right,12,12,,True,True,out,
+2,Greece,2649,A Marino,29,2,0,positive,6,13,right,9,9,,True,True,out,
+2,Greece,2575,G Mancini,28,12,4,demoralised,6,13,left,13,13,,True,True,bench,13
+2,Greece,2683,M Ferraro,22,9,3,demoralised,0,13,left,14,14,,True,True,out,
+2,Greece,2771,L Sala,22,0,0,anxious,14,13,two footed,10,10,,True,True,out,
+2,Greece,3036,P Palmieri,20,0,0,unbeatable,4,13,right,14,14,,True,True,out,
+3,R.C.S,2875,D Guerra,32,14,0,demoralised,8,0,left,12,12,selected,True,False,XI,0
+3,R.C.S,2896,S Costa,30,29,0,average,0,2,left,14,14,selected,True,False,XI,2
+3,R.C.S,2699,P Monti,26,24,0,sky high,0,2,right,14,14,selected,True,False,XI,2
+3,R.C.S,2829,G Martini,23,5,0,could be worse,6,3,left,14,14,selected,True,False,XI,3
+3,R.C.S,2779,P Monti,24,2,0,could be worse,12,4,right,14,14,selected,True,False,out,
+3,R.C.S,3041,S Rossi,30,19,1,very confident,14,6,right,14,14,selected,True,False,XI,6
+3,R.C.S,2750,G Leone,31,15,0,terrified,0,7,left,14,14,selected,True,False,out,
+3,R.C.S,3005,E Fabbri,23,15,0,scared,8,5,right,3,3,selected,True,False,out,
+3,R.C.S,2702,D Amato,23,1,0,demoralised,8,1,right,14,14,selected,True,False,out,
+3,R.C.S,2591,C Longo,21,3,0,anxious,0,11,two footed,4,4,selected,True,False,out,
+3,R.C.S,2575,G Mancini,28,13,4,overawed,6,13,left,14,14,selected,True,False,XI,13
+3,R.C.S,2937,F Farina,26,0,0,tentative,0,0,right,8,8,on the bench,True,False,out,
+3,R.C.S,3052,G Gallo,26,3,0,tearful,14,2,left,14,14,on the bench,True,False,bench,2
+3,R.C.S,2707,G Pellegrino,31,31,0,tearful,2,3,left,14,14,on the bench,True,False,bench,3
+3,R.C.S,2929,B Valentini,27,26,1,bold,6,4,right,14,14,on the bench,True,False,XI,4
+3,R.C.S,2945,F Testa,25,0,0,not bad,4,5,right,14,14,on the bench,True,False,XI,5
+3,R.C.S,2930,C Messina,30,11,1,tearful,0,7,left,14,14,on the bench,True,False,bench,7
+3,R.C.S,2680,A Marchetti,22,4,0,concerned,0,8,right,12,12,on the bench,True,False,out,
+3,R.C.S,2891,L Bruno,30,15,2,none,12,12,right,14,14,on the bench,True,False,bench,12
+3,R.C.S,3018,S Rizzi,21,3,4,acceptable,14,13,two footed,14,14,on the bench,True,False,bench,13
+3,R.C.S,2928,B Grasso,32,7,0,positive,2,0,right,14,14,,True,True,bench,0
+3,R.C.S,2763,M Ferraro,26,0,0,scared,2,0,right,13,13,,True,True,out,
+3,R.C.S,3059,F Lombardi,28,1,0,confident,12,0,right,7,7,,True,True,out,
+3,R.C.S,2900,C Moretti,25,2,0,lacking,6,0,right,14,14,,True,True,out,
+3,R.C.S,3057,E Giordano,36,12,0,shaky,6,0,right,14,14,,True,True,out,
+3,R.C.S,2862,D Amato,30,0,0,none,10,0,right,14,14,,True,True,out,
+3,R.C.S,2737,E Giordano,18,0,0,overawed,6,1,left,5,5,,True,True,out,
+3,R.C.S,2582,P Fontana,28,0,0,phenomenal,6,1,right,4,4,,True,True,out,
+3,R.C.S,2723,E Ferrari,29,0,0,shaky,4,1,two footed,3,3,,True,True,out,
+3,R.C.S,2809,A Marino,27,0,0,confident,6,1,left,14,14,,True,True,out,
+3,R.C.S,2732,G Gallo,26,0,0,positive,6,1,right,2,2,,True,True,out,
+3,R.C.S,2847,C Marini,30,0,0,lacking,4,1,two footed,14,14,,True,True,out,
+3,R.C.S,2647,C Colombo,23,6,1,terrified,6,2,left,11,11,,True,True,out,
+3,R.C.S,2894,L De Luca,33,30,0,nervous,14,2,right,4,4,,True,True,out,
+3,R.C.S,2972,G Gallo,23,1,0,very confident,12,2,right,14,14,,True,True,out,
+3,R.C.S,2586,F Caruso,28,43,0,terrified,2,2,right,4,4,,True,True,out,
+3,R.C.S,2914,D Vitale,19,0,0,ok,0,2,left,11,11,,True,True,out,
+3,R.C.S,2899,F Lombardi,31,29,0,none,14,2,left,14,14,,True,True,out,
+3,R.C.S,2697,F Farina,24,7,0,ebullient,4,2,right,5,5,,True,True,out,
+3,R.C.S,2933,D Gatti,21,2,0,tentative,2,3,left,6,6,,True,True,out,
+3,R.C.S,2604,B Ferri,23,7,0,tearful,0,3,left,6,6,,True,True,out,
+3,R.C.S,2931,L Sala,24,14,0,none,8,3,left,13,13,,True,True,out,
+3,R.C.S,2619,P Monti,21,0,0,assured,6,3,left,3,3,,True,True,out,
+3,R.C.S,2974,L De Luca,21,0,0,scared,4,4,right,13,13,,True,True,out,
+3,R.C.S,3056,S Costa,33,35,0,terrified,10,4,right,14,14,,True,True,bench,4
+3,R.C.S,2777,F Farina,27,4,0,overawed,0,4,right,9,9,,True,True,out,
+3,R.C.S,2832,M Gentile,24,0,0,could be worse,14,4,right,14,14,,True,True,out,
+3,R.C.S,2637,A Bernardi,31,3,0,positive,12,4,right,9,9,,True,True,out,
+3,R.C.S,2985,M Rinaldi,30,0,0,overawed,8,4,right,5,5,,True,True,out,
+3,R.C.S,2597,A Coppola,33,36,1,none,0,4,right,11,11,,True,True,out,
+3,R.C.S,3007,C Marini,28,0,0,below par,10,5,left,9,9,,True,True,out,
+3,R.C.S,2596,A Serra,32,29,0,not bad,4,5,left,11,11,,True,True,out,
+3,R.C.S,2956,P Palmieri,29,26,0,terrified,2,5,left,2,2,,True,True,out,
+3,R.C.S,3032,B Rossetti,30,2,0,anxious,0,5,right,5,5,,True,True,out,
+3,R.C.S,2700,G Cattaneo,27,35,3,nervous,8,5,right,8,8,,True,True,bench,5
+3,R.C.S,2728,F Ricci,20,0,0,not bad,0,5,left,14,14,,True,True,out,
+3,R.C.S,2576,S Costa,27,1,0,nervous,8,5,two footed,1,1,,True,True,out,
+3,R.C.S,2848,B Grasso,24,3,0,phenomenal,0,1,left,13,13,,True,True,out,
+3,R.C.S,2706,L Grassi,32,26,1,none,12,6,right,6,6,,True,True,out,
+3,R.C.S,2893,F Conti,29,13,1,tearful,14,6,left,14,14,,True,True,out,
+3,R.C.S,3023,M Silvestri,28,5,0,tearful,10,6,right,14,14,,True,True,out,
+3,R.C.S,2640,B De Rosa,22,0,0,demoralised,8,7,left,14,14,,True,True,out,
+3,R.C.S,2810,D Greco,21,0,0,tentative,6,7,two footed,3,3,,True,True,out,
+3,R.C.S,2675,R Lombardo,25,13,0,unbeatable,12,7,left,5,5,,True,True,out,
+3,R.C.S,2768,B Grasso,22,0,0,sky high,6,7,left,5,5,,True,True,out,
+3,R.C.S,2984,V Mariani,31,4,0,concerned,0,7,left,14,14,,True,True,out,
+3,R.C.S,2599,R D'Angelo,32,2,0,over-confident,10,8,right,14,14,,True,True,out,
+3,R.C.S,2598,V De Santis,31,20,0,tentative,0,8,right,14,14,,True,True,out,
+3,R.C.S,2603,M Ferraro,33,30,0,none,2,8,right,14,14,,True,True,out,
+3,R.C.S,2911,C Longo,21,0,0,could be worse,2,8,right,13,13,,True,True,out,
+3,R.C.S,2627,G Pellegrino,21,0,0,acceptable,8,8,right,14,14,,True,True,out,
+3,R.C.S,2713,A Caputo,23,1,0,unbeatable,4,8,right,14,14,,True,True,bench,8
+3,R.C.S,2643,E Ferrari,29,2,0,shaky,6,8,right,8,8,,True,True,out,
+3,R.C.S,2655,G Mancini,20,0,0,ok,0,8,right,14,14,,True,True,out,
+3,R.C.S,2685,E Fabbri,24,6,0,shaky,2,9,right,14,14,,True,True,out,
+3,R.C.S,2678,V De Santis,34,17,2,ok,2,9,right,2,2,,True,True,out,
+3,R.C.S,2932,M De Angelis,22,0,0,average,12,9,left,8,8,,True,True,out,
+3,R.C.S,2659,F Lombardi,20,1,0,could be worse,2,9,left,14,14,,True,True,out,
+3,R.C.S,2971,L Bruno,19,0,0,phenomenal,0,9,left,6,6,,True,True,out,
+3,R.C.S,2954,L Montanari,28,1,0,brimming,0,9,right,14,14,,True,True,XI,9
+3,R.C.S,2870,A Benedetti,20,0,0,positive,2,10,left,14,14,,True,True,out,
+3,R.C.S,2907,A Ferrara,22,0,0,sky high,14,10,left,7,7,,True,True,out,
+3,R.C.S,2644,A Esposito,23,2,1,ebullient,2,10,left,14,14,,True,True,XI,10
+3,R.C.S,2709,G Giuliani,30,1,0,could be worse,2,10,left,11,11,,True,True,out,
+3,R.C.S,2987,A Ferrara,21,0,0,acceptable,6,10,left,7,7,,True,True,out,
+3,R.C.S,2762,G Villa,27,1,0,scared,2,10,left,4,4,,True,True,out,
+3,R.C.S,2820,C Moretti,33,1,0,tentative,6,11,right,14,14,,True,True,out,
+3,R.C.S,2982,P Fontana,29,6,1,very confident,6,11,right,13,13,,True,True,out,
+3,R.C.S,2785,F Testa,19,0,0,phenomenal,0,11,right,14,14,,True,True,XI,11
+3,R.C.S,2722,E Russo,20,0,0,not bad,6,12,left,14,14,,True,True,out,
+3,R.C.S,2746,F Caruso,21,5,1,nervous,6,12,left,14,14,,True,True,out,
+3,R.C.S,2905,M Rinaldi,18,0,0,nervous,2,12,left,14,14,,True,True,out,
+3,R.C.S,2683,M Ferraro,22,9,3,overawed,0,13,left,8,8,,True,True,out,
+3,R.C.S,3058,B Rizzo,22,4,1,jocular,10,13,left,14,14,,True,True,out,
+3,R.C.S,3036,P Palmieri,20,0,0,over-confident,4,13,right,12,12,,True,True,out,
+3,R.C.S,2771,L Sala,22,0,0,lacking,14,13,two footed,14,14,,True,True,out,
+3,R.C.S,2923,M Ferraro,23,2,0,anxious,10,13,two footed,14,14,,True,True,out,
+3,R.C.S,2833,A Martinelli,20,0,0,ebullient,2,13,left,14,14,,True,True,out,
+3,R.C.S,2649,A Marino,29,2,0,assured,6,13,right,7,7,,True,True,out,
+3,R.C.S,2741,L Barbieri,19,0,0,concerned,2,13,right,14,14,,True,True,out,
+4,Norway,2875,D Guerra,32,15,0,none,8,0,left,6,6,selected,True,False,out,
+4,Norway,2896,S Costa,30,30,0,lacking,0,2,left,11,11,selected,True,False,XI,2
+4,Norway,3052,G Gallo,26,4,0,none,14,2,left,3,3,selected,True,False,out,
+4,Norway,2707,G Pellegrino,31,32,0,none,2,3,left,14,14,selected,True,False,XI,3
+4,Norway,3056,S Costa,33,36,0,none,10,4,right,12,12,selected,True,False,XI,4
+4,Norway,3041,S Rossi,30,20,1,fine,14,6,right,14,14,selected,True,False,XI,6
+4,Norway,2945,F Testa,25,1,0,concerned,4,5,right,3,3,selected,True,False,out,
+4,Norway,2954,L Montanari,28,2,0,assured,0,9,right,14,14,selected,True,False,XI,9
+4,Norway,2644,A Esposito,23,3,1,positive,2,10,left,2,2,selected,True,False,out,
+4,Norway,2785,F Testa,19,1,0,jocular,0,11,right,14,14,selected,True,False,XI,11
+4,Norway,3018,S Rizzi,21,4,5,below par,14,13,two footed,9,9,selected,True,False,out,
+4,Norway,2928,B Grasso,32,7,0,assured,2,0,right,14,14,on the bench,True,False,XI,0
+4,Norway,2699,P Monti,26,25,0,jocular,0,2,right,7,7,on the bench,True,False,out,
+4,Norway,2829,G Martini,23,6,0,nervous,6,3,left,5,5,on the bench,True,False,out,
+4,Norway,2929,B Valentini,27,27,1,acceptable,6,4,right,9,9,on the bench,True,False,out,
+4,Norway,2700,G Cattaneo,27,35,3,worried,8,5,right,14,14,on the bench,True,False,XI,5
+4,Norway,2675,R Lombardo,25,13,0,sky high,12,7,left,14,14,on the bench,True,False,XI,7
+4,Norway,2713,A Caputo,23,1,0,unbeatable,4,8,right,8,8,on the bench,True,False,out,
+4,Norway,2891,L Bruno,30,15,2,none,12,12,right,8,8,on the bench,True,False,out,
+4,Norway,2575,G Mancini,28,14,4,none,6,13,left,14,14,on the bench,True,False,XI,13
+4,Norway,2937,F Farina,26,0,0,below par,0,0,right,14,14,,True,True,out,
+4,Norway,2763,M Ferraro,26,0,0,tearful,2,0,right,14,14,,True,True,out,
+4,Norway,3059,F Lombardi,28,1,0,very confident,12,0,right,11,11,,True,True,out,
+4,Norway,2900,C Moretti,25,2,0,below par,6,0,right,6,6,,True,True,out,
+4,Norway,3057,E Giordano,36,12,0,nervous,6,0,right,14,14,,True,True,out,
+4,Norway,2862,D Amato,30,0,0,none,10,0,right,14,14,,True,True,bench,0
+4,Norway,2737,E Giordano,18,0,0,terrified,6,1,left,10,10,,True,True,out,
+4,Norway,2582,P Fontana,28,0,0,ebullient,6,1,right,11,11,,True,True,out,
+4,Norway,2723,E Ferrari,29,0,0,anxious,4,1,two footed,14,14,,True,True,out,
+4,Norway,2809,A Marino,27,0,0,confident,6,1,left,6,6,,True,True,out,
+4,Norway,2732,G Gallo,26,0,0,assured,6,1,right,14,14,,True,True,out,
+4,Norway,2847,C Marini,30,0,0,lacking,4,1,two footed,14,14,,True,True,out,
+4,Norway,2647,C Colombo,23,6,1,terrified,6,2,left,12,12,,True,True,bench,2
+4,Norway,2894,L De Luca,33,30,0,nervous,14,2,right,10,10,,True,True,out,
+4,Norway,2972,G Gallo,23,1,0,very confident,12,2,right,14,14,,True,True,XI,2
+4,Norway,2586,F Caruso,28,43,0,terrified,2,2,right,3,3,,True,True,out,
+4,Norway,2914,D Vitale,19,0,0,below par,0,2,left,14,14,,True,True,out,
+4,Norway,2899,F Lombardi,31,29,0,none,14,2,left,10,10,,True,True,out,
+4,Norway,2697,F Farina,24,7,0,brimming,4,2,right,3,3,,True,True,out,
+4,Norway,2933,D Gatti,21,2,0,tentative,2,3,left,14,14,,True,True,bench,3
+4,Norway,2604,B Ferri,23,7,0,scared,0,3,left,11,11,,True,True,out,
+4,Norway,2931,L Sala,24,14,0,none,8,3,left,10,10,,True,True,out,
+4,Norway,2619,P Monti,21,0,0,assured,6,3,left,14,14,,True,True,out,
+4,Norway,2974,L De Luca,21,0,0,overawed,4,4,right,10,10,,True,True,out,
+4,Norway,2779,P Monti,24,2,0,could be worse,12,4,right,12,12,,True,True,out,
+4,Norway,2777,F Farina,27,4,0,demoralised,0,4,right,14,14,,True,True,bench,4
+4,Norway,2832,M Gentile,24,0,0,tentative,14,4,right,1,1,,True,True,out,
+4,Norway,2637,A Bernardi,31,3,0,acceptable,12,4,right,14,14,,True,True,out,
+4,Norway,2985,M Rinaldi,30,0,0,none,8,4,right,10,10,,True,True,out,
+4,Norway,2764,B Ferri,18,0,0,sky high,6,4,right,14,14,,True,True,out,
+4,Norway,2596,A Serra,32,29,0,could be worse,4,5,left,11,11,,True,True,out,
+4,Norway,3007,C Marini,28,0,0,tentative,10,5,left,14,14,,True,True,out,
+4,Norway,2956,P Palmieri,29,26,0,terrified,2,5,left,14,14,,True,True,out,
+4,Norway,3032,B Rossetti,30,2,0,shaky,0,5,right,6,6,,True,True,out,
+4,Norway,2728,F Ricci,20,0,0,average,0,5,left,12,12,,True,True,out,
+4,Norway,2576,S Costa,27,1,0,tearful,8,5,two footed,14,14,,True,True,out,
+4,Norway,2706,L Grassi,32,26,1,terrified,12,6,right,14,14,,True,True,out,
+4,Norway,2848,B Grasso,24,3,0,over-confident,0,1,left,11,11,,True,True,out,
+4,Norway,2893,F Conti,29,13,1,tearful,14,6,left,14,14,,True,True,out,
+4,Norway,3023,M Silvestri,28,5,0,scared,10,6,right,7,7,,True,True,out,
+4,Norway,2750,G Leone,31,15,0,worried,0,7,left,9,9,,True,True,out,
+4,Norway,2640,B De Rosa,22,0,0,demoralised,8,7,left,14,14,,True,True,out,
+4,Norway,2810,D Greco,21,0,0,could be worse,6,7,two footed,13,13,,True,True,bench,7
+4,Norway,2930,C Messina,30,11,1,scared,0,7,left,6,6,,True,True,out,
+4,Norway,2768,B Grasso,22,0,0,unbeatable,6,7,left,13,13,,True,True,out,
+4,Norway,2984,V Mariani,31,4,0,below par,0,7,left,3,3,,True,True,out,
+4,Norway,2599,R D'Angelo,32,2,0,over-confident,10,8,right,0,0,,True,True,out,
+4,Norway,2598,V De Santis,31,20,0,concerned,0,8,right,14,14,,True,True,out,
+4,Norway,2603,M Ferraro,33,30,0,none,2,8,right,3,3,,True,True,out,
+4,Norway,2911,C Longo,21,0,0,ok,2,8,right,8,8,,True,True,out,
+4,Norway,2627,G Pellegrino,21,0,0,assured,8,8,right,14,14,,True,True,out,
+4,Norway,2680,A Marchetti,22,4,0,nervous,0,8,right,14,14,,True,True,bench,8
+4,Norway,2643,E Ferrari,29,2,0,concerned,6,8,right,14,14,,True,True,out,
+4,Norway,2655,G Mancini,20,0,0,could be worse,0,8,right,14,14,,True,True,out,
+4,Norway,2685,E Fabbri,24,6,0,shaky,2,9,right,7,7,,True,True,out,
+4,Norway,2678,V De Santis,34,17,2,ok,2,9,right,9,9,,True,True,out,
+4,Norway,2932,M De Angelis,22,0,0,acceptable,12,9,left,10,10,,True,True,out,
+4,Norway,2659,F Lombardi,20,1,0,average,2,9,left,14,14,,True,True,out,
+4,Norway,2971,L Bruno,19,0,0,over-confident,0,9,left,11,11,,True,True,out,
+4,Norway,3005,E Fabbri,23,15,0,worried,8,5,right,14,14,,True,True,bench,9
+4,Norway,2702,D Amato,23,1,0,none,8,1,right,14,14,,True,True,out,
+4,Norway,2870,A Benedetti,20,0,0,positive,2,10,left,10,10,,True,True,out,
+4,Norway,2907,A Ferrara,22,0,0,over-confident,14,10,left,12,12,,True,True,out,
+4,Norway,2709,G Giuliani,30,1,0,below par,2,10,left,11,11,,True,True,out,
+4,Norway,2987,A Ferrara,21,0,0,positive,6,10,left,14,14,,True,True,out,
+4,Norway,2762,G Villa,27,1,0,terrified,2,10,left,9,9,,True,True,out,
+4,Norway,2820,C Moretti,33,1,0,could be worse,6,11,right,14,14,,True,True,out,
+4,Norway,2982,P Fontana,29,6,1,very confident,6,11,right,7,7,,True,True,out,
+4,Norway,2591,C Longo,21,3,0,worried,0,11,two footed,4,4,,True,True,out,
+4,Norway,2722,E Russo,20,0,0,not bad,6,12,left,14,14,,True,True,bench,12
+4,Norway,2746,F Caruso,21,5,1,nervous,6,12,left,6,6,,True,True,out,
+4,Norway,2905,M Rinaldi,18,0,0,nervous,2,12,left,11,11,,True,True,out,
+4,Norway,2683,M Ferraro,22,9,3,terrified,0,13,left,14,14,,True,True,bench,13
+4,Norway,3058,B Rizzo,22,4,1,positive,10,13,left,14,14,,True,True,out,
+4,Norway,3036,P Palmieri,20,0,0,over-confident,4,13,right,14,14,,True,True,out,
+4,Norway,2771,L Sala,22,0,0,anxious,14,13,two footed,9,9,,True,True,out,
+4,Norway,2923,M Ferraro,23,2,0,lacking,10,13,two footed,14,14,,True,True,out,
+4,Norway,2833,A Martinelli,20,0,0,brimming,2,13,left,14,14,,True,True,out,
+4,Norway,2649,A Marino,29,2,0,very confident,6,13,right,14,14,,True,True,out,
+4,Norway,2741,L Barbieri,19,0,0,lacking,2,13,right,14,14,,True,True,out,
+5,Iceland,2928,B Grasso,32,8,0,acceptable,2,0,right,7,7,selected,True,False,out,
+5,Iceland,2896,S Costa,30,31,0,shaky,0,2,left,14,14,selected,True,False,XI,2
+5,Iceland,2972,G Gallo,23,2,0,confident,12,2,right,14,14,selected,True,False,out,
+5,Iceland,2707,G Pellegrino,31,33,0,none,2,3,left,6,6,selected,True,False,out,
+5,Iceland,2777,F Farina,27,5,0,none,0,4,right,14,14,selected,True,False,out,
+5,Iceland,3041,S Rossi,30,21,1,not bad,14,6,right,14,14,selected,True,False,XI,6
+5,Iceland,2675,R Lombardo,25,14,0,ebullient,12,7,left,4,4,selected,True,False,out,
+5,Iceland,2700,G Cattaneo,27,36,3,tearful,8,5,right,14,14,selected,True,False,XI,5
+5,Iceland,2954,L Montanari,28,3,0,acceptable,0,9,right,11,11,selected,True,False,out,
+5,Iceland,2785,F Testa,19,2,0,assured,0,11,right,14,14,selected,True,False,XI,11
+5,Iceland,2683,M Ferraro,22,10,3,demoralised,0,13,left,9,9,selected,True,False,out,
+5,Iceland,3059,F Lombardi,28,1,0,jocular,12,0,right,14,14,on the bench,True,False,XI,0
+5,Iceland,2647,C Colombo,23,6,1,tearful,6,2,left,14,14,on the bench,True,False,out,
+5,Iceland,2933,D Gatti,21,2,0,below par,2,3,left,14,14,on the bench,True,False,bench,3
+5,Iceland,3056,S Costa,33,37,0,none,10,4,right,13,13,on the bench,True,False,out,
+5,Iceland,2810,D Greco,21,0,0,tentative,6,7,two footed,7,7,on the bench,True,False,out,
+5,Iceland,2680,A Marchetti,22,4,0,nervous,0,8,right,14,14,on the bench,True,False,bench,8
+5,Iceland,3005,E Fabbri,23,15,0,worried,8,5,right,14,14,on the bench,True,False,bench,9
+5,Iceland,2722,E Russo,20,0,0,below par,6,12,left,12,12,on the bench,True,False,out,
+5,Iceland,2575,G Mancini,28,15,4,none,6,13,left,14,14,on the bench,True,False,bench,13
+5,Iceland,2900,C Moretti,25,2,0,below par,6,0,right,8,8,,True,True,out,
+5,Iceland,3057,E Giordano,36,12,0,shaky,6,0,right,14,14,,True,True,out,
+5,Iceland,2875,D Guerra,32,15,0,none,8,0,left,5,5,,True,True,out,
+5,Iceland,2937,F Farina,26,0,0,lacking,0,0,right,14,14,,True,True,bench,0
+5,Iceland,2763,M Ferraro,26,0,0,scared,2,0,right,14,14,,True,True,out,
+5,Iceland,2862,D Amato,30,0,0,demoralised,10,0,right,7,7,,True,True,out,
+5,Iceland,2809,A Marino,27,0,0,acceptable,6,1,left,8,8,,True,True,out,
+5,Iceland,2732,G Gallo,26,0,0,confident,6,1,right,5,5,,True,True,out,
+5,Iceland,2847,C Marini,30,0,0,lacking,4,1,two footed,14,14,,True,True,out,
+5,Iceland,2737,E Giordano,18,0,0,tearful,6,1,left,7,7,,True,True,out,
+5,Iceland,2582,P Fontana,28,0,0,phenomenal,6,1,right,3,3,,True,True,out,
+5,Iceland,2723,E Ferrari,29,0,0,shaky,4,1,two footed,10,10,,True,True,out,
+5,Iceland,2914,D Vitale,19,0,0,lacking,0,2,left,14,14,,True,True,out,
+5,Iceland,2899,F Lombardi,31,29,0,none,14,2,left,14,14,,True,True,out,
+5,Iceland,2697,F Farina,24,7,0,phenomenal,4,2,right,14,14,,True,True,out,
+5,Iceland,2586,F Caruso,28,43,0,tearful,2,2,right,14,14,,True,True,XI,2
+5,Iceland,2699,P Monti,26,25,0,jocular,0,2,right,14,14,,True,True,bench,2
+5,Iceland,2894,L De Luca,33,30,0,tearful,14,2,right,12,12,,True,True,out,
+5,Iceland,3052,G Gallo,26,4,0,none,14,2,left,11,11,,True,True,out,
+5,Iceland,2931,L Sala,24,14,0,overawed,8,3,left,8,8,,True,True,out,
+5,Iceland,2619,P Monti,21,0,0,confident,6,3,left,14,14,,True,True,out,
+5,Iceland,2829,G Martini,23,6,0,shaky,6,3,left,14,14,,True,True,XI,3
+5,Iceland,2604,B Ferri,23,7,0,worried,0,3,left,7,7,,True,True,out,
+5,Iceland,2637,A Bernardi,31,3,0,confident,12,4,right,3,3,,True,True,out,
+5,Iceland,2985,M Rinaldi,30,0,0,none,8,4,right,14,14,,True,True,bench,4
+5,Iceland,2764,B Ferri,18,0,0,sky high,6,4,right,14,14,,True,True,out,
+5,Iceland,2832,M Gentile,24,0,0,ok,14,4,right,14,14,,True,True,out,
+5,Iceland,2974,L De Luca,21,0,0,demoralised,4,4,right,8,8,,True,True,out,
+5,Iceland,2779,P Monti,24,2,0,could be worse,12,4,right,14,14,,True,True,out,
+5,Iceland,2929,B Valentini,27,27,1,positive,6,4,right,14,14,,True,True,XI,4
+5,Iceland,3032,B Rossetti,30,2,0,lacking,0,5,right,10,10,,True,True,out,
+5,Iceland,2728,F Ricci,20,0,0,positive,0,5,left,10,10,,True,True,out,
+5,Iceland,2576,S Costa,27,1,0,tearful,8,5,two footed,14,14,,True,True,out,
+5,Iceland,2861,F Morelli,20,0,0,worried,6,5,right,0,0,,True,True,out,
+5,Iceland,3007,C Marini,28,0,0,tentative,10,5,left,14,14,,True,True,out,
+5,Iceland,2956,P Palmieri,29,26,0,worried,2,5,left,10,10,,True,True,out,
+5,Iceland,2893,F Conti,29,13,1,tearful,14,6,left,13,13,,True,True,out,
+5,Iceland,3023,M Silvestri,28,5,0,scared,10,6,right,8,8,,True,True,out,
+5,Iceland,2706,L Grassi,32,26,1,none,12,6,right,11,11,,True,True,out,
+5,Iceland,2848,B Grasso,24,3,0,over-confident,0,1,left,14,14,,True,True,out,
+5,Iceland,2930,C Messina,30,11,1,scared,0,7,left,13,13,,True,True,bench,7
+5,Iceland,2768,B Grasso,22,0,0,unbeatable,6,7,left,14,14,,True,True,out,
+5,Iceland,2984,V Mariani,31,4,0,could be worse,0,7,left,14,14,,True,True,out,
+5,Iceland,2750,G Leone,31,15,0,anxious,0,7,left,14,14,,True,True,out,
+5,Iceland,2640,B De Rosa,22,0,0,none,8,7,left,14,14,,True,True,out,
+5,Iceland,2713,A Caputo,23,1,0,over-confident,4,8,right,14,14,,True,True,out,
+5,Iceland,2627,G Pellegrino,21,0,0,assured,8,8,right,14,14,,True,True,out,
+5,Iceland,2655,G Mancini,20,0,0,could be worse,0,8,right,10,10,,True,True,out,
+5,Iceland,2643,E Ferrari,29,2,0,anxious,6,8,right,14,14,,True,True,out,
+5,Iceland,2911,C Longo,21,0,0,average,2,8,right,14,14,,True,True,out,
+5,Iceland,2599,R D'Angelo,32,2,0,over-confident,10,8,right,14,14,,True,True,out,
+5,Iceland,2598,V De Santis,31,20,0,concerned,0,8,right,14,14,,True,True,out,
+5,Iceland,2603,M Ferraro,33,30,0,none,2,8,right,7,7,,True,True,out,
+5,Iceland,2659,F Lombardi,20,1,0,not bad,2,9,left,14,14,,True,True,out,
+5,Iceland,2971,L Bruno,19,0,0,unbeatable,0,9,left,10,10,,True,True,out,
+5,Iceland,2702,D Amato,23,1,0,none,8,1,right,13,13,,True,True,out,
+5,Iceland,2932,M De Angelis,22,0,0,acceptable,12,9,left,5,5,,True,True,out,
+5,Iceland,2945,F Testa,25,1,0,lacking,4,5,right,14,14,,True,True,out,
+5,Iceland,2685,E Fabbri,24,6,0,anxious,2,9,right,11,11,,True,True,out,
+5,Iceland,2678,V De Santis,34,17,2,tentative,2,9,right,14,14,,True,True,out,
+5,Iceland,2709,G Giuliani,30,1,0,ok,2,10,left,11,11,,True,True,out,
+5,Iceland,2987,A Ferrara,21,0,0,assured,6,10,left,14,14,,True,True,out,
+5,Iceland,2762,G Villa,27,1,0,overawed,2,10,left,13,13,,True,True,out,
+5,Iceland,2644,A Esposito,23,3,1,average,2,10,left,13,13,,True,True,XI,10
+5,Iceland,2870,A Benedetti,20,0,0,acceptable,2,10,left,8,8,,True,True,out,
+5,Iceland,2907,A Ferrara,22,0,0,over-confident,14,10,left,10,10,,True,True,out,
+5,Iceland,2591,C Longo,21,3,0,nervous,0,11,two footed,14,14,,True,True,out,
+5,Iceland,2982,P Fontana,29,6,1,very confident,6,11,right,6,6,,True,True,out,
+5,Iceland,2820,C Moretti,33,1,0,below par,6,11,right,14,14,,True,True,out,
+5,Iceland,2905,M Rinaldi,18,0,0,scared,2,12,left,12,12,,True,True,out,
+5,Iceland,2746,F Caruso,21,5,1,worried,6,12,left,14,14,,True,True,bench,12
+5,Iceland,2891,L Bruno,30,15,2,none,12,12,right,14,14,,True,True,XI,12
+5,Iceland,2833,A Martinelli,20,0,0,ebullient,2,13,left,14,14,,True,True,out,
+5,Iceland,2923,M Ferraro,23,2,0,concerned,10,13,two footed,4,4,,True,True,out,
+5,Iceland,2741,L Barbieri,19,0,0,lacking,2,13,right,14,14,,True,True,out,
+5,Iceland,2649,A Marino,29,2,0,assured,6,13,right,10,10,,True,True,out,
+5,Iceland,3058,B Rizzo,22,4,1,fine,10,13,left,8,8,,True,True,out,
+5,Iceland,3018,S Rizzi,21,4,5,below par,14,13,two footed,14,14,,True,True,XI,13
+5,Iceland,2771,L Sala,22,0,0,nervous,14,13,two footed,9,9,,True,True,out,
+5,Iceland,3036,P Palmieri,20,0,0,sky high,4,13,right,14,14,,True,True,out,
+6,Bulgaria,3059,F Lombardi,28,2,0,assured,12,0,right,8,8,selected,True,False,out,
+6,Bulgaria,2699,P Monti,26,26,0,assured,0,2,right,8,8,selected,True,False,out,
+6,Bulgaria,2586,F Caruso,28,44,0,overawed,2,2,right,14,14,selected,True,False,XI,2
+6,Bulgaria,2829,G Martini,23,7,0,nervous,6,3,left,7,7,selected,True,False,out,
+6,Bulgaria,2985,M Rinaldi,30,1,0,none,8,4,right,14,14,selected,True,False,XI,4
+6,Bulgaria,3041,S Rossi,30,22,1,could be worse,14,6,right,12,12,selected,True,False,XI,6
+6,Bulgaria,2700,G Cattaneo,27,37,3,overawed,8,5,right,11,11,selected,True,False,XI,5
+6,Bulgaria,2644,A Esposito,23,4,1,ok,2,10,left,8,8,selected,True,False,out,
+6,Bulgaria,2785,F Testa,19,3,1,positive,0,11,right,7,7,selected,True,False,out,
+6,Bulgaria,2746,F Caruso,21,6,1,tearful,6,12,left,6,6,selected,True,False,out,
+6,Bulgaria,2575,G Mancini,28,16,4,none,6,13,left,14,14,selected,True,False,XI,13
+6,Bulgaria,2937,F Farina,26,0,0,concerned,0,0,right,8,8,on the bench,True,False,out,
+6,Bulgaria,2896,S Costa,30,32,0,nervous,0,2,left,3,3,on the bench,True,False,out,
+6,Bulgaria,2933,D Gatti,21,2,0,lacking,2,3,left,14,14,on the bench,True,False,out,
+6,Bulgaria,2929,B Valentini,27,28,1,fine,6,4,right,8,8,on the bench,True,False,out,
+6,Bulgaria,2930,C Messina,30,11,1,overawed,0,7,left,11,11,on the bench,True,False,out,
+6,Bulgaria,2713,A Caputo,23,1,0,over-confident,4,8,right,14,14,on the bench,True,False,XI,8
+6,Bulgaria,3005,E Fabbri,23,15,0,terrified,8,5,right,14,14,on the bench,True,False,bench,9
+6,Bulgaria,2891,L Bruno,30,16,2,none,12,12,right,8,8,on the bench,True,False,out,
+6,Bulgaria,3018,S Rizzi,21,5,5,lacking,14,13,two footed,13,13,on the bench,True,False,out,
+6,Bulgaria,2928,B Grasso,32,8,0,average,2,0,right,9,9,,True,True,out,
+6,Bulgaria,2763,M Ferraro,26,0,0,worried,2,0,right,14,14,,True,True,out,
+6,Bulgaria,2862,D Amato,30,0,0,none,10,0,right,14,14,,True,True,bench,0
+6,Bulgaria,2900,C Moretti,25,2,0,could be worse,6,0,right,14,14,,True,True,XI,0
+6,Bulgaria,3057,E Giordano,36,12,0,shaky,6,0,right,14,14,,True,True,out,
+6,Bulgaria,2875,D Guerra,32,15,0,overawed,8,0,left,8,8,,True,True,out,
+6,Bulgaria,2737,E Giordano,18,0,0,tearful,6,1,left,11,11,,True,True,out,
+6,Bulgaria,2582,P Fontana,28,0,0,sky high,6,1,right,14,14,,True,True,out,
+6,Bulgaria,2723,E Ferrari,29,0,0,worried,4,1,two footed,3,3,,True,True,out,
+6,Bulgaria,2809,A Marino,27,0,0,confident,6,1,left,14,14,,True,True,out,
+6,Bulgaria,2732,G Gallo,26,0,0,positive,6,1,right,1,1,,True,True,out,
+6,Bulgaria,2847,C Marini,30,0,0,tentative,4,1,two footed,6,6,,True,True,out,
+6,Bulgaria,2647,C Colombo,23,6,1,tearful,6,2,left,14,14,,True,True,XI,2
+6,Bulgaria,2894,L De Luca,33,30,0,terrified,14,2,right,7,7,,True,True,out,
+6,Bulgaria,3052,G Gallo,26,4,0,none,14,2,left,14,14,,True,True,bench,2
+6,Bulgaria,2972,G Gallo,23,2,0,confident,12,2,right,14,14,,True,True,out,
+6,Bulgaria,2914,D Vitale,19,0,0,lacking,0,2,left,10,10,,True,True,out,
+6,Bulgaria,2899,F Lombardi,31,29,0,none,14,2,left,1,1,,True,True,out,
+6,Bulgaria,2697,F Farina,24,7,0,ebullient,4,2,right,12,12,,True,True,out,
+6,Bulgaria,2707,G Pellegrino,31,33,0,demoralised,2,3,left,12,12,,True,True,bench,3
+6,Bulgaria,2604,B Ferri,23,7,0,nervous,0,3,left,12,12,,True,True,out,
+6,Bulgaria,2931,L Sala,24,14,0,none,8,3,left,14,14,,True,True,XI,3
+6,Bulgaria,2619,P Monti,21,0,0,very confident,6,3,left,14,14,,True,True,out,
+6,Bulgaria,2974,L De Luca,21,0,0,overawed,4,4,right,14,14,,True,True,out,
+6,Bulgaria,2779,P Monti,24,2,0,could be worse,12,4,right,7,7,,True,True,out,
+6,Bulgaria,2777,F Farina,27,5,0,overawed,0,4,right,10,10,,True,True,out,
+6,Bulgaria,2832,M Gentile,24,0,0,ok,14,4,right,0,0,,True,True,out,
+6,Bulgaria,2637,A Bernardi,31,3,0,confident,12,4,right,14,14,,True,True,bench,4
+6,Bulgaria,3056,S Costa,33,37,0,terrified,10,4,right,8,8,,True,True,out,
+6,Bulgaria,2764,B Ferri,18,0,0,sky high,6,4,right,3,3,,True,True,out,
+6,Bulgaria,2861,F Morelli,20,0,0,nervous,6,5,right,14,14,,True,True,out,
+6,Bulgaria,3007,C Marini,28,0,0,concerned,10,5,left,14,14,,True,True,out,
+6,Bulgaria,2956,P Palmieri,29,26,0,worried,2,5,left,14,14,,True,True,out,
+6,Bulgaria,3032,B Rossetti,30,2,0,lacking,0,5,right,14,14,,True,True,out,
+6,Bulgaria,2728,F Ricci,20,0,0,acceptable,0,5,left,14,14,,True,True,out,
+6,Bulgaria,2576,S Costa,27,1,0,terrified,8,5,two footed,13,13,,True,True,out,
+6,Bulgaria,2706,L Grassi,32,26,1,none,12,6,right,4,4,,True,True,out,
+6,Bulgaria,2848,B Grasso,24,3,0,over-confident,0,1,left,14,14,,True,True,out,
+6,Bulgaria,2893,F Conti,29,13,1,tearful,14,6,left,3,3,,True,True,out,
+6,Bulgaria,3023,M Silvestri,28,5,0,nervous,10,6,right,5,5,,True,True,out,
+6,Bulgaria,2750,G Leone,31,15,0,shaky,0,7,left,7,7,,True,True,out,
+6,Bulgaria,2640,B De Rosa,22,0,0,none,8,7,left,1,1,,True,True,out,
+6,Bulgaria,2675,R Lombardo,25,14,0,sky high,12,7,left,14,14,,True,True,XI,7
+6,Bulgaria,2810,D Greco,21,0,0,lacking,6,7,two footed,14,14,,True,True,bench,7
+6,Bulgaria,2768,B Grasso,22,0,0,brimming,6,7,left,14,14,,True,True,out,
+6,Bulgaria,2984,V Mariani,31,4,0,could be worse,0,7,left,14,14,,True,True,out,
+6,Bulgaria,2599,R D'Angelo,32,2,0,over-confident,10,8,right,6,6,,True,True,out,
+6,Bulgaria,2806,A Romano,18,0,0,ebullient,4,8,right,14,14,,True,True,out,
+6,Bulgaria,2603,M Ferraro,33,30,0,demoralised,2,8,right,13,13,,True,True,out,
+6,Bulgaria,2911,C Longo,21,0,0,ok,2,8,right,14,14,,True,True,out,
+6,Bulgaria,2627,G Pellegrino,21,0,0,jocular,8,8,right,2,2,,True,True,out,
+6,Bulgaria,2680,A Marchetti,22,4,0,scared,0,8,right,3,3,,True,True,out,
+6,Bulgaria,2643,E Ferrari,29,2,0,anxious,6,8,right,14,14,,True,True,bench,8
+6,Bulgaria,2655,G Mancini,20,0,0,tentative,0,8,right,10,10,,True,True,out,
+6,Bulgaria,2685,E Fabbri,24,6,0,shaky,2,9,right,4,4,,True,True,out,
+6,Bulgaria,2678,V De Santis,34,17,2,shaky,2,9,right,7,7,,True,True,out,
+6,Bulgaria,2954,L Montanari,28,3,0,average,0,9,right,14,14,,True,True,XI,9
+6,Bulgaria,2945,F Testa,25,1,0,lacking,4,5,right,6,6,,True,True,out,
+6,Bulgaria,2659,F Lombardi,20,1,0,fine,2,9,left,14,14,,True,True,out,
+6,Bulgaria,2971,L Bruno,19,0,0,unbeatable,0,9,left,10,10,,True,True,out,
+6,Bulgaria,2932,M De Angelis,22,0,0,assured,12,9,left,14,14,,True,True,out,
+6,Bulgaria,2702,D Amato,23,1,0,none,8,1,right,14,14,,True,True,out,
+6,Bulgaria,2870,A Benedetti,20,0,0,fine,2,10,left,11,11,,True,True,out,
+6,Bulgaria,2907,A Ferrara,22,0,0,over-confident,14,10,left,14,14,,True,True,out,
+6,Bulgaria,2709,G Giuliani,30,1,0,not bad,2,10,left,10,10,,True,True,out,
+6,Bulgaria,2987,A Ferrara,21,0,0,assured,6,10,left,14,14,,True,True,out,
+6,Bulgaria,2762,G Villa,27,1,0,terrified,2,10,left,14,14,,True,True,out,
+6,Bulgaria,2820,C Moretti,33,1,0,lacking,6,11,right,14,14,,True,True,out,
+6,Bulgaria,2591,C Longo,21,3,0,nervous,0,11,two footed,14,14,,True,True,out,
+6,Bulgaria,2982,P Fontana,29,6,1,very confident,6,11,right,14,14,,True,True,out,
+6,Bulgaria,2905,M Rinaldi,18,0,0,scared,2,12,left,14,14,,True,True,out,
+6,Bulgaria,2722,E Russo,20,0,0,ok,6,12,left,14,14,,True,True,bench,12
+6,Bulgaria,2683,M Ferraro,22,10,3,overawed,0,13,left,14,14,,True,True,out,
+6,Bulgaria,3058,B Rizzo,22,4,1,fine,10,13,left,14,14,,True,True,out,
+6,Bulgaria,3036,P Palmieri,20,0,0,phenomenal,4,13,right,14,14,,True,True,out,
+6,Bulgaria,2771,L Sala,22,0,0,worried,14,13,two footed,14,14,,True,True,bench,13
+6,Bulgaria,2923,M Ferraro,23,2,0,shaky,10,13,two footed,0,0,,True,True,out,
+6,Bulgaria,2833,A Martinelli,20,0,0,brimming,2,13,left,14,14,,True,True,out,
+6,Bulgaria,2649,A Marino,29,2,0,confident,6,13,right,11,11,,True,True,out,
+6,Bulgaria,2741,L Barbieri,19,0,0,below par,2,13,right,13,13,,True,True,out,
+7,Sweden,2900,C Moretti,25,3,0,could be worse,6,0,right,12,12,selected,True,False,out,
+7,Sweden,2647,C Colombo,23,7,1,tearful,6,2,left,14,14,selected,True,False,out,
+7,Sweden,2586,F Caruso,28,45,0,overawed,2,2,right,12,12,selected,True,False,XI,2
+7,Sweden,2931,L Sala,24,15,0,none,8,3,left,4,4,selected,True,False,out,
+7,Sweden,2985,M Rinaldi,30,2,0,none,8,4,right,14,14,selected,True,False,XI,4
+7,Sweden,3041,S Rossi,30,23,1,could be worse,14,6,right,10,10,selected,True,False,out,
+7,Sweden,2675,R Lombardo,25,15,0,sky high,12,7,left,14,14,selected,True,False,XI,7
+7,Sweden,2643,E Ferrari,29,3,0,anxious,6,8,right,11,11,selected,True,False,out,
+7,Sweden,2954,L Montanari,28,4,0,average,0,9,right,14,14,selected,True,False,XI,9
+7,Sweden,2771,L Sala,22,1,1,nervous,14,13,two footed,14,14,selected,True,False,XI,13
+7,Sweden,2700,G Cattaneo,27,38,3,overawed,8,5,right,10,10,suspended,False,False,out,
+7,Sweden,2862,D Amato,30,0,0,none,10,0,right,11,11,on the bench,True,False,out,
+7,Sweden,3052,G Gallo,26,4,0,none,14,2,left,14,14,on the bench,True,False,bench,2
+7,Sweden,2707,G Pellegrino,31,33,0,overawed,2,3,left,14,14,on the bench,True,False,XI,3
+7,Sweden,3056,S Costa,33,37,0,terrified,10,4,right,14,14,on the bench,True,False,bench,4
+7,Sweden,2810,D Greco,21,0,0,concerned,6,7,two footed,5,5,on the bench,True,False,out,
+7,Sweden,2713,A Caputo,23,2,0,over-confident,4,8,right,14,14,on the bench,True,False,bench,8
+7,Sweden,3005,E Fabbri,23,15,0,demoralised,8,5,right,14,14,on the bench,True,False,XI,5
+7,Sweden,2722,E Russo,20,0,0,could be worse,6,12,left,11,11,on the bench,True,False,out,
+7,Sweden,2575,G Mancini,28,17,4,none,6,13,left,9,9,on the bench,True,False,out,
+7,Sweden,2928,B Grasso,32,8,0,average,2,0,right,0,0,,True,True,out,
+7,Sweden,2763,M Ferraro,26,0,0,tearful,2,0,right,9,9,,True,True,out,
+7,Sweden,2937,F Farina,26,0,0,lacking,0,0,right,14,14,,True,True,out,
+7,Sweden,3059,F Lombardi,28,2,0,assured,12,0,right,14,14,,True,True,bench,0
+7,Sweden,3057,E Giordano,36,12,0,worried,6,0,right,1,1,,True,True,out,
+7,Sweden,2875,D Guerra,32,15,0,demoralised,8,0,left,14,14,,True,True,XI,0
+7,Sweden,2737,E Giordano,18,0,0,tearful,6,1,left,14,14,,True,True,out,
+7,Sweden,2582,P Fontana,28,0,0,unbeatable,6,1,right,14,14,,True,True,out,
+7,Sweden,2723,E Ferrari,29,0,0,worried,4,1,two footed,12,12,,True,True,out,
+7,Sweden,2809,A Marino,27,0,0,confident,6,1,left,11,11,,True,True,out,
+7,Sweden,2732,G Gallo,26,0,0,fine,6,1,right,14,14,,True,True,XI,6
+7,Sweden,2847,C Marini,30,0,0,lacking,4,1,two footed,5,5,,True,True,out,
+7,Sweden,2699,P Monti,26,26,0,acceptable,0,2,right,14,14,,True,True,XI,2
+7,Sweden,2894,L De Luca,33,30,0,terrified,14,2,right,9,9,,True,True,out,
+7,Sweden,2896,S Costa,30,32,0,nervous,0,2,left,6,6,,True,True,out,
+7,Sweden,2972,G Gallo,23,2,0,very confident,12,2,right,6,6,,True,True,out,
+7,Sweden,2914,D Vitale,19,0,0,anxious,0,2,left,7,7,,True,True,out,
+7,Sweden,2899,F Lombardi,31,29,0,none,14,2,left,5,5,,True,True,out,
+7,Sweden,2697,F Farina,24,7,0,bold,4,2,right,7,7,,True,True,out,
+7,Sweden,2933,D Gatti,21,2,0,lacking,2,3,left,14,14,,True,True,bench,3
+7,Sweden,2604,B Ferri,23,7,0,tearful,0,3,left,5,5,,True,True,out,
+7,Sweden,2829,G Martini,23,7,0,nervous,6,3,left,5,5,,True,True,out,
+7,Sweden,2619,P Monti,21,0,0,jocular,6,3,left,14,14,,True,True,out,
+7,Sweden,2974,L De Luca,21,0,0,none,4,4,right,7,7,,True,True,out,
+7,Sweden,2779,P Monti,24,2,0,could be worse,12,4,right,6,6,,True,True,out,
+7,Sweden,2777,F Farina,27,5,0,none,0,4,right,14,14,,True,True,out,
+7,Sweden,2832,M Gentile,24,0,0,tentative,14,4,right,14,14,,True,True,out,
+7,Sweden,2929,B Valentini,27,28,1,positive,6,4,right,7,7,,True,True,out,
+7,Sweden,2637,A Bernardi,31,3,0,confident,12,4,right,1,1,,True,True,out,
+7,Sweden,2764,B Ferri,18,0,0,brimming,6,4,right,14,14,,True,True,out,
+7,Sweden,2861,F Morelli,20,0,0,anxious,6,5,right,11,11,,True,True,out,
+7,Sweden,3007,C Marini,28,0,0,tentative,10,5,left,14,14,,True,True,out,
+7,Sweden,2956,P Palmieri,29,26,0,scared,2,5,left,14,14,,True,True,out,
+7,Sweden,3032,B Rossetti,30,2,0,below par,0,5,right,6,6,,True,True,out,
+7,Sweden,2728,F Ricci,20,0,0,confident,0,5,left,12,12,,True,True,out,
+7,Sweden,2576,S Costa,27,1,0,terrified,8,5,two footed,5,5,,True,True,out,
+7,Sweden,2706,L Grassi,32,26,1,none,12,6,right,14,14,,True,True,out,
+7,Sweden,2848,B Grasso,24,3,0,over-confident,0,1,left,14,14,,True,True,out,
+7,Sweden,2893,F Conti,29,13,1,tearful,14,6,left,5,5,,True,True,out,
+7,Sweden,3023,M Silvestri,28,5,0,shaky,10,6,right,14,14,,True,True,out,
+7,Sweden,2750,G Leone,31,15,0,shaky,0,7,left,6,6,,True,True,out,
+7,Sweden,2640,B De Rosa,22,0,0,none,8,7,left,14,14,,True,True,out,
+7,Sweden,2984,V Mariani,31,4,0,ok,0,7,left,14,14,,True,True,out,
+7,Sweden,2930,C Messina,30,11,1,demoralised,0,7,left,14,14,,True,True,bench,7
+7,Sweden,2768,B Grasso,22,0,0,sky high,6,7,left,4,4,,True,True,out,
+7,Sweden,2599,R D'Angelo,32,2,0,over-confident,10,8,right,11,11,,True,True,out,
+7,Sweden,2806,A Romano,18,0,0,ebullient,4,8,right,13,13,,True,True,out,
+7,Sweden,2775,M Palumbo,19,0,0,confident,0,8,right,13,13,,True,True,out,
+7,Sweden,2680,A Marchetti,22,4,0,terrified,0,8,right,14,14,,True,True,out,
+7,Sweden,2627,G Pellegrino,21,0,0,confident,8,8,right,10,10,,True,True,out,
+7,Sweden,2911,C Longo,21,0,0,ok,2,8,right,14,14,,True,True,out,
+7,Sweden,2655,G Mancini,20,0,0,lacking,0,8,right,14,14,,True,True,out,
+7,Sweden,2702,D Amato,23,1,0,none,8,1,right,14,14,,True,True,out,
+7,Sweden,2685,E Fabbri,24,6,0,anxious,2,9,right,14,14,,True,True,out,
+7,Sweden,2678,V De Santis,34,17,2,shaky,2,9,right,7,7,,True,True,out,
+7,Sweden,2932,M De Angelis,22,0,0,jocular,12,9,left,14,14,,True,True,out,
+7,Sweden,2659,F Lombardi,20,1,0,not bad,2,9,left,5,5,,True,True,out,
+7,Sweden,2945,F Testa,25,1,0,tentative,4,5,right,14,14,,True,True,bench,9
+7,Sweden,2971,L Bruno,19,0,0,phenomenal,0,9,left,14,14,,True,True,out,
+7,Sweden,2987,A Ferrara,21,0,0,positive,6,10,left,8,8,,True,True,out,
+7,Sweden,2644,A Esposito,23,4,1,ok,2,10,left,11,11,,True,True,out,
+7,Sweden,2870,A Benedetti,20,0,0,fine,2,10,left,10,10,,True,True,out,
+7,Sweden,2709,G Giuliani,30,1,0,average,2,10,left,14,14,,True,True,out,
+7,Sweden,2907,A Ferrara,22,0,0,over-confident,14,10,left,6,6,,True,True,out,
+7,Sweden,2762,G Villa,27,1,0,terrified,2,10,left,14,14,,True,True,out,
+7,Sweden,2820,C Moretti,33,1,0,shaky,6,11,right,9,9,,True,True,out,
+7,Sweden,2785,F Testa,19,3,1,acceptable,0,11,right,8,8,,True,True,out,
+7,Sweden,2982,P Fontana,29,6,1,very confident,6,11,right,13,13,,True,True,XI,11
+7,Sweden,2591,C Longo,21,3,0,anxious,0,11,two footed,8,8,,True,True,out,
+7,Sweden,2746,F Caruso,21,6,1,tearful,6,12,left,7,7,,True,True,out,
+7,Sweden,2905,M Rinaldi,18,0,0,nervous,2,12,left,9,9,,True,True,out,
+7,Sweden,2891,L Bruno,30,16,2,none,12,12,right,10,10,,True,True,bench,12
+7,Sweden,2683,M Ferraro,22,10,3,overawed,0,13,left,14,14,,True,True,bench,13
+7,Sweden,3058,B Rizzo,22,4,1,not bad,10,13,left,14,14,,True,True,out,
+7,Sweden,3036,P Palmieri,20,0,0,phenomenal,4,13,right,6,6,,True,True,out,
+7,Sweden,3018,S Rizzi,21,5,5,anxious,14,13,two footed,11,11,,True,True,out,
+7,Sweden,2923,M Ferraro,23,2,0,concerned,10,13,two footed,14,14,,True,True,out,
+7,Sweden,2833,A Martinelli,20,0,0,sky high,2,13,left,7,7,,True,True,out,
+7,Sweden,2649,A Marino,29,2,0,assured,6,13,right,9,9,,True,True,out,
+7,Sweden,2741,L Barbieri,19,0,0,could be worse,2,13,right,14,14,,True,True,out,
+8,Sweden,2875,D Guerra,32,16,0,terrified,8,0,left,7,7,selected,True,False,out,
+8,Sweden,3052,G Gallo,26,5,0,overawed,14,2,left,6,6,selected,True,False,out,
+8,Sweden,2699,P Monti,26,27,0,assured,0,2,right,8,8,selected,True,False,XI,2
+8,Sweden,2707,G Pellegrino,31,34,0,tearful,2,3,left,14,14,selected,True,False,XI,3
+8,Sweden,2985,M Rinaldi,30,3,0,overawed,8,4,right,7,7,selected,True,False,out,
+8,Sweden,2732,G Gallo,26,1,0,positive,6,1,right,11,11,selected,True,False,out,
+8,Sweden,2675,R Lombardo,25,16,0,unbeatable,12,7,left,12,12,selected,True,False,XI,7
+8,Sweden,3005,E Fabbri,23,16,0,terrified,8,5,right,14,14,selected,True,False,bench,9
+8,Sweden,2954,L Montanari,28,5,0,acceptable,0,9,right,9,9,selected,True,False,out,
+8,Sweden,2982,P Fontana,29,7,1,ebullient,6,11,right,7,7,selected,True,False,out,
+8,Sweden,2683,M Ferraro,22,11,4,scared,0,13,left,4,4,selected,True,False,out,
+8,Sweden,3059,F Lombardi,28,2,0,positive,12,0,right,14,14,on the bench,True,False,XI,0
+8,Sweden,2586,F Caruso,28,46,0,terrified,2,2,right,14,14,on the bench,True,False,XI,2
+8,Sweden,2933,D Gatti,21,2,0,shaky,2,3,left,14,14,on the bench,True,False,out,
+8,Sweden,3056,S Costa,33,37,0,terrified,10,4,right,14,14,on the bench,True,False,XI,4
+8,Sweden,2930,C Messina,30,11,1,demoralised,0,7,left,14,14,on the bench,True,False,bench,7
+8,Sweden,2713,A Caputo,23,2,0,phenomenal,4,8,right,14,14,on the bench,True,False,bench,8
+8,Sweden,2700,G Cattaneo,27,38,3,overawed,8,5,right,14,14,on the bench,True,False,XI,5
+8,Sweden,2891,L Bruno,30,16,2,demoralised,12,12,right,14,14,on the bench,True,False,bench,12
+8,Sweden,2771,L Sala,22,2,2,shaky,14,13,two footed,14,14,on the bench,True,False,bench,13
+8,Sweden,2862,D Amato,30,0,0,overawed,10,0,right,14,14,,True,True,out,
+8,Sweden,3057,E Giordano,36,12,0,scared,6,0,right,12,12,,True,True,out,
+8,Sweden,2900,C Moretti,25,3,0,tentative,6,0,right,14,14,,True,True,bench,0
+8,Sweden,2928,B Grasso,32,8,0,not bad,2,0,right,14,14,,True,True,out,
+8,Sweden,2763,M Ferraro,26,0,0,overawed,2,0,right,14,14,,True,True,out,
+8,Sweden,2937,F Farina,26,0,0,anxious,0,0,right,9,9,,True,True,out,
+8,Sweden,2809,A Marino,27,0,0,bold,6,1,left,11,11,,True,True,out,
+8,Sweden,2847,C Marini,30,0,0,concerned,4,1,two footed,12,12,,True,True,out,
+8,Sweden,2723,E Ferrari,29,0,0,scared,4,1,two footed,14,14,,True,True,out,
+8,Sweden,2737,E Giordano,18,0,0,overawed,6,1,left,4,4,,True,True,out,
+8,Sweden,2582,P Fontana,28,0,0,unbeatable,6,1,right,13,13,,True,True,out,
+8,Sweden,2914,D Vitale,19,0,0,anxious,0,2,left,10,10,,True,True,out,
+8,Sweden,2972,G Gallo,23,2,0,confident,12,2,right,5,5,,True,True,out,
+8,Sweden,2697,F Farina,24,7,0,very confident,4,2,right,6,6,,True,True,out,
+8,Sweden,2899,F Lombardi,31,29,0,none,14,2,left,8,8,,True,True,out,
+8,Sweden,2647,C Colombo,23,7,1,tearful,6,2,left,11,11,,True,True,bench,2
+8,Sweden,2894,L De Luca,33,30,0,worried,14,2,right,7,7,,True,True,out,
+8,Sweden,2896,S Costa,30,32,0,anxious,0,2,left,4,4,,True,True,out,
+8,Sweden,2829,G Martini,23,7,0,worried,6,3,left,13,13,,True,True,out,
+8,Sweden,2619,P Monti,21,0,0,confident,6,3,left,14,14,,True,True,out,
+8,Sweden,2604,B Ferri,23,7,0,overawed,0,3,left,14,14,,True,True,out,
+8,Sweden,2931,L Sala,24,15,0,none,8,3,left,14,14,,True,True,bench,3
+8,Sweden,2929,B Valentini,27,28,1,positive,6,4,right,8,8,,True,True,out,
+8,Sweden,2832,M Gentile,24,0,0,below par,14,4,right,11,11,,True,True,out,
+8,Sweden,2764,B Ferri,18,0,0,ebullient,6,4,right,14,14,,True,True,out,
+8,Sweden,2637,A Bernardi,31,3,0,positive,12,4,right,8,8,,True,True,out,
+8,Sweden,2974,L De Luca,21,0,0,none,4,4,right,14,14,,True,True,bench,4
+8,Sweden,2779,P Monti,24,2,0,not bad,12,4,right,7,7,,True,True,out,
+8,Sweden,2777,F Farina,27,5,0,none,0,4,right,5,5,,True,True,out,
+8,Sweden,3032,B Rossetti,30,2,0,tentative,0,5,right,11,11,,True,True,out,
+8,Sweden,2728,F Ricci,20,0,0,confident,0,5,left,8,8,,True,True,out,
+8,Sweden,2576,S Costa,27,1,0,scared,8,5,two footed,14,14,,True,True,out,
+8,Sweden,2956,P Palmieri,29,26,0,anxious,2,5,left,7,7,,True,True,out,
+8,Sweden,2861,F Morelli,20,0,0,shaky,6,5,right,13,13,,True,True,out,
+8,Sweden,3007,C Marini,28,0,0,tentative,10,5,left,9,9,,True,True,out,
+8,Sweden,2893,F Conti,29,13,1,tearful,14,6,left,14,14,,True,True,out,
+8,Sweden,3023,M Silvestri,28,5,0,shaky,10,6,right,11,11,,True,True,out,
+8,Sweden,3041,S Rossi,30,23,1,below par,14,6,right,14,14,,True,True,XI,6
+8,Sweden,2706,L Grassi,32,26,1,none,12,6,right,2,2,,True,True,out,
+8,Sweden,2848,B Grasso,24,3,0,over-confident,0,1,left,4,4,,True,True,out,
+8,Sweden,2810,D Greco,21,0,0,lacking,6,7,two footed,14,14,,True,True,out,
+8,Sweden,2768,B Grasso,22,0,0,ebullient,6,7,left,13,13,,True,True,out,
+8,Sweden,2984,V Mariani,31,4,0,average,0,7,left,14,14,,True,True,out,
+8,Sweden,2750,G Leone,31,15,0,shaky,0,7,left,14,14,,True,True,out,
+8,Sweden,2640,B De Rosa,22,0,0,overawed,8,7,left,14,14,,True,True,out,
+8,Sweden,2911,C Longo,21,0,0,average,2,8,right,8,8,,True,True,out,
+8,Sweden,2627,G Pellegrino,21,0,0,positive,8,8,right,14,14,,True,True,out,
+8,Sweden,2643,E Ferrari,29,3,0,lacking,6,8,right,14,14,,True,True,out,
+8,Sweden,2655,G Mancini,20,0,0,below par,0,8,right,11,11,,True,True,out,
+8,Sweden,2806,A Romano,18,0,0,very confident,4,8,right,13,13,,True,True,out,
+8,Sweden,2599,R D'Angelo,32,2,0,over-confident,10,8,right,11,11,,True,True,out,
+8,Sweden,2680,A Marchetti,22,4,0,scared,0,8,right,7,7,,True,True,out,
+8,Sweden,2775,M Palumbo,19,0,0,assured,0,8,right,14,14,,True,True,out,
+8,Sweden,2659,F Lombardi,20,1,0,average,2,9,left,5,5,,True,True,out,
+8,Sweden,2945,F Testa,25,1,0,concerned,4,5,right,3,3,,True,True,out,
+8,Sweden,2971,L Bruno,19,0,0,sky high,0,9,left,7,7,,True,True,out,
+8,Sweden,2685,E Fabbri,24,6,0,anxious,2,9,right,14,14,,True,True,XI,9
+8,Sweden,2702,D Amato,23,1,0,none,8,1,right,9,9,,True,True,out,
+8,Sweden,2932,M De Angelis,22,0,0,confident,12,9,left,7,7,,True,True,out,
+8,Sweden,2678,V De Santis,34,17,2,lacking,2,9,right,14,14,,True,True,out,
+8,Sweden,2907,A Ferrara,22,0,0,unbeatable,14,10,left,11,11,,True,True,out,
+8,Sweden,2762,G Villa,27,1,0,terrified,2,10,left,6,6,,True,True,out,
+8,Sweden,2709,G Giuliani,30,1,0,not bad,2,10,left,9,9,,True,True,out,
+8,Sweden,2987,A Ferrara,21,0,0,confident,6,10,left,12,12,,True,True,out,
+8,Sweden,2644,A Esposito,23,4,1,could be worse,2,10,left,3,3,,True,True,out,
+8,Sweden,2870,A Benedetti,20,0,0,positive,2,10,left,1,1,,True,True,out,
+8,Sweden,2591,C Longo,21,3,0,anxious,0,11,two footed,14,14,,True,True,XI,11
+8,Sweden,2623,M Silvestri,20,0,0,brimming,2,11,two footed,8,8,,True,True,out,
+8,Sweden,2785,F Testa,19,3,1,average,0,11,right,14,14,,True,True,out,
+8,Sweden,2722,E Russo,20,0,0,below par,6,12,left,14,14,,True,True,out,
+8,Sweden,2905,M Rinaldi,18,0,0,shaky,2,12,left,14,14,,True,True,out,
+8,Sweden,2746,F Caruso,21,6,1,terrified,6,12,left,14,14,,True,True,out,
+8,Sweden,2833,A Martinelli,20,0,0,unbeatable,2,13,left,14,14,,True,True,out,
+8,Sweden,2923,M Ferraro,23,2,0,tentative,10,13,two footed,14,14,,True,True,out,
+8,Sweden,2741,L Barbieri,19,0,0,below par,2,13,right,7,7,,True,True,out,
+8,Sweden,2649,A Marino,29,2,0,assured,6,13,right,14,14,,True,True,out,
+8,Sweden,3058,B Rizzo,22,4,1,not bad,10,13,left,14,14,,True,True,out,
+8,Sweden,2575,G Mancini,28,17,4,none,6,13,left,14,14,,True,True,XI,13
+8,Sweden,3018,S Rizzi,21,5,5,lacking,14,13,two footed,14,14,,True,True,out,
+8,Sweden,3036,P Palmieri,20,0,0,over-confident,4,13,right,13,13,,True,True,out,
+9,Bulgaria,3059,F Lombardi,28,3,0,assured,12,0,right,2,2,selected,True,False,out,
+9,Bulgaria,2586,F Caruso,28,47,0,tearful,2,2,right,14,14,selected,True,False,XI,2
+9,Bulgaria,2699,P Monti,26,28,0,confident,0,2,right,14,14,selected,True,False,XI,2
+9,Bulgaria,2707,G Pellegrino,31,35,0,scared,2,3,left,10,10,selected,True,False,out,
+9,Bulgaria,3056,S Costa,33,38,0,tearful,10,4,right,3,3,selected,True,False,out,
+9,Bulgaria,3041,S Rossi,30,24,1,could be worse,14,6,right,14,14,selected,True,False,XI,6
+9,Bulgaria,2675,R Lombardo,25,17,0,over-confident,12,7,left,14,14,selected,True,False,XI,7
+9,Bulgaria,2700,G Cattaneo,27,39,3,terrified,8,5,right,14,14,selected,True,False,XI,5
+9,Bulgaria,2685,E Fabbri,24,7,1,concerned,2,9,right,1,1,selected,True,False,out,
+9,Bulgaria,2713,A Caputo,23,3,0,unbeatable,4,8,right,8,8,selected,True,False,out,
+9,Bulgaria,2575,G Mancini,28,18,4,demoralised,6,13,left,11,11,selected,True,False,XI,13
+9,Bulgaria,2900,C Moretti,25,3,0,tentative,6,0,right,14,14,on the bench,True,False,XI,0
+9,Bulgaria,2647,C Colombo,23,7,1,tearful,6,2,left,14,14,on the bench,True,False,out,
+9,Bulgaria,2931,L Sala,24,15,0,none,8,3,left,14,14,on the bench,True,False,XI,3
+9,Bulgaria,2974,L De Luca,21,0,0,none,4,4,right,8,8,on the bench,True,False,out,
+9,Bulgaria,2984,V Mariani,31,4,0,average,0,7,left,12,12,on the bench,True,False,out,
+9,Bulgaria,3005,E Fabbri,23,16,0,demoralised,8,5,right,14,14,on the bench,True,False,bench,9
+9,Bulgaria,2591,C Longo,21,4,0,anxious,0,11,two footed,9,9,on the bench,True,False,out,
+9,Bulgaria,2891,L Bruno,30,16,2,overawed,12,12,right,9,9,on the bench,True,False,bench,12
+9,Bulgaria,2771,L Sala,22,2,2,worried,14,13,two footed,14,14,on the bench,True,False,bench,13
+9,Bulgaria,2862,D Amato,30,0,0,overawed,10,0,right,14,14,,True,True,out,
+9,Bulgaria,3057,E Giordano,36,12,0,worried,6,0,right,2,2,,True,True,out,
+9,Bulgaria,2875,D Guerra,32,16,0,demoralised,8,0,left,12,12,,True,True,out,
+9,Bulgaria,2928,B Grasso,32,8,0,average,2,0,right,14,14,,True,True,bench,0
+9,Bulgaria,2763,M Ferraro,26,0,0,terrified,2,0,right,14,14,,True,True,out,
+9,Bulgaria,2937,F Farina,26,0,0,concerned,0,0,right,14,14,,True,True,out,
+9,Bulgaria,2809,A Marino,27,0,0,bold,6,1,left,14,14,,True,True,bench,1
+9,Bulgaria,2847,C Marini,30,0,0,shaky,4,1,two footed,14,14,,True,True,out,
+9,Bulgaria,2723,E Ferrari,29,0,0,scared,4,1,two footed,14,14,,True,True,out,
+9,Bulgaria,2737,E Giordano,18,0,0,none,6,1,left,14,14,,True,True,out,
+9,Bulgaria,2582,P Fontana,28,0,0,over-confident,6,1,right,9,9,,True,True,out,
+9,Bulgaria,2914,D Vitale,19,0,0,concerned,0,2,left,14,14,,True,True,out,
+9,Bulgaria,2972,G Gallo,23,2,0,positive,12,2,right,9,9,,True,True,out,
+9,Bulgaria,2697,F Farina,24,7,0,ebullient,4,2,right,14,14,,True,True,out,
+9,Bulgaria,2899,F Lombardi,31,29,0,demoralised,14,2,left,0,0,,True,True,out,
+9,Bulgaria,3052,G Gallo,26,5,0,none,14,2,left,14,14,,True,True,out,
+9,Bulgaria,2894,L De Luca,33,30,0,worried,14,2,right,14,14,,True,True,out,
+9,Bulgaria,2896,S Costa,30,32,0,anxious,0,2,left,14,14,,True,True,bench,2
+9,Bulgaria,2829,G Martini,23,7,0,nervous,6,3,left,7,7,,True,True,out,
+9,Bulgaria,2619,P Monti,21,0,0,positive,6,3,left,6,6,,True,True,out,
+9,Bulgaria,2604,B Ferri,23,7,0,none,0,3,left,14,14,,True,True,bench,3
+9,Bulgaria,2933,D Gatti,21,2,0,concerned,2,3,left,14,14,,True,True,out,
+9,Bulgaria,2929,B Valentini,27,28,1,assured,6,4,right,14,14,,True,True,XI,4
+9,Bulgaria,2832,M Gentile,24,0,0,not bad,14,4,right,9,9,,True,True,out,
+9,Bulgaria,2764,B Ferri,18,0,0,sky high,6,4,right,13,13,,True,True,out,
+9,Bulgaria,2637,A Bernardi,31,3,0,fine,12,4,right,7,7,,True,True,out,
+9,Bulgaria,2985,M Rinaldi,30,3,0,terrified,8,4,right,6,6,,True,True,out,
+9,Bulgaria,2779,P Monti,24,2,0,could be worse,12,4,right,14,14,,True,True,out,
+9,Bulgaria,2777,F Farina,27,5,0,none,0,4,right,14,14,,True,True,bench,4
+9,Bulgaria,3032,B Rossetti,30,2,0,lacking,0,5,right,14,14,,True,True,out,
+9,Bulgaria,2728,F Ricci,20,0,0,very confident,0,5,left,14,14,,True,True,out,
+9,Bulgaria,2576,S Costa,27,1,0,anxious,8,5,two footed,14,14,,True,True,out,
+9,Bulgaria,2956,P Palmieri,29,26,0,worried,2,5,left,11,11,,True,True,out,
+9,Bulgaria,2861,F Morelli,20,0,0,shaky,6,5,right,7,7,,True,True,out,
+9,Bulgaria,3007,C Marini,28,0,0,lacking,10,5,left,5,5,,True,True,out,
+9,Bulgaria,2893,F Conti,29,13,1,scared,14,6,left,5,5,,True,True,out,
+9,Bulgaria,3023,M Silvestri,28,5,0,concerned,10,6,right,14,14,,True,True,out,
+9,Bulgaria,2732,G Gallo,26,1,0,confident,6,1,right,4,4,,True,True,out,
+9,Bulgaria,2706,L Grassi,32,26,1,none,12,6,right,14,14,,True,True,out,
+9,Bulgaria,2848,B Grasso,24,3,0,over-confident,0,1,left,14,14,,True,True,out,
+9,Bulgaria,2810,D Greco,21,0,0,below par,6,7,two footed,7,7,,True,True,out,
+9,Bulgaria,2768,B Grasso,22,0,0,ebullient,6,7,left,14,14,,True,True,out,
+9,Bulgaria,2930,C Messina,30,11,1,overawed,0,7,left,0,0,,True,True,out,
+9,Bulgaria,2750,G Leone,31,15,0,lacking,0,7,left,0,0,,True,True,out,
+9,Bulgaria,2640,B De Rosa,22,0,0,terrified,8,7,left,8,8,,True,True,out,
+9,Bulgaria,2911,C Longo,21,0,0,average,2,8,right,3,3,,True,True,out,
+9,Bulgaria,2627,G Pellegrino,21,0,0,positive,8,8,right,9,9,,True,True,out,
+9,Bulgaria,2643,E Ferrari,29,3,0,tentative,6,8,right,12,12,,True,True,bench,8
+9,Bulgaria,2655,G Mancini,20,0,0,ok,0,8,right,7,7,,True,True,out,
+9,Bulgaria,2806,A Romano,18,0,0,bold,4,8,right,14,14,,True,True,out,
+9,Bulgaria,2599,R D'Angelo,32,2,0,unbeatable,10,8,right,14,14,,True,True,out,
+9,Bulgaria,2680,A Marchetti,22,4,0,scared,0,8,right,14,14,,True,True,XI,8
+9,Bulgaria,2775,M Palumbo,19,0,0,confident,0,8,right,13,13,,True,True,out,
+9,Bulgaria,2659,F Lombardi,20,1,0,average,2,9,left,13,13,,True,True,out,
+9,Bulgaria,2945,F Testa,25,1,0,tentative,4,5,right,10,10,,True,True,out,
+9,Bulgaria,2971,L Bruno,19,0,0,bold,0,9,left,10,10,,True,True,out,
+9,Bulgaria,2954,L Montanari,28,5,0,positive,0,9,right,14,14,,True,True,XI,9
+9,Bulgaria,2702,D Amato,23,1,0,demoralised,8,1,right,13,13,,True,True,out,
+9,Bulgaria,2932,M De Angelis,22,0,0,acceptable,12,9,left,7,7,,True,True,out,
+9,Bulgaria,2678,V De Santis,34,17,2,concerned,2,9,right,3,3,,True,True,out,
+9,Bulgaria,2907,A Ferrara,22,0,0,sky high,14,10,left,11,11,,True,True,out,
+9,Bulgaria,2762,G Villa,27,1,0,tearful,2,10,left,8,8,,True,True,out,
+9,Bulgaria,2709,G Giuliani,30,1,0,not bad,2,10,left,4,4,,True,True,out,
+9,Bulgaria,2987,A Ferrara,21,0,0,very confident,6,10,left,8,8,,True,True,out,
+9,Bulgaria,2644,A Esposito,23,4,1,not bad,2,10,left,14,14,,True,True,out,
+9,Bulgaria,2870,A Benedetti,20,0,0,acceptable,2,10,left,12,12,,True,True,out,
+9,Bulgaria,2982,P Fontana,29,7,1,jocular,6,11,right,13,13,,True,True,out,
+9,Bulgaria,2623,M Silvestri,20,0,0,phenomenal,2,11,two footed,14,14,,True,True,out,
+9,Bulgaria,2785,F Testa,19,3,1,average,0,11,right,14,14,,True,True,out,
+9,Bulgaria,2722,E Russo,20,0,0,tentative,6,12,left,13,13,,True,True,out,
+9,Bulgaria,2905,M Rinaldi,18,0,0,anxious,2,12,left,14,14,,True,True,out,
+9,Bulgaria,2746,F Caruso,21,6,1,tearful,6,12,left,4,4,,True,True,out,
+9,Bulgaria,2833,A Martinelli,20,0,0,phenomenal,2,13,left,3,3,,True,True,out,
+9,Bulgaria,2923,M Ferraro,23,2,0,shaky,10,13,two footed,14,14,,True,True,out,
+9,Bulgaria,2741,L Barbieri,19,0,0,tentative,2,13,right,12,12,,True,True,out,
+9,Bulgaria,2649,A Marino,29,2,0,assured,6,13,right,14,14,,True,True,out,
+9,Bulgaria,3058,B Rizzo,22,4,1,ok,10,13,left,14,14,,True,True,out,
+9,Bulgaria,2683,M Ferraro,22,11,4,scared,0,13,left,10,10,,True,True,out,
+9,Bulgaria,3018,S Rizzi,21,5,5,shaky,14,13,two footed,14,14,,True,True,out,
+9,Bulgaria,3036,P Palmieri,20,0,0,over-confident,4,13,right,14,14,,True,True,out,
+10,Norway,2900,C Moretti,25,4,0,lacking,6,0,right,14,14,selected,True,False,XI,0
+10,Norway,2586,F Caruso,28,48,0,terrified,2,2,right,14,14,selected,True,False,XI,2
+10,Norway,2699,P Monti,26,29,0,assured,0,2,right,14,14,selected,True,False,XI,2
+10,Norway,2931,L Sala,24,16,0,none,8,3,left,14,14,selected,True,False,XI,3
+10,Norway,2929,B Valentini,27,29,1,positive,6,4,right,7,7,selected,True,False,out,
+10,Norway,3041,S Rossi,30,25,1,below par,14,6,right,12,12,selected,True,False,XI,6
+10,Norway,2675,R Lombardo,25,18,0,unbeatable,12,7,left,14,14,selected,True,False,XI,7
+10,Norway,2680,A Marchetti,22,5,0,tearful,0,8,right,14,14,selected,True,False,bench,8
+10,Norway,2700,G Cattaneo,27,40,3,overawed,8,5,right,14,14,selected,True,False,XI,5
+10,Norway,2954,L Montanari,28,6,0,acceptable,0,9,right,14,14,selected,True,False,XI,9
+10,Norway,2771,L Sala,22,3,2,scared,14,13,two footed,10,10,selected,True,False,out,
+10,Norway,2928,B Grasso,32,8,0,ok,2,0,right,14,14,on the bench,True,False,out,
+10,Norway,2809,A Marino,27,0,0,very confident,6,1,left,14,14,on the bench,True,False,bench,1
+10,Norway,2896,S Costa,30,32,0,anxious,0,2,left,11,11,on the bench,True,False,bench,2
+10,Norway,2604,B Ferri,23,7,0,none,0,3,left,10,10,on the bench,True,False,out,
+10,Norway,2985,M Rinaldi,30,3,0,overawed,8,4,right,14,14,on the bench,True,False,XI,4
+10,Norway,2643,E Ferrari,29,3,0,concerned,6,8,right,14,14,on the bench,True,False,out,
+10,Norway,3005,E Fabbri,23,16,0,none,8,5,right,7,7,on the bench,True,False,out,
+10,Norway,2891,L Bruno,30,16,2,demoralised,12,12,right,14,14,on the bench,True,False,bench,12
+10,Norway,2575,G Mancini,28,19,4,none,6,13,left,14,14,on the bench,True,False,XI,13
+10,Norway,3059,F Lombardi,28,3,0,assured,12,0,right,11,11,,True,True,out,
+10,Norway,2763,M Ferraro,26,0,0,scared,2,0,right,0,0,,True,True,out,
+10,Norway,2937,F Farina,26,0,0,tentative,0,0,right,7,7,,True,True,out,
+10,Norway,2862,D Amato,30,0,0,none,10,0,right,14,14,,True,True,out,
+10,Norway,3057,E Giordano,36,12,0,worried,6,0,right,14,14,,True,True,out,
+10,Norway,2875,D Guerra,32,16,0,none,8,0,left,14,14,,True,True,bench,0
+10,Norway,2737,E Giordano,18,0,0,none,6,1,left,3,3,,True,True,out,
+10,Norway,2582,P Fontana,28,0,0,over-confident,6,1,right,14,14,,True,True,out,
+10,Norway,2723,E Ferrari,29,0,0,worried,4,1,two footed,13,13,,True,True,out,
+10,Norway,2847,C Marini,30,0,0,lacking,4,1,two footed,7,7,,True,True,out,
+10,Norway,3052,G Gallo,26,5,0,demoralised,14,2,left,5,5,,True,True,out,
+10,Norway,2899,F Lombardi,31,29,0,demoralised,14,2,left,14,14,,True,True,out,
+10,Norway,2647,C Colombo,23,7,1,worried,6,2,left,3,3,,True,True,out,
+10,Norway,2894,L De Luca,33,30,0,nervous,14,2,right,14,14,,True,True,out,
+10,Norway,2914,D Vitale,19,0,0,below par,0,2,left,11,11,,True,True,out,
+10,Norway,2972,G Gallo,23,2,0,jocular,12,2,right,10,10,,True,True,out,
+10,Norway,2697,F Farina,24,7,0,bold,4,2,right,14,14,,True,True,out,
+10,Norway,2707,G Pellegrino,31,35,0,scared,2,3,left,14,14,,True,True,bench,3
+10,Norway,2933,D Gatti,21,2,0,lacking,2,3,left,14,14,,True,True,out,
+10,Norway,2619,P Monti,21,0,0,confident,6,3,left,14,14,,True,True,out,
+10,Norway,2829,G Martini,23,7,0,anxious,6,3,left,4,4,,True,True,out,
+10,Norway,2777,F Farina,27,5,0,none,0,4,right,7,7,,True,True,out,
+10,Norway,2637,A Bernardi,31,3,0,fine,12,4,right,6,6,,True,True,out,
+10,Norway,2974,L De Luca,21,0,0,overawed,4,4,right,14,14,,True,True,out,
+10,Norway,2779,P Monti,24,2,0,ok,12,4,right,5,5,,True,True,out,
+10,Norway,3056,S Costa,33,38,0,terrified,10,4,right,14,14,,True,True,bench,4
+10,Norway,2832,M Gentile,24,0,0,ok,14,4,right,7,7,,True,True,out,
+10,Norway,2764,B Ferri,18,0,0,phenomenal,6,4,right,14,14,,True,True,out,
+10,Norway,2956,P Palmieri,29,26,0,anxious,2,5,left,7,7,,True,True,out,
+10,Norway,2861,F Morelli,20,0,0,lacking,6,5,right,14,14,,True,True,out,
+10,Norway,3007,C Marini,28,0,0,could be worse,10,5,left,10,10,,True,True,out,
+10,Norway,2576,S Costa,27,1,0,anxious,8,5,two footed,9,9,,True,True,out,
+10,Norway,3032,B Rossetti,30,2,0,could be worse,0,5,right,14,14,,True,True,out,
+10,Norway,2728,F Ricci,20,0,0,very confident,0,5,left,10,10,,True,True,out,
+10,Norway,2732,G Gallo,26,1,0,assured,6,1,right,12,12,,True,True,out,
+10,Norway,2706,L Grassi,32,26,1,demoralised,12,6,right,14,14,,True,True,out,
+10,Norway,2848,B Grasso,24,3,0,sky high,0,1,left,14,14,,True,True,out,
+10,Norway,2893,F Conti,29,13,1,worried,14,6,left,14,14,,True,True,out,
+10,Norway,3023,M Silvestri,28,5,0,anxious,10,6,right,14,14,,True,True,out,
+10,Norway,2930,C Messina,30,11,1,none,0,7,left,5,5,,True,True,out,
+10,Norway,2750,G Leone,31,15,0,anxious,0,7,left,14,14,,True,True,out,
+10,Norway,2640,B De Rosa,22,0,0,terrified,8,7,left,14,14,,True,True,out,
+10,Norway,2984,V Mariani,31,4,0,ok,0,7,left,14,14,,True,True,out,
+10,Norway,2810,D Greco,21,0,0,ok,6,7,two footed,14,14,,True,True,out,
+10,Norway,2768,B Grasso,22,0,0,very confident,6,7,left,14,14,,True,True,out,
+10,Norway,2806,A Romano,18,0,0,brimming,4,8,right,14,14,,True,True,out,
+10,Norway,2599,R D'Angelo,32,2,0,over-confident,10,8,right,1,1,,True,True,out,
+10,Norway,2775,M Palumbo,19,0,0,confident,0,8,right,9,9,,True,True,out,
+10,Norway,2655,G Mancini,20,0,0,average,0,8,right,11,11,,True,True,out,
+10,Norway,2911,C Longo,21,0,0,fine,2,8,right,14,14,,True,True,out,
+10,Norway,2627,G Pellegrino,21,0,0,positive,8,8,right,14,14,,True,True,out,
+10,Norway,2971,L Bruno,19,0,0,ebullient,0,9,left,3,3,,True,True,out,
+10,Norway,2702,D Amato,23,1,0,demoralised,8,1,right,11,11,,True,True,out,
+10,Norway,2678,V De Santis,34,17,2,shaky,2,9,right,14,14,,True,True,out,
+10,Norway,2932,M De Angelis,22,0,0,fine,12,9,left,14,14,,True,True,out,
+10,Norway,2659,F Lombardi,20,1,0,positive,2,9,left,7,7,,True,True,out,
+10,Norway,2685,E Fabbri,24,7,1,below par,2,9,right,6,6,,True,True,out,
+10,Norway,2945,F Testa,25,1,0,tentative,4,5,right,13,13,,True,True,bench,9
+10,Norway,2987,A Ferrara,21,0,0,bold,6,10,left,3,3,,True,True,out,
+10,Norway,2709,G Giuliani,30,1,0,could be worse,2,10,left,10,10,,True,True,out,
+10,Norway,2870,A Benedetti,20,0,0,average,2,10,left,14,14,,True,True,out,
+10,Norway,2644,A Esposito,23,4,1,fine,2,10,left,14,14,,True,True,out,
+10,Norway,2907,A Ferrara,22,0,0,sky high,14,10,left,7,7,,True,True,out,
+10,Norway,2762,G Villa,27,1,0,demoralised,2,10,left,14,14,,True,True,out,
+10,Norway,2785,F Testa,19,3,1,average,0,11,right,10,10,,True,True,out,
+10,Norway,2623,M Silvestri,20,0,0,brimming,2,11,two footed,14,14,,True,True,XI,11
+10,Norway,2982,P Fontana,29,7,1,jocular,6,11,right,10,10,,True,True,out,
+10,Norway,2713,A Caputo,23,3,0,sky high,4,8,right,5,5,,True,True,out,
+10,Norway,2591,C Longo,21,4,0,nervous,0,11,two footed,3,3,,True,True,out,
+10,Norway,2746,F Caruso,21,6,1,worried,6,12,left,14,14,,True,True,out,
+10,Norway,2905,M Rinaldi,18,0,0,nervous,2,12,left,7,7,,True,True,out,
+10,Norway,2722,E Russo,20,0,0,shaky,6,12,left,14,14,,True,True,out,
+10,Norway,2683,M Ferraro,22,11,4,scared,0,13,left,14,14,,True,True,bench,13
+10,Norway,3058,B Rizzo,22,4,1,average,10,13,left,7,7,,True,True,out,
+10,Norway,3036,P Palmieri,20,0,0,over-confident,4,13,right,14,14,,True,True,out,
+10,Norway,3018,S Rizzi,21,5,5,lacking,14,13,two footed,5,5,,True,True,out,
+10,Norway,2923,M Ferraro,23,2,0,lacking,10,13,two footed,11,11,,True,True,out,
+10,Norway,2833,A Martinelli,20,0,0,brimming,2,13,left,9,9,,True,True,out,
+10,Norway,2649,A Marino,29,2,0,positive,6,13,right,14,14,,True,True,out,
+10,Norway,2741,L Barbieri,19,0,0,tentative,2,13,right,7,7,,True,True,out,
+11,Neth. Antilles,2900,C Moretti,26,5,0,tentative,6,0,right,3,3,selected,True,False,out,
+11,Neth. Antilles,2586,F Caruso,29,49,0,tearful,2,2,right,14,14,selected,True,False,XI,2
+11,Neth. Antilles,2699,P Monti,27,30,1,jocular,0,2,right,10,10,selected,True,False,XI,2
+11,Neth. Antilles,2931,L Sala,25,17,0,demoralised,8,3,left,11,11,selected,True,False,XI,3
+11,Neth. Antilles,3056,S Costa,34,39,0,tearful,10,4,right,13,13,selected,True,False,bench,4
+11,Neth. Antilles,3041,S Rossi,31,26,1,could be worse,14,6,right,10,10,selected,True,False,out,
+11,Neth. Antilles,2675,R Lombardo,26,19,0,over-confident,12,7,left,14,14,selected,True,False,XI,7
+11,Neth. Antilles,2954,L Montanari,29,7,0,positive,0,9,right,14,14,selected,True,False,XI,9
+11,Neth. Antilles,2623,M Silvestri,21,1,0,sky high,4,11,two footed,0,0,selected,True,False,out,
+11,Neth. Antilles,2683,M Ferraro,23,12,4,worried,0,13,left,10,10,selected,True,False,out,
+11,Neth. Antilles,2700,G Cattaneo,28,41,3,overawed,8,5,right,14,14,suspended,False,False,out,
+11,Neth. Antilles,2875,D Guerra,33,16,0,none,8,0,left,12,12,on the bench,True,False,out,
+11,Neth. Antilles,2809,A Marino,28,0,0,bold,6,1,left,14,14,on the bench,True,False,out,
+11,Neth. Antilles,2896,S Costa,31,32,0,anxious,0,2,left,14,14,on the bench,True,False,out,
+11,Neth. Antilles,2707,G Pellegrino,32,35,0,tearful,2,3,left,14,14,on the bench,True,False,bench,3
+11,Neth. Antilles,2985,M Rinaldi,31,4,0,terrified,8,4,right,3,3,on the bench,True,False,out,
+11,Neth. Antilles,2945,F Testa,26,1,0,tentative,4,5,right,14,14,on the bench,True,False,bench,9
+11,Neth. Antilles,2713,A Caputo,24,3,0,phenomenal,4,8,right,14,14,on the bench,True,False,XI,8
+11,Neth. Antilles,2891,L Bruno,31,16,2,demoralised,12,12,right,14,14,on the bench,True,False,XI,12
+11,Neth. Antilles,2575,G Mancini,29,20,4,demoralised,6,13,left,14,14,on the bench,True,False,XI,13
+11,Neth. Antilles,3059,F Lombardi,29,3,0,assured,12,0,right,14,14,,True,True,XI,0
+11,Neth. Antilles,2763,M Ferraro,27,0,0,worried,2,0,right,13,13,,True,True,out,
+11,Neth. Antilles,2937,F Farina,27,0,0,concerned,0,0,right,14,14,,True,True,bench,0
+11,Neth. Antilles,2862,D Amato,31,0,0,none,10,0,right,9,9,,True,True,out,
+11,Neth. Antilles,3057,E Giordano,37,12,0,nervous,6,0,right,12,12,,True,True,out,
+11,Neth. Antilles,2928,B Grasso,33,8,0,below par,2,0,right,7,7,,True,True,out,
+11,Neth. Antilles,2737,E Giordano,19,0,0,none,6,1,left,14,14,,True,True,out,
+11,Neth. Antilles,2582,P Fontana,29,0,0,over-confident,6,1,right,8,8,,True,True,out,
+11,Neth. Antilles,2723,E Ferrari,30,0,0,tearful,4,1,two footed,10,10,,True,True,out,
+11,Neth. Antilles,2708,A Carbone,18,0,0,concerned,6,1,right,14,14,,True,True,out,
+11,Neth. Antilles,3052,G Gallo,27,5,0,demoralised,14,2,left,14,14,,True,True,bench,2
+11,Neth. Antilles,2899,F Lombardi,32,29,0,demoralised,14,2,left,12,12,,True,True,out,
+11,Neth. Antilles,2647,C Colombo,24,7,1,anxious,6,2,left,13,13,,True,True,out,
+11,Neth. Antilles,2894,L De Luca,34,30,0,nervous,14,2,right,10,10,,True,True,out,
+11,Neth. Antilles,2914,D Vitale,20,0,0,tentative,0,2,left,8,8,,True,True,out,
+11,Neth. Antilles,2972,G Gallo,24,2,0,positive,12,2,right,14,14,,True,True,out,
+11,Neth. Antilles,2697,F Farina,25,7,0,jocular,4,2,right,11,11,,True,True,out,
+11,Neth. Antilles,2604,B Ferri,24,7,0,none,0,3,left,8,8,,True,True,out,
+11,Neth. Antilles,2933,D Gatti,22,2,0,concerned,2,3,left,14,14,,True,True,out,
+11,Neth. Antilles,2619,P Monti,22,0,0,assured,6,3,left,10,10,,True,True,out,
+11,Neth. Antilles,2829,G Martini,24,7,0,concerned,6,3,left,7,7,,True,True,out,
+11,Neth. Antilles,2777,F Farina,28,5,0,none,0,4,right,10,10,,True,True,out,
+11,Neth. Antilles,2637,A Bernardi,32,3,0,not bad,12,4,right,6,6,,True,True,out,
+11,Neth. Antilles,2974,L De Luca,22,0,0,none,4,4,right,10,10,,True,True,out,
+11,Neth. Antilles,2779,P Monti,25,2,0,ok,12,4,right,0,0,injured,False,True,out,
+11,Neth. Antilles,2929,B Valentini,28,29,1,acceptable,6,4,right,10,10,,True,True,XI,4
+11,Neth. Antilles,2832,M Gentile,25,0,0,average,14,4,right,10,10,,True,True,out,
+11,Neth. Antilles,2764,B Ferri,19,0,0,phenomenal,6,4,right,7,7,,True,True,out,
+11,Neth. Antilles,2956,P Palmieri,30,26,0,anxious,2,5,left,5,5,,True,True,out,
+11,Neth. Antilles,2861,F Morelli,21,0,0,anxious,12,5,right,13,13,,True,True,out,
+11,Neth. Antilles,3007,C Marini,29,0,0,ok,10,5,left,10,10,,True,True,out,
+11,Neth. Antilles,2576,S Costa,28,1,0,worried,8,5,two footed,14,14,,True,True,out,
+11,Neth. Antilles,3032,B Rossetti,31,2,0,tentative,0,5,right,14,14,,True,True,out,
+11,Neth. Antilles,2728,F Ricci,21,0,0,ebullient,2,5,left,14,14,,True,True,out,
+11,Neth. Antilles,2732,G Gallo,27,1,0,confident,6,1,right,14,14,,True,True,out,
+11,Neth. Antilles,2706,L Grassi,33,26,1,overawed,12,6,right,14,14,,True,True,out,
+11,Neth. Antilles,2848,B Grasso,25,3,0,sky high,0,1,left,14,14,,True,True,out,
+11,Neth. Antilles,2893,F Conti,30,13,1,scared,14,6,left,11,11,,True,True,out,
+11,Neth. Antilles,3023,M Silvestri,29,5,0,nervous,10,6,right,4,4,,True,True,out,
+11,Neth. Antilles,2930,C Messina,31,11,1,none,0,7,left,14,14,,True,True,bench,7
+11,Neth. Antilles,2750,G Leone,32,15,0,nervous,0,7,left,14,14,,True,True,out,
+11,Neth. Antilles,2640,B De Rosa,23,0,0,overawed,8,7,left,4,4,,True,True,out,
+11,Neth. Antilles,2984,V Mariani,32,4,0,could be worse,0,7,left,2,2,,True,True,out,
+11,Neth. Antilles,2810,D Greco,22,0,0,tentative,6,7,two footed,12,12,,True,True,out,
+11,Neth. Antilles,2768,B Grasso,23,0,0,very confident,6,7,left,14,14,,True,True,out,
+11,Neth. Antilles,2599,R D'Angelo,33,2,0,over-confident,10,8,right,14,14,,True,True,out,
+11,Neth. Antilles,2806,A Romano,19,0,0,ebullient,4,8,right,14,14,,True,True,out,
+11,Neth. Antilles,2680,A Marchetti,23,5,0,tearful,0,8,right,9,9,,True,True,out,
+11,Neth. Antilles,2775,M Palumbo,20,0,0,assured,0,8,right,14,14,,True,True,out,
+11,Neth. Antilles,2627,G Pellegrino,22,0,0,acceptable,8,8,right,12,12,,True,True,out,
+11,Neth. Antilles,2911,C Longo,22,0,0,acceptable,2,8,right,14,14,,True,True,out,
+11,Neth. Antilles,2655,G Mancini,21,0,0,average,2,8,right,3,3,,True,True,out,
+11,Neth. Antilles,2643,E Ferrari,30,3,0,concerned,6,8,right,14,14,,True,True,bench,8
+11,Neth. Antilles,2971,L Bruno,20,0,0,bold,0,9,left,14,14,,True,True,out,
+11,Neth. Antilles,2932,M De Angelis,23,0,0,fine,12,9,left,3,3,,True,True,out,
+11,Neth. Antilles,2678,V De Santis,35,17,2,anxious,2,9,right,5,5,,True,True,out,
+11,Neth. Antilles,2685,E Fabbri,25,7,1,could be worse,2,9,right,6,6,,True,True,out,
+11,Neth. Antilles,2659,F Lombardi,21,1,0,jocular,4,9,left,12,12,,True,True,out,
+11,Neth. Antilles,2702,D Amato,24,1,0,none,8,1,right,14,14,,True,True,out,
+11,Neth. Antilles,3005,E Fabbri,24,16,0,none,8,5,right,11,11,,True,True,XI,5
+11,Neth. Antilles,2709,G Giuliani,31,1,0,ok,2,10,left,3,3,,True,True,out,
+11,Neth. Antilles,2870,A Benedetti,21,0,0,positive,6,10,left,14,14,,True,True,out,
+11,Neth. Antilles,2987,A Ferrara,22,0,0,confident,6,10,left,3,3,,True,True,out,
+11,Neth. Antilles,2907,A Ferrara,23,0,0,phenomenal,14,10,left,3,3,,True,True,out,
+11,Neth. Antilles,2762,G Villa,28,1,0,tearful,2,10,left,14,14,,True,True,out,
+11,Neth. Antilles,2644,A Esposito,24,4,1,fine,2,10,left,13,13,,True,True,out,
+11,Neth. Antilles,2982,P Fontana,30,7,1,very confident,6,11,right,4,4,,True,True,out,
+11,Neth. Antilles,2785,F Testa,20,3,1,ok,0,11,right,8,8,,True,True,out,
+11,Neth. Antilles,2591,C Longo,22,4,0,anxious,0,11,two footed,14,14,,True,True,out,
+11,Neth. Antilles,2746,F Caruso,22,6,1,worried,6,12,left,11,11,,True,True,out,
+11,Neth. Antilles,2905,M Rinaldi,19,0,0,anxious,2,12,left,7,7,,True,True,out,
+11,Neth. Antilles,2722,E Russo,21,0,0,anxious,12,12,left,14,14,,True,True,bench,12
+11,Neth. Antilles,2771,L Sala,23,3,2,anxious,14,13,two footed,10,10,,True,True,out,
+11,Neth. Antilles,3058,B Rizzo,23,4,1,not bad,10,13,left,14,14,,True,True,out,
+11,Neth. Antilles,3036,P Palmieri,21,0,0,sky high,8,13,right,11,11,,True,True,out,
+11,Neth. Antilles,3018,S Rizzi,22,5,5,concerned,14,13,two footed,3,3,,True,True,out,
+11,Neth. Antilles,2923,M Ferraro,24,2,0,tentative,10,13,two footed,14,14,,True,True,bench,13
+11,Neth. Antilles,2833,A Martinelli,21,0,0,brimming,4,13,left,14,14,,True,True,out,
+11,Neth. Antilles,2649,A Marino,30,2,0,fine,6,13,right,12,12,,True,True,out,
+11,Neth. Antilles,2741,L Barbieri,20,0,0,could be worse,2,13,right,8,8,,True,True,out,
+12,Nepal,3059,F Lombardi,29,4,0,confident,12,0,right,14,14,selected,True,False,XI,0
+12,Nepal,2586,F Caruso,29,50,0,scared,2,2,right,1,1,selected,True,False,out,
+12,Nepal,3052,G Gallo,27,6,0,overawed,14,2,left,14,14,selected,True,False,XI,2
+12,Nepal,2707,G Pellegrino,32,36,0,scared,2,3,left,9,9,selected,True,False,out,
+12,Nepal,3056,S Costa,34,40,0,scared,10,4,right,11,11,selected,True,False,out,
+12,Nepal,2945,F Testa,26,2,0,below par,4,5,right,14,14,selected,True,False,XI,5
+12,Nepal,2675,R Lombardo,26,20,0,over-confident,12,7,left,3,3,selected,True,False,out,
+12,Nepal,2713,A Caputo,24,4,0,unbeatable,4,8,right,7,7,selected,True,False,out,
+12,Nepal,2954,L Montanari,29,8,0,assured,0,9,right,14,14,selected,True,False,XI,9
+12,Nepal,2891,L Bruno,31,17,2,overawed,12,12,right,8,8,selected,True,False,bench,12
+12,Nepal,2575,G Mancini,29,21,6,scared,6,13,left,14,14,selected,True,False,bench,13
+12,Nepal,2937,F Farina,27,0,0,shaky,0,0,right,14,14,on the bench,True,False,bench,0
+12,Nepal,2647,C Colombo,24,7,1,worried,6,2,left,13,13,on the bench,True,False,XI,2
+12,Nepal,2931,L Sala,25,18,0,terrified,8,3,left,14,14,on the bench,True,False,XI,3
+12,Nepal,2929,B Valentini,28,30,1,positive,6,4,right,14,14,on the bench,True,False,XI,4
+12,Nepal,3005,E Fabbri,24,17,0,demoralised,8,5,right,10,10,on the bench,True,False,bench,5
+12,Nepal,2930,C Messina,31,11,1,none,0,7,left,14,14,on the bench,True,False,bench,7
+12,Nepal,2643,E Ferrari,30,3,0,shaky,6,8,right,14,14,on the bench,True,False,bench,8
+12,Nepal,2722,E Russo,21,0,0,nervous,12,12,left,4,4,on the bench,True,False,out,
+12,Nepal,2923,M Ferraro,24,2,0,shaky,10,13,two footed,14,14,on the bench,True,False,out,
+12,Nepal,2862,D Amato,31,0,0,none,10,0,right,14,14,,True,True,out,
+12,Nepal,3057,E Giordano,37,12,0,shaky,6,0,right,4,4,,True,True,out,
+12,Nepal,2928,B Grasso,33,8,0,ok,2,0,right,7,7,,True,True,out,
+12,Nepal,2900,C Moretti,26,5,0,could be worse,6,0,right,14,14,,True,True,out,
+12,Nepal,2763,M Ferraro,27,0,0,shaky,2,0,right,14,14,,True,True,out,
+12,Nepal,2875,D Guerra,33,16,0,none,8,0,left,14,14,,True,True,out,
+12,Nepal,2708,A Carbone,18,0,0,below par,6,1,right,14,14,,True,True,out,
+12,Nepal,2809,A Marino,28,0,0,brimming,6,1,left,14,14,,True,True,out,
+12,Nepal,2723,E Ferrari,30,0,0,tearful,4,1,two footed,13,13,,True,True,out,
+12,Nepal,2737,E Giordano,19,0,0,overawed,6,1,left,14,14,,True,True,out,
+12,Nepal,2582,P Fontana,29,0,0,unbeatable,6,1,right,14,14,,True,True,out,
+12,Nepal,2972,G Gallo,24,2,0,positive,12,2,right,14,14,,True,True,out,
+12,Nepal,2697,F Farina,25,7,0,assured,4,2,right,14,14,,True,True,bench,2
+12,Nepal,2896,S Costa,31,32,0,lacking,0,2,left,7,7,,True,True,out,
+12,Nepal,2914,D Vitale,20,0,0,tentative,0,2,left,14,14,,True,True,out,
+12,Nepal,2899,F Lombardi,32,29,0,overawed,14,2,left,11,11,,True,True,out,
+12,Nepal,2699,P Monti,27,31,1,bold,0,2,right,4,4,,True,True,out,
+12,Nepal,2894,L De Luca,34,30,0,nervous,14,2,right,14,14,,True,True,out,
+12,Nepal,2829,G Martini,24,7,0,lacking,6,3,left,14,14,,True,True,out,
+12,Nepal,2619,P Monti,22,0,0,confident,6,3,left,13,13,,True,True,out,
+12,Nepal,2604,B Ferri,24,7,0,none,0,3,left,14,14,,True,True,bench,3
+12,Nepal,2933,D Gatti,22,2,0,shaky,2,3,left,14,14,,True,True,out,
+12,Nepal,2832,M Gentile,25,0,0,average,14,4,right,7,7,,True,True,out,
+12,Nepal,2985,M Rinaldi,31,4,0,none,8,4,right,4,4,,True,True,out,
+12,Nepal,2764,B Ferri,19,0,0,over-confident,6,4,right,12,12,,True,True,out,
+12,Nepal,2637,A Bernardi,32,3,0,could be worse,12,4,right,14,14,,True,True,out,
+12,Nepal,2777,F Farina,28,5,0,overawed,0,4,right,14,14,,True,True,bench,4
+12,Nepal,2779,P Monti,25,2,0,ok,12,4,right,14,14,,True,True,out,
+12,Nepal,2974,L De Luca,22,0,0,none,4,4,right,14,14,,True,True,out,
+12,Nepal,3032,B Rossetti,31,2,0,tentative,0,5,right,14,14,,True,True,out,
+12,Nepal,2728,F Ricci,21,0,0,bold,2,5,left,14,14,,True,True,out,
+12,Nepal,2700,G Cattaneo,28,41,3,terrified,8,5,right,14,14,,True,True,XI,1
+12,Nepal,2956,P Palmieri,30,26,0,shaky,2,5,left,3,3,,True,True,out,
+12,Nepal,2861,F Morelli,21,0,0,shaky,12,5,right,7,7,,True,True,out,
+12,Nepal,2576,S Costa,28,1,0,scared,8,5,two footed,14,14,,True,True,out,
+12,Nepal,3007,C Marini,29,0,0,could be worse,10,5,left,3,3,,True,True,out,
+12,Nepal,3023,M Silvestri,29,5,0,anxious,10,6,right,14,14,,True,True,out,
+12,Nepal,3041,S Rossi,31,26,1,could be worse,14,6,right,9,9,,True,True,out,
+12,Nepal,2769,B Valentini,18,0,0,scared,0,6,right,14,14,,True,True,out,
+12,Nepal,2732,G Gallo,27,1,0,assured,6,1,right,14,14,,True,True,out,
+12,Nepal,2893,F Conti,30,13,1,scared,14,6,left,14,14,,True,True,out,
+12,Nepal,2848,B Grasso,25,3,0,bold,0,1,left,1,1,,True,True,out,
+12,Nepal,2768,B Grasso,23,0,0,confident,6,7,left,14,14,,True,True,out,
+12,Nepal,2810,D Greco,22,0,0,tentative,6,7,two footed,14,14,,True,True,XI,7
+12,Nepal,2640,B De Rosa,23,0,0,demoralised,8,7,left,14,14,,True,True,out,
+12,Nepal,2750,G Leone,32,15,0,nervous,0,7,left,14,14,,True,True,out,
+12,Nepal,2984,V Mariani,32,4,0,could be worse,0,7,left,14,14,,True,True,out,
+12,Nepal,2911,C Longo,22,0,0,average,2,8,right,14,14,,True,True,out,
+12,Nepal,2655,G Mancini,21,0,0,ok,2,8,right,14,14,,True,True,out,
+12,Nepal,2627,G Pellegrino,22,0,0,acceptable,8,8,right,13,13,,True,True,XI,8
+12,Nepal,2806,A Romano,19,0,0,ebullient,4,8,right,14,14,,True,True,out,
+12,Nepal,2599,R D'Angelo,33,2,0,phenomenal,10,8,right,7,7,,True,True,out,
+12,Nepal,2775,M Palumbo,20,0,0,confident,0,8,right,14,14,,True,True,out,
+12,Nepal,2680,A Marchetti,23,5,0,nervous,0,8,right,2,2,,True,True,out,
+12,Nepal,2659,F Lombardi,21,1,0,confident,4,9,left,14,14,,True,True,out,
+12,Nepal,2702,D Amato,24,1,0,overawed,8,1,right,14,14,,True,True,out,
+12,Nepal,2685,E Fabbri,25,7,1,could be worse,2,9,right,14,14,,True,True,out,
+12,Nepal,2971,L Bruno,20,0,0,brimming,0,9,left,14,14,,True,True,out,
+12,Nepal,2932,M De Angelis,23,0,0,acceptable,12,9,left,8,8,,True,True,out,
+12,Nepal,2678,V De Santis,35,17,2,shaky,2,9,right,14,14,,True,True,out,
+12,Nepal,2907,A Ferrara,23,0,0,phenomenal,14,10,left,14,14,,True,True,out,
+12,Nepal,2762,G Villa,28,1,0,demoralised,2,10,left,14,14,,True,True,out,
+12,Nepal,2644,A Esposito,24,4,1,fine,2,10,left,11,11,,True,True,out,
+12,Nepal,2709,G Giuliani,31,1,0,ok,2,10,left,14,14,,True,True,out,
+12,Nepal,2870,A Benedetti,21,0,0,positive,6,10,left,14,14,,True,True,out,
+12,Nepal,2987,A Ferrara,22,0,0,very confident,6,10,left,14,14,,True,True,out,
+12,Nepal,2591,C Longo,22,4,0,anxious,0,11,two footed,7,7,,True,True,out,
+12,Nepal,2623,M Silvestri,21,1,0,over-confident,4,11,two footed,8,8,,True,True,out,
+12,Nepal,2982,P Fontana,30,7,1,bold,6,11,right,14,14,,True,True,out,
+12,Nepal,2785,F Testa,20,3,1,not bad,0,11,right,14,14,,True,True,out,
+12,Nepal,2746,F Caruso,22,6,1,tearful,6,12,left,2,2,,True,True,out,
+12,Nepal,2905,M Rinaldi,19,0,0,concerned,2,12,left,4,4,,True,True,out,
+12,Nepal,2833,A Martinelli,21,0,0,bold,4,13,left,14,14,,True,True,out,
+12,Nepal,2683,M Ferraro,23,12,4,worried,0,13,left,8,8,,True,True,out,
+12,Nepal,2741,L Barbieri,20,0,0,could be worse,2,13,right,14,14,,True,True,out,
+12,Nepal,2649,A Marino,30,2,0,acceptable,6,13,right,8,8,,True,True,out,
+12,Nepal,3058,B Rizzo,23,4,1,average,10,13,left,14,14,,True,True,out,
+12,Nepal,2771,L Sala,23,3,2,lacking,14,13,two footed,14,14,,True,True,XI,13
+12,Nepal,3018,S Rizzi,22,5,5,concerned,14,13,two footed,10,10,,True,True,out,
+12,Nepal,3036,P Palmieri,21,0,0,unbeatable,8,13,right,3,3,,True,True,out,
+13,Ecuador,3059,F Lombardi,29,5,0,assured,12,0,right,14,14,selected,True,False,XI,0
+13,Ecuador,2697,F Farina,25,8,0,positive,4,2,right,14,14,selected,True,False,out,
+13,Ecuador,3052,G Gallo,27,7,0,demoralised,14,2,left,3,3,selected,True,False,out,
+13,Ecuador,2604,B Ferri,24,8,0,none,0,3,left,2,2,selected,True,False,out,
+13,Ecuador,2777,F Farina,28,6,0,demoralised,0,4,right,14,14,selected,True,False,XI,4
+13,Ecuador,2945,F Testa,26,3,0,tentative,4,5,right,14,14,selected,True,False,bench,5
+13,Ecuador,2700,G Cattaneo,28,42,3,overawed,8,5,right,14,14,selected,True,False,XI,5
+13,Ecuador,2810,D Greco,22,1,0,lacking,6,7,two footed,14,14,selected,True,False,XI,7
+13,Ecuador,2643,E Ferrari,30,4,0,anxious,6,8,right,14,14,selected,True,False,bench,8
+13,Ecuador,2954,L Montanari,29,9,0,positive,0,9,right,14,14,selected,True,False,XI,9
+13,Ecuador,2575,G Mancini,29,22,7,scared,6,13,left,10,10,selected,True,False,out,
+13,Ecuador,2937,F Farina,27,0,0,anxious,0,0,right,5,5,on the bench,True,False,out,
+13,Ecuador,2647,C Colombo,24,8,1,worried,6,2,left,14,14,on the bench,True,False,bench,2
+13,Ecuador,2931,L Sala,25,19,0,terrified,8,3,left,11,11,on the bench,True,False,bench,3
+13,Ecuador,2985,M Rinaldi,31,4,0,none,8,4,right,14,14,on the bench,True,False,bench,4
+13,Ecuador,3005,E Fabbri,24,17,0,none,8,5,right,7,7,on the bench,True,False,out,
+13,Ecuador,2930,C Messina,31,11,1,none,0,7,left,14,14,on the bench,True,False,bench,7
+13,Ecuador,2627,G Pellegrino,22,1,0,fine,8,8,right,12,12,on the bench,True,False,out,
+13,Ecuador,2891,L Bruno,31,17,2,demoralised,12,12,right,14,14,on the bench,True,False,bench,12
+13,Ecuador,2771,L Sala,23,4,2,shaky,14,13,two footed,14,14,on the bench,True,False,XI,13
+13,Ecuador,2900,C Moretti,26,5,0,average,6,0,right,7,7,,True,True,out,
+13,Ecuador,2763,M Ferraro,27,0,0,shaky,2,0,right,11,11,,True,True,out,
+13,Ecuador,2875,D Guerra,33,16,0,none,8,0,left,5,5,,True,True,out,
+13,Ecuador,2862,D Amato,31,0,0,none,10,0,right,14,14,,True,True,bench,0
+13,Ecuador,3057,E Giordano,37,12,0,shaky,6,0,right,12,12,,True,True,out,
+13,Ecuador,2928,B Grasso,33,8,0,not bad,2,0,right,14,14,,True,True,out,
+13,Ecuador,2737,E Giordano,19,0,0,scared,6,1,left,9,9,,True,True,out,
+13,Ecuador,2582,P Fontana,29,0,0,over-confident,6,1,right,14,14,,True,True,out,
+13,Ecuador,2723,E Ferrari,30,0,0,overawed,4,1,two footed,14,14,,True,True,out,
+13,Ecuador,2708,A Carbone,18,0,0,could be worse,6,1,right,10,10,,True,True,out,
+13,Ecuador,2809,A Marino,28,0,0,bold,6,1,left,14,14,,True,True,out,
+13,Ecuador,2801,S Rossi,20,0,0,shaky,6,2,right,14,14,,True,True,out,
+13,Ecuador,2699,P Monti,27,31,1,ebullient,0,2,right,14,14,,True,True,XI,2
+13,Ecuador,2894,L De Luca,34,30,0,anxious,14,2,right,4,4,,True,True,out,
+13,Ecuador,2914,D Vitale,20,0,0,tentative,0,2,left,14,14,,True,True,out,
+13,Ecuador,2972,G Gallo,24,2,0,assured,12,2,right,14,14,,True,True,out,
+13,Ecuador,2586,F Caruso,29,50,0,anxious,2,2,right,14,14,,True,True,XI,2
+13,Ecuador,2896,S Costa,31,32,0,below par,0,2,left,6,6,,True,True,out,
+13,Ecuador,2933,D Gatti,22,2,0,concerned,2,3,left,14,14,,True,True,XI,3
+13,Ecuador,2619,P Monti,22,0,0,positive,6,3,left,14,14,,True,True,out,
+13,Ecuador,2829,G Martini,24,7,0,concerned,6,3,left,14,14,,True,True,out,
+13,Ecuador,2707,G Pellegrino,32,36,0,terrified,2,3,left,14,14,,True,True,out,
+13,Ecuador,2637,A Bernardi,32,3,0,could be worse,12,4,right,14,14,,True,True,out,
+13,Ecuador,2779,P Monti,25,2,0,average,12,4,right,14,14,,True,True,out,
+13,Ecuador,2974,L De Luca,22,0,0,overawed,4,4,right,10,10,,True,True,out,
+13,Ecuador,2832,M Gentile,25,0,0,fine,14,4,right,11,11,,True,True,out,
+13,Ecuador,3056,S Costa,34,40,0,overawed,10,4,right,7,7,,True,True,out,
+13,Ecuador,2929,B Valentini,28,31,1,fine,6,4,right,2,2,,True,True,out,
+13,Ecuador,2764,B Ferri,19,0,0,phenomenal,6,4,right,7,7,,True,True,out,
+13,Ecuador,2861,F Morelli,21,0,0,tentative,12,5,right,11,11,,True,True,out,
+13,Ecuador,3007,C Marini,29,0,0,could be worse,10,5,left,14,14,,True,True,out,
+13,Ecuador,2576,S Costa,28,1,0,scared,8,5,two footed,13,13,,True,True,out,
+13,Ecuador,2956,P Palmieri,30,26,0,anxious,2,5,left,9,9,,True,True,out,
+13,Ecuador,3032,B Rossetti,31,2,0,could be worse,0,5,right,14,14,,True,True,out,
+13,Ecuador,2728,F Ricci,21,0,0,bold,2,5,left,14,14,,True,True,out,
+13,Ecuador,2732,G Gallo,27,1,0,jocular,6,1,right,3,3,,True,True,out,
+13,Ecuador,2893,F Conti,30,13,1,nervous,14,6,left,13,13,,True,True,out,
+13,Ecuador,2848,B Grasso,25,3,0,ebullient,0,1,left,14,14,,True,True,out,
+13,Ecuador,2769,B Valentini,18,0,0,worried,0,6,right,13,13,,True,True,out,
+13,Ecuador,3023,M Silvestri,29,5,0,concerned,10,6,right,14,14,,True,True,out,
+13,Ecuador,3041,S Rossi,31,26,1,not bad,14,6,right,14,14,,True,True,XI,6
+13,Ecuador,2640,B De Rosa,23,0,0,overawed,8,7,left,9,9,,True,True,out,
+13,Ecuador,2750,G Leone,32,15,0,concerned,0,7,left,4,4,,True,True,out,
+13,Ecuador,2984,V Mariani,32,4,0,average,0,7,left,7,7,,True,True,out,
+13,Ecuador,2675,R Lombardo,26,20,0,phenomenal,12,7,left,9,9,,True,True,out,
+13,Ecuador,2768,B Grasso,23,0,0,assured,6,7,left,14,14,,True,True,out,
+13,Ecuador,2599,R D'Angelo,33,2,0,over-confident,10,8,right,7,7,,True,True,out,
+13,Ecuador,2806,A Romano,19,0,0,ebullient,4,8,right,11,11,,True,True,out,
+13,Ecuador,2680,A Marchetti,23,5,0,concerned,0,8,right,6,6,,True,True,out,
+13,Ecuador,2775,M Palumbo,20,0,0,confident,0,8,right,14,14,,True,True,out,
+13,Ecuador,2911,C Longo,22,0,0,average,2,8,right,12,12,,True,True,out,
+13,Ecuador,2713,A Caputo,24,4,0,unbeatable,4,8,right,9,9,,True,True,out,
+13,Ecuador,2655,G Mancini,21,0,0,ok,2,8,right,13,13,,True,True,out,
+13,Ecuador,2971,L Bruno,20,0,0,phenomenal,0,9,left,10,10,,True,True,out,
+13,Ecuador,2932,M De Angelis,23,0,0,acceptable,12,9,left,14,14,,True,True,out,
+13,Ecuador,2678,V De Santis,35,17,2,tentative,2,9,right,6,6,,True,True,out,
+13,Ecuador,2685,E Fabbri,25,7,1,could be worse,2,9,right,14,14,,True,True,out,
+13,Ecuador,2659,F Lombardi,21,1,0,very confident,4,9,left,9,9,,True,True,out,
+13,Ecuador,2702,D Amato,24,1,0,overawed,8,1,right,14,14,,True,True,out,
+13,Ecuador,2709,G Giuliani,31,1,0,could be worse,2,10,left,9,9,,True,True,out,
+13,Ecuador,2870,A Benedetti,21,0,0,positive,6,10,left,8,8,,True,True,out,
+13,Ecuador,2987,A Ferrara,22,0,0,confident,6,10,left,14,14,,True,True,out,
+13,Ecuador,2644,A Esposito,24,4,1,acceptable,2,10,left,14,14,,True,True,out,
+13,Ecuador,2907,A Ferrara,23,0,0,phenomenal,14,10,left,12,12,,True,True,out,
+13,Ecuador,2762,G Villa,28,1,0,demoralised,2,10,left,14,14,,True,True,out,
+13,Ecuador,2982,P Fontana,30,7,1,bold,6,11,right,14,14,,True,True,XI,11
+13,Ecuador,2785,F Testa,20,3,1,not bad,0,11,right,14,14,,True,True,out,
+13,Ecuador,2623,M Silvestri,21,1,0,unbeatable,4,11,two footed,14,14,,True,True,out,
+13,Ecuador,2591,C Longo,22,4,0,lacking,0,11,two footed,7,7,,True,True,out,
+13,Ecuador,2905,M Rinaldi,19,0,0,below par,2,12,left,11,11,,True,True,out,
+13,Ecuador,2746,F Caruso,22,6,1,terrified,6,12,left,10,10,,True,True,out,
+13,Ecuador,2722,E Russo,21,0,0,scared,12,12,left,9,9,,True,True,out,
+13,Ecuador,2923,M Ferraro,24,2,0,worried,10,13,two footed,14,14,,True,True,out,
+13,Ecuador,3058,B Rizzo,23,4,1,positive,10,13,left,14,14,,True,True,out,
+13,Ecuador,3036,P Palmieri,21,0,0,unbeatable,8,13,right,10,10,,True,True,out,
+13,Ecuador,3018,S Rizzi,22,5,5,lacking,14,13,two footed,9,9,,True,True,out,
+13,Ecuador,2683,M Ferraro,23,12,4,tearful,0,13,left,14,14,,True,True,bench,13
+13,Ecuador,2833,A Martinelli,21,0,0,ebullient,4,13,left,13,13,,True,True,out,
+13,Ecuador,2649,A Marino,30,2,0,average,6,13,right,14,14,,True,True,out,
+13,Ecuador,2741,L Barbieri,20,0,0,not bad,2,13,right,14,14,,True,True,out,
+14,New Zealand,3059,F Lombardi,29,6,0,jocular,12,0,right,14,14,selected,True,False,XI,0
+14,New Zealand,2647,C Colombo,24,9,1,anxious,6,2,left,14,14,selected,True,False,bench,2
+14,New Zealand,2586,F Caruso,29,51,0,concerned,2,2,right,14,14,selected,True,False,XI,2
+14,New Zealand,2933,D Gatti,22,3,0,tentative,2,3,left,14,14,selected,True,False,XI,3
+14,New Zealand,2985,M Rinaldi,31,5,0,overawed,8,4,right,10,10,selected,True,False,out,
+14,New Zealand,2945,F Testa,26,4,0,could be worse,4,5,right,14,14,selected,True,False,out,
+14,New Zealand,3041,S Rossi,31,27,2,positive,14,6,right,14,14,selected,True,False,XI,6
+14,New Zealand,2930,C Messina,31,12,1,overawed,0,7,left,14,14,selected,True,False,bench,7
+14,New Zealand,2954,L Montanari,29,10,1,jocular,0,9,right,14,14,selected,True,False,XI,9
+14,New Zealand,2982,P Fontana,30,8,1,brimming,6,11,right,14,14,selected,True,False,out,
+14,New Zealand,2683,M Ferraro,23,13,4,worried,0,13,left,14,14,selected,True,False,out,
+14,New Zealand,2862,D Amato,31,0,0,none,10,0,right,8,8,on the bench,True,False,out,
+14,New Zealand,2699,P Monti,27,32,1,sky high,0,2,right,14,14,on the bench,True,False,XI,2
+14,New Zealand,2931,L Sala,25,19,0,overawed,8,3,left,13,13,on the bench,True,False,bench,3
+14,New Zealand,2929,B Valentini,28,31,1,acceptable,6,4,right,14,14,on the bench,True,False,XI,4
+14,New Zealand,2700,G Cattaneo,28,43,3,scared,8,5,right,14,14,on the bench,True,False,XI,5
+14,New Zealand,2810,D Greco,22,2,0,could be worse,6,7,two footed,10,10,on the bench,True,False,out,
+14,New Zealand,2643,E Ferrari,30,4,0,anxious,6,8,right,12,12,on the bench,True,False,out,
+14,New Zealand,2891,L Bruno,31,17,2,demoralised,12,12,right,13,13,on the bench,True,False,bench,12
+14,New Zealand,2771,L Sala,23,5,2,concerned,14,13,two footed,14,14,on the bench,True,False,XI,13
+14,New Zealand,2937,F Farina,27,0,0,lacking,0,0,right,2,2,,True,True,out,
+14,New Zealand,3057,E Giordano,37,12,0,shaky,6,0,right,14,14,,True,True,out,
+14,New Zealand,2928,B Grasso,33,8,0,average,2,0,right,14,14,,True,True,out,
+14,New Zealand,2900,C Moretti,26,5,0,average,6,0,right,14,14,,True,True,out,
+14,New Zealand,2763,M Ferraro,27,0,0,shaky,2,0,right,11,11,,True,True,out,
+14,New Zealand,2875,D Guerra,33,16,0,none,8,0,left,14,14,,True,True,bench,0
+14,New Zealand,2708,A Carbone,18,0,0,could be worse,6,1,right,4,4,,True,True,out,
+14,New Zealand,2809,A Marino,28,0,0,very confident,6,1,left,14,14,,True,True,out,
+14,New Zealand,2723,E Ferrari,30,0,0,terrified,4,1,two footed,4,4,,True,True,out,
+14,New Zealand,2737,E Giordano,19,0,0,nervous,6,1,left,11,11,,True,True,out,
+14,New Zealand,2582,P Fontana,29,0,0,phenomenal,6,1,right,7,7,,True,True,out,
+14,New Zealand,2972,G Gallo,24,2,0,jocular,12,2,right,10,10,,True,True,out,
+14,New Zealand,3052,G Gallo,27,7,0,none,14,2,left,2,2,,True,True,out,
+14,New Zealand,2896,S Costa,31,32,0,below par,0,2,left,10,10,,True,True,out,
+14,New Zealand,2914,D Vitale,20,0,0,concerned,0,2,left,10,10,,True,True,out,
+14,New Zealand,2801,S Rossi,20,0,0,anxious,6,2,right,12,12,,True,True,out,
+14,New Zealand,2697,F Farina,25,8,0,positive,4,2,right,14,14,,True,True,out,
+14,New Zealand,2894,L De Luca,34,30,0,worried,14,2,right,3,3,,True,True,out,
+14,New Zealand,2829,G Martini,24,7,0,lacking,6,3,left,14,14,,True,True,out,
+14,New Zealand,2707,G Pellegrino,32,36,0,overawed,2,3,left,9,9,,True,True,out,
+14,New Zealand,2604,B Ferri,24,8,0,none,0,3,left,14,14,,True,True,out,
+14,New Zealand,2619,P Monti,22,0,0,positive,6,3,left,14,14,,True,True,out,
+14,New Zealand,3056,S Costa,34,40,0,none,10,4,right,14,14,,True,True,bench,4
+14,New Zealand,2777,F Farina,28,7,0,terrified,0,4,right,1,1,,True,True,out,
+14,New Zealand,2764,B Ferri,19,0,0,phenomenal,6,4,right,10,10,,True,True,out,
+14,New Zealand,2832,M Gentile,25,0,0,ok,14,4,right,8,8,,True,True,out,
+14,New Zealand,2637,A Bernardi,32,3,0,not bad,12,4,right,8,8,,True,True,out,
+14,New Zealand,2779,P Monti,25,2,0,fine,12,4,right,5,5,,True,True,out,
+14,New Zealand,2974,L De Luca,22,0,0,overawed,4,4,right,14,14,,True,True,out,
+14,New Zealand,3032,B Rossetti,31,2,0,tentative,0,5,right,14,14,,True,True,out,
+14,New Zealand,2728,F Ricci,21,0,0,bold,2,5,left,12,12,,True,True,out,
+14,New Zealand,3005,E Fabbri,24,17,0,demoralised,8,5,right,14,14,,True,True,bench,5
+14,New Zealand,2956,P Palmieri,30,26,0,scared,2,5,left,14,14,,True,True,out,
+14,New Zealand,2861,F Morelli,21,0,0,could be worse,12,5,right,14,14,,True,True,out,
+14,New Zealand,3007,C Marini,29,0,0,could be worse,10,5,left,5,5,,True,True,out,
+14,New Zealand,2576,S Costa,28,1,0,tearful,8,5,two footed,13,13,,True,True,out,
+14,New Zealand,2769,B Valentini,18,0,0,nervous,0,6,right,14,14,,True,True,out,
+14,New Zealand,3023,M Silvestri,29,5,0,lacking,10,6,right,6,6,,True,True,out,
+14,New Zealand,2732,G Gallo,27,1,0,jocular,6,1,right,14,14,,True,True,out,
+14,New Zealand,2893,F Conti,30,13,1,shaky,14,6,left,14,14,,True,True,out,
+14,New Zealand,2848,B Grasso,25,3,0,brimming,0,1,left,4,4,,True,True,out,
+14,New Zealand,2675,R Lombardo,26,20,0,over-confident,12,7,left,14,14,,True,True,XI,7
+14,New Zealand,2768,B Grasso,23,0,0,positive,6,7,left,14,14,,True,True,out,
+14,New Zealand,2984,V Mariani,32,4,0,average,0,7,left,14,14,,True,True,out,
+14,New Zealand,2640,B De Rosa,23,0,0,none,8,7,left,14,14,,True,True,out,
+14,New Zealand,2750,G Leone,32,15,0,shaky,0,7,left,5,5,,True,True,out,
+14,New Zealand,2713,A Caputo,24,4,0,brimming,4,8,right,14,14,,True,True,bench,8
+14,New Zealand,2911,C Longo,22,0,0,average,2,8,right,14,14,,True,True,out,
+14,New Zealand,2627,G Pellegrino,22,1,0,average,8,8,right,2,2,,True,True,out,
+14,New Zealand,2655,G Mancini,21,0,0,could be worse,2,8,right,3,3,,True,True,out,
+14,New Zealand,2806,A Romano,19,0,0,sky high,4,8,right,14,14,,True,True,out,
+14,New Zealand,2868,A Carbone,19,0,0,bold,6,8,right,6,6,,True,True,out,
+14,New Zealand,2775,M Palumbo,20,0,0,positive,0,8,right,4,4,,True,True,out,
+14,New Zealand,2680,A Marchetti,23,5,0,shaky,0,8,right,7,7,,True,True,out,
+14,New Zealand,2659,F Lombardi,21,1,0,jocular,4,9,left,14,14,,True,True,out,
+14,New Zealand,2702,D Amato,24,1,0,overawed,8,1,right,14,14,,True,True,out,
+14,New Zealand,2685,E Fabbri,25,7,1,tentative,2,9,right,14,14,,True,True,out,
+14,New Zealand,2971,L Bruno,20,0,0,sky high,0,9,left,4,4,,True,True,out,
+14,New Zealand,2932,M De Angelis,23,0,0,acceptable,12,9,left,14,14,,True,True,out,
+14,New Zealand,2678,V De Santis,35,17,2,shaky,2,9,right,1,1,,True,True,out,
+14,New Zealand,2907,A Ferrara,23,0,0,sky high,14,10,left,9,9,,True,True,out,
+14,New Zealand,2762,G Villa,28,1,0,terrified,2,10,left,9,9,,True,True,out,
+14,New Zealand,2644,A Esposito,24,4,1,acceptable,2,10,left,0,0,,True,True,out,
+14,New Zealand,2709,G Giuliani,31,1,0,tentative,2,10,left,3,3,,True,True,out,
+14,New Zealand,2870,A Benedetti,21,0,0,acceptable,6,10,left,14,14,,True,True,out,
+14,New Zealand,2987,A Ferrara,22,0,0,jocular,6,10,left,11,11,,True,True,out,
+14,New Zealand,2591,C Longo,22,4,0,lacking,0,11,two footed,14,14,,True,True,XI,11
+14,New Zealand,2623,M Silvestri,21,1,0,sky high,4,11,two footed,14,14,,True,True,out,
+14,New Zealand,2785,F Testa,20,3,1,not bad,0,11,right,14,14,,True,True,out,
+14,New Zealand,2722,E Russo,21,0,0,scared,12,12,left,12,12,,True,True,out,
+14,New Zealand,2746,F Caruso,22,6,1,scared,6,12,left,10,10,,True,True,out,
+14,New Zealand,2905,M Rinaldi,19,0,0,could be worse,2,12,left,10,10,,True,True,out,
+14,New Zealand,2833,A Martinelli,21,0,0,phenomenal,4,13,left,10,10,,True,True,out,
+14,New Zealand,2575,G Mancini,29,22,7,terrified,6,13,left,14,14,,True,True,bench,13
+14,New Zealand,2741,L Barbieri,20,0,0,not bad,2,13,right,1,1,,True,True,out,
+14,New Zealand,2649,A Marino,30,2,0,acceptable,6,13,right,14,14,,True,True,out,
+14,New Zealand,3058,B Rizzo,23,4,1,positive,10,13,left,7,7,,True,True,out,
+14,New Zealand,2923,M Ferraro,24,2,0,anxious,10,13,two footed,8,8,,True,True,out,
+14,New Zealand,3018,S Rizzi,22,5,5,anxious,14,13,two footed,14,14,,True,True,out,
+14,New Zealand,3036,P Palmieri,21,0,0,phenomenal,8,13,right,14,14,,True,True,out,
+15,Hungary,3059,F Lombardi,29,7,0,assured,12,0,right,14,14,selected,True,False,XI,0
+15,Hungary,2647,C Colombo,24,10,1,worried,6,2,left,10,10,selected,True,False,out,
+15,Hungary,2586,F Caruso,29,52,0,anxious,2,2,right,14,14,selected,True,False,XI,2
+15,Hungary,2933,D Gatti,22,4,0,concerned,2,3,left,9,9,selected,True,False,out,
+15,Hungary,3056,S Costa,34,41,0,none,10,4,right,14,14,selected,True,False,out,
+15,Hungary,3005,E Fabbri,24,18,0,none,8,5,right,12,12,selected,True,False,XI,5
+15,Hungary,3041,S Rossi,31,28,2,fine,14,6,right,6,6,selected,True,False,out,
+15,Hungary,2675,R Lombardo,26,21,0,phenomenal,12,7,left,14,14,selected,True,False,bench,7
+15,Hungary,2930,C Messina,31,13,1,none,0,7,left,10,10,selected,True,False,out,
+15,Hungary,2591,C Longo,22,5,0,shaky,0,11,two footed,14,14,selected,True,False,out,
+15,Hungary,2575,G Mancini,29,23,7,demoralised,6,13,left,14,14,selected,True,False,XI,13
+15,Hungary,2875,D Guerra,33,16,0,none,8,0,left,13,13,on the bench,True,False,bench,0
+15,Hungary,2699,P Monti,27,33,1,ebullient,0,2,right,14,14,on the bench,True,False,XI,2
+15,Hungary,2931,L Sala,25,19,0,none,8,3,left,10,10,on the bench,True,False,out,
+15,Hungary,2929,B Valentini,28,32,1,fine,6,4,right,7,7,on the bench,True,False,out,
+15,Hungary,2700,G Cattaneo,28,44,3,tearful,8,5,right,10,10,on the bench,True,False,bench,5
+15,Hungary,2680,A Marchetti,23,5,0,concerned,0,8,right,14,14,on the bench,True,False,bench,8
+15,Hungary,2954,L Montanari,29,11,1,acceptable,0,9,right,14,14,on the bench,True,False,XI,9
+15,Hungary,2891,L Bruno,31,17,2,overawed,12,12,right,14,14,on the bench,True,False,XI,12
+15,Hungary,2771,L Sala,23,6,2,nervous,14,13,two footed,12,12,on the bench,True,False,bench,13
+15,Hungary,2937,F Farina,27,0,0,lacking,0,0,right,1,1,,True,True,out,
+15,Hungary,3057,E Giordano,37,12,0,shaky,6,0,right,9,9,,True,True,out,
+15,Hungary,2928,B Grasso,33,8,0,acceptable,2,0,right,14,14,,True,True,out,
+15,Hungary,2900,C Moretti,26,5,0,average,6,0,right,14,14,,True,True,out,
+15,Hungary,2763,M Ferraro,27,0,0,concerned,2,0,right,14,14,,True,True,out,
+15,Hungary,2862,D Amato,31,0,0,overawed,10,0,right,6,6,,True,True,out,
+15,Hungary,2708,A Carbone,18,0,0,below par,6,1,right,0,0,,True,True,out,
+15,Hungary,2809,A Marino,28,0,0,very confident,6,1,left,9,9,,True,True,out,
+15,Hungary,2723,E Ferrari,30,0,0,scared,4,1,two footed,8,8,,True,True,out,
+15,Hungary,2737,E Giordano,19,0,0,worried,6,1,left,5,5,,True,True,out,
+15,Hungary,2582,P Fontana,29,0,0,unbeatable,6,1,right,14,14,,True,True,out,
+15,Hungary,2972,G Gallo,24,2,0,very confident,12,2,right,14,14,,True,True,out,
+15,Hungary,3052,G Gallo,27,7,0,none,14,2,left,14,14,,True,True,bench,2
+15,Hungary,2896,S Costa,31,32,0,ok,0,2,left,14,14,,True,True,out,
+15,Hungary,2914,D Vitale,20,0,0,concerned,0,2,left,14,14,,True,True,out,
+15,Hungary,2801,S Rossi,20,0,0,shaky,6,2,right,7,7,,True,True,out,
+15,Hungary,2697,F Farina,25,8,0,average,4,2,right,14,14,,True,True,out,
+15,Hungary,2894,L De Luca,34,30,0,tearful,14,2,right,7,7,,True,True,out,
+15,Hungary,2829,G Martini,24,7,0,shaky,6,3,left,14,14,,True,True,bench,3
+15,Hungary,2707,G Pellegrino,32,36,0,tearful,2,3,left,14,14,,True,True,out,
+15,Hungary,2604,B Ferri,24,8,0,none,0,3,left,14,14,,True,True,XI,3
+15,Hungary,2619,P Monti,22,0,0,assured,6,3,left,14,14,,True,True,out,
+15,Hungary,2985,M Rinaldi,31,5,0,overawed,8,4,right,14,14,,True,True,XI,4
+15,Hungary,2777,F Farina,28,7,0,terrified,0,4,right,14,14,,True,True,bench,4
+15,Hungary,2764,B Ferri,19,0,0,phenomenal,6,4,right,14,14,,True,True,out,
+15,Hungary,2832,M Gentile,25,0,0,tentative,14,4,right,10,10,,True,True,out,
+15,Hungary,2637,A Bernardi,32,3,0,not bad,12,4,right,12,12,,True,True,out,
+15,Hungary,2779,P Monti,25,2,0,fine,12,4,right,14,14,,True,True,out,
+15,Hungary,2974,L De Luca,22,0,0,demoralised,4,4,right,1,1,,True,True,out,
+15,Hungary,3032,B Rossetti,31,2,0,lacking,0,5,right,14,14,,True,True,out,
+15,Hungary,2728,F Ricci,21,0,0,very confident,2,5,left,14,14,,True,True,out,
+15,Hungary,2945,F Testa,26,4,0,ok,4,5,right,3,3,,True,True,out,
+15,Hungary,2956,P Palmieri,30,26,0,tearful,2,5,left,10,10,,True,True,out,
+15,Hungary,2861,F Morelli,21,0,0,could be worse,12,5,right,8,8,,True,True,out,
+15,Hungary,3007,C Marini,29,0,0,could be worse,10,5,left,8,8,,True,True,out,
+15,Hungary,2576,S Costa,28,1,0,overawed,8,5,two footed,14,14,,True,True,out,
+15,Hungary,2769,B Valentini,18,0,0,worried,0,6,right,7,7,,True,True,out,
+15,Hungary,3023,M Silvestri,29,5,0,lacking,10,6,right,14,14,,True,True,out,
+15,Hungary,2732,G Gallo,27,1,0,bold,6,1,right,14,14,,True,True,XI,6
+15,Hungary,2893,F Conti,30,13,1,shaky,14,6,left,10,10,,True,True,out,
+15,Hungary,2848,B Grasso,25,3,0,phenomenal,0,1,left,14,14,,True,True,XI,6
+15,Hungary,2810,D Greco,22,2,0,ok,6,7,two footed,4,4,,True,True,out,
+15,Hungary,2768,B Grasso,23,0,0,confident,6,7,left,2,2,,True,True,out,
+15,Hungary,2984,V Mariani,32,4,0,acceptable,0,7,left,14,14,,True,True,out,
+15,Hungary,2640,B De Rosa,23,0,0,terrified,8,7,left,3,3,,True,True,out,
+15,Hungary,2750,G Leone,32,15,0,shaky,0,7,left,7,7,,True,True,out,
+15,Hungary,2643,E Ferrari,30,4,0,scared,6,8,right,14,14,,True,True,out,
+15,Hungary,2911,C Longo,22,0,0,could be worse,2,8,right,6,6,,True,True,out,
+15,Hungary,2627,G Pellegrino,22,1,0,could be worse,8,8,right,14,14,,True,True,out,
+15,Hungary,2655,G Mancini,21,0,0,ok,2,8,right,8,8,,True,True,out,
+15,Hungary,2806,A Romano,19,0,0,brimming,4,8,right,10,10,,True,True,out,
+15,Hungary,2868,A Carbone,19,0,0,very confident,6,8,right,9,9,,True,True,out,
+15,Hungary,2775,M Palumbo,20,0,0,positive,0,8,right,14,14,,True,True,out,
+15,Hungary,2713,A Caputo,24,4,0,ebullient,4,8,right,8,8,,True,True,out,
+15,Hungary,2659,F Lombardi,21,1,0,confident,4,9,left,6,6,,True,True,out,
+15,Hungary,2702,D Amato,24,1,0,terrified,8,1,right,11,11,,True,True,out,
+15,Hungary,2685,E Fabbri,25,7,1,tentative,2,9,right,14,14,,True,True,out,
+15,Hungary,2971,L Bruno,20,0,0,brimming,0,9,left,6,6,,True,True,out,
+15,Hungary,2932,M De Angelis,23,0,0,confident,12,9,left,1,1,,True,True,out,
+15,Hungary,2863,M Silvestri,20,0,0,tearful,6,9,left,4,4,,True,True,out,
+15,Hungary,2907,A Ferrara,23,0,0,phenomenal,14,10,left,14,14,,True,True,out,
+15,Hungary,2762,G Villa,28,1,0,terrified,2,10,left,14,14,,True,True,out,
+15,Hungary,2644,A Esposito,24,4,1,acceptable,2,10,left,10,10,,True,True,out,
+15,Hungary,2709,G Giuliani,31,1,0,tentative,2,10,left,14,14,,True,True,out,
+15,Hungary,2870,A Benedetti,21,0,0,acceptable,6,10,left,8,8,,True,True,out,
+15,Hungary,2987,A Ferrara,22,0,0,confident,6,10,left,13,13,,True,True,out,
+15,Hungary,2982,P Fontana,30,8,1,ebullient,6,11,right,9,9,,True,True,out,
+15,Hungary,2623,M Silvestri,21,1,0,phenomenal,4,11,two footed,11,11,,True,True,out,
+15,Hungary,2785,F Testa,20,3,1,ok,0,11,right,14,14,,True,True,out,
+15,Hungary,2722,E Russo,21,0,0,worried,12,12,left,6,6,,True,True,out,
+15,Hungary,2746,F Caruso,22,6,1,worried,6,12,left,2,2,,True,True,out,
+15,Hungary,2905,M Rinaldi,19,0,0,ok,2,12,left,14,14,,True,True,bench,12
+15,Hungary,2833,A Martinelli,21,0,0,unbeatable,4,13,left,14,14,,True,True,out,
+15,Hungary,2683,M Ferraro,23,13,4,terrified,0,13,left,14,14,,True,True,out,
+15,Hungary,2741,L Barbieri,20,0,0,average,2,13,right,13,13,,True,True,out,
+15,Hungary,2649,A Marino,30,2,0,assured,6,13,right,14,14,,True,True,out,
+15,Hungary,3058,B Rizzo,23,4,1,assured,10,13,left,5,5,,True,True,out,
+15,Hungary,2923,M Ferraro,24,2,0,concerned,10,13,two footed,14,14,,True,True,out,
+15,Hungary,3018,S Rizzi,22,5,5,worried,14,13,two footed,2,2,,True,True,out,
+15,Hungary,3036,P Palmieri,21,0,0,brimming,8,13,right,9,9,,True,True,out,
+16,Portugal,3059,F Lombardi,29,8,0,assured,12,0,right,14,14,selected,True,False,XI,0
+16,Portugal,3052,G Gallo,27,8,0,none,14,2,left,14,14,selected,True,False,XI,2
+16,Portugal,2586,F Caruso,29,53,0,anxious,2,2,right,7,7,selected,True,False,bench,2
+16,Portugal,2604,B Ferri,24,9,0,none,0,3,left,14,14,selected,True,False,XI,3
+16,Portugal,2777,F Farina,28,8,0,terrified,0,4,right,0,0,selected,True,False,bench,4
+16,Portugal,2732,G Gallo,27,2,0,bold,6,1,right,5,5,selected,True,False,bench,6
+16,Portugal,2848,B Grasso,25,4,0,phenomenal,0,1,left,14,14,selected,True,False,XI,9
+16,Portugal,2700,G Cattaneo,28,45,3,tearful,8,5,right,14,14,selected,True,False,XI,5
+16,Portugal,2954,L Montanari,29,12,1,acceptable,0,9,right,5,5,selected,True,False,bench,9
+16,Portugal,2905,M Rinaldi,19,1,0,ok,2,12,left,4,4,selected,True,False,bench,12
+16,Portugal,2771,L Sala,23,7,3,anxious,14,13,two footed,5,5,selected,True,False,bench,13
+16,Portugal,2875,D Guerra,33,16,0,none,8,0,left,11,11,on the bench,True,False,bench,0
+16,Portugal,2699,P Monti,27,34,1,brimming,0,2,right,14,14,on the bench,True,False,XI,2
+16,Portugal,2829,G Martini,24,7,0,nervous,6,3,left,14,14,on the bench,True,False,bench,3
+16,Portugal,2929,B Valentini,28,32,1,acceptable,6,4,right,14,14,on the bench,True,False,XI,4
+16,Portugal,3005,E Fabbri,24,19,0,none,8,5,right,5,5,on the bench,True,False,bench,5
+16,Portugal,2675,R Lombardo,26,21,0,sky high,12,7,left,14,14,on the bench,True,False,XI,7
+16,Portugal,2680,A Marchetti,23,5,0,shaky,0,8,right,14,14,on the bench,True,False,XI,8
+16,Portugal,2891,L Bruno,31,18,2,overawed,12,12,right,14,14,on the bench,True,False,XI,12
+16,Portugal,2575,G Mancini,29,24,8,demoralised,6,13,left,14,14,on the bench,True,False,XI,13
+16,Portugal,2900,C Moretti,26,5,0,fine,6,0,right,14,14,,True,True,out,
+16,Portugal,2763,M Ferraro,27,0,0,nervous,2,0,right,2,2,,True,True,out,
+16,Portugal,2862,D Amato,31,0,0,terrified,10,0,right,14,14,,True,True,out,
+16,Portugal,2937,F Farina,27,0,0,below par,0,0,right,0,0,,True,True,out,
+16,Portugal,3057,E Giordano,37,12,0,anxious,6,0,right,14,14,,True,True,out,
+16,Portugal,2928,B Grasso,33,8,0,fine,2,0,right,10,10,,True,True,out,
+16,Portugal,2737,E Giordano,19,0,0,nervous,6,1,left,14,14,,True,True,out,
+16,Portugal,2582,P Fontana,29,0,0,phenomenal,6,1,right,14,14,,True,True,out,
+16,Portugal,2723,E Ferrari,30,0,0,scared,4,1,two footed,7,7,,True,True,out,
+16,Portugal,2708,A Carbone,18,0,0,lacking,6,1,right,4,4,,True,True,out,
+16,Portugal,2809,A Marino,28,0,0,very confident,6,1,left,6,6,,True,True,out,
+16,Portugal,2801,S Rossi,20,0,0,anxious,6,2,right,14,14,,True,True,out,
+16,Portugal,2697,F Farina,25,8,0,fine,4,2,right,14,14,,True,True,out,
+16,Portugal,2580,C Moretti,18,0,0,over-confident,2,2,two footed,12,12,,True,True,out,
+16,Portugal,2914,D Vitale,20,0,0,concerned,0,2,left,14,14,,True,True,out,
+16,Portugal,2972,G Gallo,24,2,0,ebullient,12,2,right,12,12,,True,True,out,
+16,Portugal,2647,C Colombo,24,10,1,anxious,6,2,left,8,8,,True,True,out,
+16,Portugal,2896,S Costa,31,32,0,tentative,0,2,left,8,8,,True,True,out,
+16,Portugal,2933,D Gatti,22,4,0,concerned,2,3,left,7,7,,True,True,out,
+16,Portugal,2619,P Monti,22,0,0,assured,6,3,left,14,14,,True,True,out,
+16,Portugal,2931,L Sala,25,19,0,none,8,3,left,14,14,,True,True,out,
+16,Portugal,2707,G Pellegrino,32,36,0,terrified,2,3,left,14,14,,True,True,out,
+16,Portugal,2637,A Bernardi,32,3,0,could be worse,12,4,right,5,5,,True,True,out,
+16,Portugal,2779,P Monti,25,2,0,not bad,12,4,right,10,10,,True,True,out,
+16,Portugal,2974,L De Luca,22,0,0,none,4,4,right,14,14,,True,True,out,
+16,Portugal,2832,M Gentile,25,0,0,tentative,14,4,right,14,14,,True,True,out,
+16,Portugal,3056,S Costa,34,41,0,demoralised,10,4,right,7,7,,True,True,out,
+16,Portugal,2985,M Rinaldi,31,6,0,overawed,8,4,right,6,6,,True,True,out,
+16,Portugal,2764,B Ferri,19,0,0,over-confident,6,4,right,14,14,,True,True,out,
+16,Portugal,2861,F Morelli,21,0,0,below par,12,5,right,14,14,,True,True,out,
+16,Portugal,3007,C Marini,29,0,0,could be worse,10,5,left,9,9,,True,True,out,
+16,Portugal,2576,S Costa,28,1,0,terrified,8,5,two footed,14,14,,True,True,out,
+16,Portugal,2956,P Palmieri,30,26,0,scared,2,5,left,12,12,,True,True,out,
+16,Portugal,3032,B Rossetti,31,2,0,below par,0,5,right,12,12,,True,True,out,
+16,Portugal,2728,F Ricci,21,0,0,ebullient,2,5,left,6,6,,True,True,out,
+16,Portugal,2945,F Testa,26,4,0,average,4,5,right,7,7,,True,True,out,
+16,Portugal,3041,S Rossi,31,28,2,acceptable,14,6,right,9,9,,True,True,out,
+16,Portugal,2893,F Conti,30,13,1,nervous,14,6,left,7,7,,True,True,out,
+16,Portugal,2769,B Valentini,18,0,0,anxious,0,6,right,14,14,,True,True,out,
+16,Portugal,3023,M Silvestri,29,5,0,could be worse,10,6,right,14,14,,True,True,out,
+16,Portugal,2984,V Mariani,32,4,0,assured,0,7,left,11,11,,True,True,out,
+16,Portugal,2640,B De Rosa,23,0,0,demoralised,8,7,left,10,10,,True,True,out,
+16,Portugal,2750,G Leone,32,15,0,concerned,0,7,left,4,4,,True,True,out,
+16,Portugal,2810,D Greco,22,2,0,could be worse,6,7,two footed,4,4,,True,True,out,
+16,Portugal,2768,B Grasso,23,0,0,very confident,6,7,left,8,8,,True,True,out,
+16,Portugal,2868,A Carbone,19,0,0,assured,6,8,right,14,14,,True,True,out,
+16,Portugal,2806,A Romano,19,0,0,ebullient,4,8,right,14,14,,True,True,out,
+16,Portugal,2713,A Caputo,24,4,0,jocular,4,8,right,12,12,,True,True,out,
+16,Portugal,2775,M Palumbo,20,0,0,fine,0,8,right,14,14,,True,True,out,
+16,Portugal,2655,G Mancini,21,0,0,fine,2,8,right,11,11,,True,True,out,
+16,Portugal,2643,E Ferrari,30,4,0,anxious,6,8,right,14,14,,True,True,out,
+16,Portugal,2911,C Longo,22,0,0,could be worse,2,8,right,14,14,,True,True,out,
+16,Portugal,2627,G Pellegrino,22,1,0,lacking,8,8,right,14,14,,True,True,out,
+16,Portugal,2971,L Bruno,20,0,0,brimming,0,9,left,6,6,,True,True,out,
+16,Portugal,2932,M De Angelis,23,0,0,confident,12,9,left,8,8,,True,True,out,
+16,Portugal,2863,M Silvestri,20,0,0,overawed,6,9,left,14,14,,True,True,out,
+16,Portugal,2685,E Fabbri,25,7,1,tentative,2,9,right,7,7,,True,True,out,
+16,Portugal,2930,C Messina,31,13,1,none,0,7,left,9,9,,True,True,out,
+16,Portugal,2659,F Lombardi,21,1,0,acceptable,4,9,left,14,14,,True,True,out,
+16,Portugal,2702,D Amato,24,1,0,scared,8,1,right,14,14,,True,True,out,
+16,Portugal,2709,G Giuliani,31,1,0,ok,2,10,left,14,14,,True,True,out,
+16,Portugal,2870,A Benedetti,21,0,0,fine,6,10,left,8,8,,True,True,out,
+16,Portugal,2987,A Ferrara,22,0,0,confident,6,10,left,8,8,,True,True,out,
+16,Portugal,2907,A Ferrara,23,0,0,over-confident,14,10,left,6,6,,True,True,out,
+16,Portugal,2762,G Villa,28,1,0,terrified,2,10,left,10,10,,True,True,out,
+16,Portugal,2644,A Esposito,24,4,1,average,2,10,left,7,7,,True,True,out,
+16,Portugal,2785,F Testa,20,3,1,could be worse,0,11,right,13,13,,True,True,out,
+16,Portugal,2591,C Longo,22,5,0,nervous,0,11,two footed,4,4,,True,True,out,
+16,Portugal,2982,P Fontana,30,8,1,sky high,6,11,right,14,14,,True,True,out,
+16,Portugal,2623,M Silvestri,21,1,0,phenomenal,4,11,two footed,13,13,,True,True,out,
+16,Portugal,2722,E Russo,21,0,0,shaky,12,12,left,1,1,,True,True,out,
+16,Portugal,2746,F Caruso,22,6,1,nervous,6,12,left,14,14,,True,True,out,
+16,Portugal,2923,M Ferraro,24,2,0,lacking,10,13,two footed,11,11,,True,True,out,
+16,Portugal,3058,B Rizzo,23,4,1,acceptable,10,13,left,13,13,,True,True,out,
+16,Portugal,3036,P Palmieri,21,0,0,phenomenal,8,13,right,14,14,,True,True,out,
+16,Portugal,3018,S Rizzi,22,5,5,worried,14,13,two footed,6,6,,True,True,out,
+16,Portugal,2683,M Ferraro,23,13,4,overawed,0,13,left,14,14,,True,True,out,
+16,Portugal,2833,A Martinelli,21,0,0,over-confident,4,13,left,14,14,,True,True,out,
+16,Portugal,2649,A Marino,30,2,0,confident,6,13,right,14,14,,True,True,out,
+16,Portugal,2741,L Barbieri,20,0,0,ok,2,13,right,14,14,,True,True,out,
+17,Uruguay,3059,F Lombardi,29,9,0,acceptable,12,0,right,14,14,selected,True,False,XI,0
+17,Uruguay,3052,G Gallo,27,9,0,none,14,2,left,14,14,selected,True,False,XI,2
+17,Uruguay,2699,P Monti,27,35,1,bold,0,2,right,14,14,selected,True,False,XI,2
+17,Uruguay,2829,G Martini,24,8,0,scared,6,3,left,14,14,selected,True,False,XI,3
+17,Uruguay,2929,B Valentini,28,33,1,average,6,4,right,14,14,selected,True,False,XI,4
+17,Uruguay,2675,R Lombardo,26,22,0,ebullient,12,7,left,14,14,selected,True,False,XI,7
+17,Uruguay,2680,A Marchetti,23,6,0,nervous,0,8,right,14,14,selected,True,False,XI,8
+17,Uruguay,2700,G Cattaneo,28,46,3,overawed,8,5,right,14,14,selected,True,False,XI,5
+17,Uruguay,2848,B Grasso,25,5,0,brimming,0,1,left,14,14,selected,True,False,XI,9
+17,Uruguay,2891,L Bruno,31,19,2,none,12,12,right,14,14,selected,True,False,XI,12
+17,Uruguay,2575,G Mancini,29,25,8,none,6,13,left,14,14,selected,True,False,XI,13
+17,Uruguay,2875,D Guerra,33,16,0,demoralised,8,0,left,11,11,on the bench,True,False,bench,0
+17,Uruguay,2586,F Caruso,29,53,0,anxious,2,2,right,7,7,on the bench,True,False,bench,2
+17,Uruguay,2604,B Ferri,24,10,0,demoralised,0,3,left,14,14,on the bench,True,False,bench,3
+17,Uruguay,2777,F Farina,28,8,0,overawed,0,4,right,1,1,on the bench,True,False,bench,4
+17,Uruguay,3005,E Fabbri,24,19,0,none,8,5,right,6,6,on the bench,True,False,bench,5
+17,Uruguay,2732,G Gallo,27,2,0,bold,6,1,right,5,5,on the bench,True,False,bench,6
+17,Uruguay,2954,L Montanari,29,12,1,average,0,9,right,5,5,on the bench,True,False,bench,9
+17,Uruguay,2905,M Rinaldi,19,1,0,below par,2,12,left,4,4,on the bench,True,False,bench,12
+17,Uruguay,2771,L Sala,23,7,3,nervous,14,13,two footed,5,5,on the bench,True,False,bench,13
+17,Uruguay,2937,F Farina,27,0,0,ok,0,0,right,1,1,,True,True,out,
+17,Uruguay,3057,E Giordano,37,12,0,scared,6,0,right,10,10,,True,True,out,
+17,Uruguay,2928,B Grasso,33,8,0,acceptable,2,0,right,10,10,,True,True,out,
+17,Uruguay,2900,C Moretti,26,5,0,acceptable,6,0,right,14,14,,True,True,out,
+17,Uruguay,2763,M Ferraro,27,0,0,concerned,2,0,right,3,3,,True,True,out,
+17,Uruguay,2862,D Amato,31,0,0,overawed,10,0,right,13,13,,True,True,out,
+17,Uruguay,2708,A Carbone,18,0,0,below par,6,1,right,4,4,,True,True,out,
+17,Uruguay,2809,A Marino,28,0,0,assured,6,1,left,7,7,,True,True,out,
+17,Uruguay,2723,E Ferrari,30,0,0,worried,4,1,two footed,7,7,,True,True,out,
+17,Uruguay,2737,E Giordano,19,0,0,scared,6,1,left,13,13,,True,True,out,
+17,Uruguay,2582,P Fontana,29,0,0,unbeatable,6,1,right,13,13,,True,True,out,
+17,Uruguay,2972,G Gallo,24,2,0,bold,12,2,right,12,12,,True,True,out,
+17,Uruguay,2647,C Colombo,24,10,1,shaky,6,2,left,8,8,,True,True,out,
+17,Uruguay,2896,S Costa,31,32,0,lacking,0,2,left,9,9,,True,True,out,
+17,Uruguay,2914,D Vitale,20,0,0,shaky,0,2,left,14,14,,True,True,out,
+17,Uruguay,2801,S Rossi,20,0,0,anxious,6,2,right,14,14,,True,True,out,
+17,Uruguay,2697,F Farina,25,8,0,average,4,2,right,14,14,,True,True,out,
+17,Uruguay,2580,C Moretti,18,0,0,over-confident,2,2,two footed,13,13,,True,True,out,
+17,Uruguay,2931,L Sala,25,19,0,demoralised,8,3,left,14,14,,True,True,out,
+17,Uruguay,2707,G Pellegrino,32,36,0,tearful,2,3,left,10,10,,True,True,out,
+17,Uruguay,2933,D Gatti,22,4,0,shaky,2,3,left,6,6,,True,True,out,
+17,Uruguay,2619,P Monti,22,0,0,very confident,6,3,left,13,13,,True,True,out,
+17,Uruguay,3056,S Costa,34,41,0,terrified,10,4,right,7,7,,True,True,out,
+17,Uruguay,2985,M Rinaldi,31,6,0,terrified,8,4,right,5,5,,True,True,out,
+17,Uruguay,2764,B Ferri,19,0,0,over-confident,6,4,right,14,14,,True,True,out,
+17,Uruguay,2832,M Gentile,25,0,0,concerned,14,4,right,13,13,,True,True,out,
+17,Uruguay,2637,A Bernardi,32,3,0,could be worse,12,4,right,5,5,,True,True,out,
+17,Uruguay,2779,P Monti,25,2,0,fine,12,4,right,9,9,,True,True,out,
+17,Uruguay,2974,L De Luca,22,0,0,none,4,4,right,14,14,,True,True,out,
+17,Uruguay,3032,B Rossetti,31,2,0,could be worse,0,5,right,13,13,,True,True,out,
+17,Uruguay,2728,F Ricci,21,0,0,brimming,2,5,left,6,6,,True,True,out,
+17,Uruguay,2945,F Testa,26,4,0,fine,4,5,right,7,7,,True,True,out,
+17,Uruguay,2956,P Palmieri,30,26,0,overawed,2,5,left,10,10,,True,True,out,
+17,Uruguay,2861,F Morelli,21,0,0,below par,12,5,right,14,14,,True,True,out,
+17,Uruguay,3007,C Marini,29,0,0,tentative,10,5,left,9,9,,True,True,out,
+17,Uruguay,2576,S Costa,28,1,0,demoralised,8,5,two footed,14,14,,True,True,out,
+17,Uruguay,2769,B Valentini,18,0,0,nervous,0,6,right,14,14,,True,True,out,
+17,Uruguay,3023,M Silvestri,29,5,0,average,10,6,right,10,10,,True,True,out,
+17,Uruguay,3041,S Rossi,31,28,2,average,14,6,right,8,8,,True,True,out,
+17,Uruguay,2893,F Conti,30,13,1,anxious,14,6,left,8,8,,True,True,out,
+17,Uruguay,2810,D Greco,22,2,0,could be worse,6,7,two footed,4,4,,True,True,out,
+17,Uruguay,2768,B Grasso,23,0,0,very confident,6,7,left,7,7,,True,True,out,
+17,Uruguay,2750,G Leone,32,15,0,shaky,0,7,left,5,5,,True,True,out,
+17,Uruguay,2984,V Mariani,32,4,0,confident,0,7,left,10,10,,True,True,out,
+17,Uruguay,2640,B De Rosa,23,0,0,none,8,7,left,9,9,,True,True,out,
+17,Uruguay,2643,E Ferrari,30,4,0,anxious,6,8,right,14,14,,True,True,out,
+17,Uruguay,2655,G Mancini,21,0,0,positive,2,8,right,10,10,,True,True,out,
+17,Uruguay,2627,G Pellegrino,22,1,0,concerned,8,8,right,13,13,,True,True,out,
+17,Uruguay,2911,C Longo,22,0,0,tentative,2,8,right,13,13,,True,True,out,
+17,Uruguay,2806,A Romano,19,0,0,ebullient,4,8,right,14,14,,True,True,out,
+17,Uruguay,2868,A Carbone,19,0,0,positive,6,8,right,13,13,,True,True,out,
+17,Uruguay,2775,M Palumbo,20,0,0,assured,0,8,right,13,13,,True,True,out,
+17,Uruguay,2713,A Caputo,24,4,0,jocular,4,8,right,12,12,,True,True,out,
+17,Uruguay,2930,C Messina,31,13,1,none,0,7,left,8,8,,True,True,out,
+17,Uruguay,2659,F Lombardi,21,1,0,assured,4,9,left,13,13,,True,True,out,
+17,Uruguay,2702,D Amato,24,1,0,scared,8,1,right,14,14,,True,True,out,
+17,Uruguay,2685,E Fabbri,25,7,1,lacking,2,9,right,7,7,,True,True,out,
+17,Uruguay,2971,L Bruno,20,0,0,ebullient,0,9,left,7,7,,True,True,out,
+17,Uruguay,2932,M De Angelis,23,0,0,very confident,12,9,left,8,8,,True,True,out,
+17,Uruguay,2863,M Silvestri,20,0,0,demoralised,6,9,left,13,13,,True,True,out,
+17,Uruguay,2907,A Ferrara,23,0,0,over-confident,14,10,left,7,7,,True,True,out,
+17,Uruguay,2762,G Villa,28,1,0,none,2,10,left,10,10,,True,True,out,
+17,Uruguay,2644,A Esposito,24,4,1,average,2,10,left,7,7,,True,True,out,
+17,Uruguay,2709,G Giuliani,31,1,0,ok,2,10,left,10,10,,True,True,out,
+17,Uruguay,2870,A Benedetti,21,0,0,average,6,10,left,8,8,,True,True,out,
+17,Uruguay,2987,A Ferrara,22,0,0,jocular,6,10,left,7,7,,True,True,out,
+17,Uruguay,2982,P Fontana,30,8,1,sky high,6,11,right,13,13,,True,True,out,
+17,Uruguay,2623,M Silvestri,21,1,0,sky high,4,11,two footed,12,12,,True,True,out,
+17,Uruguay,2785,F Testa,20,3,1,could be worse,0,11,right,14,14,,True,True,out,
+17,Uruguay,2591,C Longo,22,5,0,worried,0,11,two footed,5,5,,True,True,out,
+17,Uruguay,2746,F Caruso,22,6,1,tearful,6,12,left,13,13,,True,True,out,
+17,Uruguay,2722,E Russo,21,0,0,shaky,12,12,left,2,2,,True,True,out,
+17,Uruguay,2833,A Martinelli,21,0,0,phenomenal,4,13,left,14,14,,True,True,out,
+17,Uruguay,2683,M Ferraro,23,13,4,tearful,0,13,left,13,13,,True,True,out,
+17,Uruguay,2741,L Barbieri,20,0,0,ok,2,13,right,14,14,,True,True,out,
+17,Uruguay,2649,A Marino,30,2,0,very confident,6,13,right,13,13,,True,True,out,
+17,Uruguay,3058,B Rizzo,23,4,1,average,10,13,left,13,13,,True,True,out,
+17,Uruguay,2923,M Ferraro,24,2,0,lacking,10,13,two footed,11,11,,True,True,out,
+17,Uruguay,3018,S Rizzi,22,5,5,tearful,14,13,two footed,7,7,,True,True,out,
+17,Uruguay,3036,P Palmieri,21,0,0,brimming,8,13,right,13,13,,True,True,out,
+18,North Korea,3059,F Lombardi,29,10,0,acceptable,12,0,right,14,14,selected,True,False,XI,0
+18,North Korea,3052,G Gallo,27,10,0,none,14,2,left,14,14,selected,True,False,XI,2
+18,North Korea,2699,P Monti,27,36,1,bold,0,2,right,14,14,selected,True,False,XI,2
+18,North Korea,2604,B Ferri,24,11,0,demoralised,0,3,left,14,14,selected,True,False,XI,3
+18,North Korea,2929,B Valentini,28,34,1,average,6,4,right,14,14,selected,True,False,XI,4
+18,North Korea,2675,R Lombardo,26,23,0,ebullient,12,7,left,14,14,selected,True,False,XI,10
+18,North Korea,2680,A Marchetti,23,7,0,nervous,0,8,right,14,14,selected,True,False,XI,11
+18,North Korea,2700,G Cattaneo,28,47,3,overawed,8,5,right,14,14,selected,True,False,XI,5
+18,North Korea,2848,B Grasso,25,6,0,brimming,0,1,left,14,14,selected,True,False,XI,6
+18,North Korea,2891,L Bruno,31,20,2,none,12,12,right,14,14,selected,True,False,XI,12
+18,North Korea,2575,G Mancini,29,26,8,none,6,13,left,14,14,selected,True,False,XI,13
+18,North Korea,2875,D Guerra,33,16,0,none,8,0,left,10,10,on the bench,True,False,bench,0
+18,North Korea,2586,F Caruso,29,53,0,anxious,2,2,right,6,6,on the bench,True,False,bench,2
+18,North Korea,2829,G Martini,24,9,0,scared,6,3,left,14,14,on the bench,True,False,bench,3
+18,North Korea,2777,F Farina,28,8,0,demoralised,0,4,right,1,1,on the bench,True,False,bench,4
+18,North Korea,3005,E Fabbri,24,19,0,none,8,5,right,6,6,on the bench,True,False,bench,5
+18,North Korea,2732,G Gallo,27,2,0,confident,6,1,right,5,5,on the bench,True,False,bench,6
+18,North Korea,2954,L Montanari,29,12,1,not bad,0,9,right,5,5,on the bench,True,False,bench,9
+18,North Korea,2905,M Rinaldi,19,1,0,lacking,2,12,left,4,4,on the bench,True,False,bench,12
+18,North Korea,2771,L Sala,23,7,3,nervous,14,13,two footed,6,6,on the bench,True,False,bench,13
+18,North Korea,2900,C Moretti,26,5,0,assured,6,0,right,14,14,,True,True,out,
+18,North Korea,2763,M Ferraro,27,0,0,shaky,2,0,right,3,3,,True,True,out,
+18,North Korea,2862,D Amato,31,0,0,demoralised,10,0,right,12,12,,True,True,out,
+18,North Korea,2937,F Farina,27,0,0,below par,0,0,right,2,2,,True,True,out,
+18,North Korea,3057,E Giordano,37,12,0,tearful,6,0,right,10,10,,True,True,out,
+18,North Korea,2928,B Grasso,33,8,0,positive,2,0,right,9,9,,True,True,out,
+18,North Korea,2737,E Giordano,19,0,0,worried,6,1,left,13,13,,True,True,out,
+18,North Korea,2582,P Fontana,29,0,0,phenomenal,6,1,right,13,13,,True,True,out,
+18,North Korea,2723,E Ferrari,30,0,0,anxious,4,1,two footed,7,7,,True,True,out,
+18,North Korea,2708,A Carbone,18,0,0,not bad,6,1,right,5,5,,True,True,out,
+18,North Korea,2809,A Marino,28,0,0,positive,6,1,left,6,6,,True,True,out,
+18,North Korea,2801,S Rossi,20,0,0,lacking,6,2,right,13,13,,True,True,out,
+18,North Korea,2697,F Farina,25,8,0,average,4,2,right,13,13,,True,True,out,
+18,North Korea,2580,C Moretti,18,0,0,phenomenal,2,2,two footed,12,12,,True,True,out,
+18,North Korea,2914,D Vitale,20,0,0,shaky,0,2,left,14,14,,True,True,out,
+18,North Korea,2972,G Gallo,24,2,0,very confident,12,2,right,11,11,,True,True,out,
+18,North Korea,2647,C Colombo,24,10,1,shaky,6,2,left,8,8,,True,True,out,
+18,North Korea,2896,S Costa,31,32,0,shaky,0,2,left,8,8,,True,True,out,
+18,North Korea,2933,D Gatti,22,4,0,worried,2,3,left,7,7,,True,True,out,
+18,North Korea,2619,P Monti,22,0,0,jocular,6,3,left,14,14,,True,True,out,
+18,North Korea,2931,L Sala,25,19,0,overawed,8,3,left,14,14,,True,True,out,
+18,North Korea,2707,G Pellegrino,32,36,0,tearful,2,3,left,10,10,,True,True,out,
+18,North Korea,2637,A Bernardi,32,3,0,not bad,12,4,right,5,5,,True,True,out,
+18,North Korea,2779,P Monti,25,2,0,positive,12,4,right,9,9,,True,True,out,
+18,North Korea,2974,L De Luca,22,0,0,none,4,4,right,14,14,,True,True,out,
+18,North Korea,2832,M Gentile,25,0,0,anxious,14,4,right,13,13,,True,True,out,
+18,North Korea,3056,S Costa,34,41,0,overawed,10,4,right,7,7,,True,True,out,
+18,North Korea,2985,M Rinaldi,31,6,0,none,8,4,right,6,6,,True,True,out,
+18,North Korea,2764,B Ferri,19,0,0,unbeatable,6,4,right,13,13,,True,True,out,
+18,North Korea,2861,F Morelli,21,0,0,tentative,12,5,right,14,14,,True,True,out,
+18,North Korea,3007,C Marini,29,0,0,tentative,10,5,left,9,9,,True,True,out,
+18,North Korea,2576,S Costa,28,1,0,demoralised,8,5,two footed,13,13,,True,True,out,
+18,North Korea,2956,P Palmieri,30,26,0,demoralised,2,5,left,10,10,,True,True,out,
+18,North Korea,3032,B Rossetti,31,2,0,below par,0,5,right,13,13,,True,True,out,
+18,North Korea,2728,F Ricci,21,0,0,unbeatable,2,5,left,7,7,,True,True,out,
+18,North Korea,2945,F Testa,26,4,0,assured,4,5,right,7,7,,True,True,out,
+18,North Korea,3041,S Rossi,31,28,2,not bad,14,6,right,8,8,,True,True,out,
+18,North Korea,2893,F Conti,30,13,1,anxious,14,6,left,7,7,,True,True,out,
+18,North Korea,2769,B Valentini,18,0,0,nervous,0,6,right,13,13,,True,True,out,
+18,North Korea,3023,M Silvestri,29,5,0,fine,10,6,right,10,10,,True,True,out,
+18,North Korea,2984,V Mariani,32,4,0,positive,0,7,left,10,10,,True,True,out,
+18,North Korea,2640,B De Rosa,23,0,0,none,8,7,left,9,9,,True,True,out,
+18,North Korea,2750,G Leone,32,15,0,shaky,0,7,left,5,5,,True,True,out,
+18,North Korea,2810,D Greco,22,2,0,below par,6,7,two footed,4,4,,True,True,out,
+18,North Korea,2768,B Grasso,23,0,0,jocular,6,7,left,7,7,,True,True,out,
+18,North Korea,2868,A Carbone,19,0,0,positive,6,8,right,14,14,,True,True,out,
+18,North Korea,2806,A Romano,19,0,0,phenomenal,4,8,right,14,14,,True,True,out,
+18,North Korea,2713,A Caputo,24,4,0,very confident,4,8,right,11,11,,True,True,out,
+18,North Korea,2775,M Palumbo,20,0,0,confident,0,8,right,14,14,,True,True,out,
+18,North Korea,2655,G Mancini,21,0,0,positive,2,8,right,11,11,,True,True,out,
+18,North Korea,2643,E Ferrari,30,4,0,shaky,6,8,right,14,14,,True,True,out,
+18,North Korea,2911,C Longo,22,0,0,could be worse,2,8,right,13,13,,True,True,out,
+18,North Korea,2627,G Pellegrino,22,1,0,concerned,8,8,right,12,12,,True,True,out,
+18,North Korea,2971,L Bruno,20,0,0,bold,0,9,left,7,7,,True,True,out,
+18,North Korea,2932,M De Angelis,23,0,0,assured,12,9,left,7,7,,True,True,out,
+18,North Korea,2863,M Silvestri,20,0,0,demoralised,6,9,left,12,12,,True,True,out,
+18,North Korea,2685,E Fabbri,25,7,1,concerned,2,9,right,6,6,,True,True,out,
+18,North Korea,2930,C Messina,31,13,1,overawed,0,7,left,8,8,,True,True,out,
+18,North Korea,2659,F Lombardi,21,1,0,positive,4,9,left,12,12,,True,True,out,
+18,North Korea,2702,D Amato,24,1,0,worried,8,1,right,13,13,,True,True,out,
+18,North Korea,2709,G Giuliani,31,1,0,below par,2,10,left,10,10,,True,True,out,
+18,North Korea,2870,A Benedetti,21,0,0,fine,6,10,left,7,7,,True,True,out,
+18,North Korea,2987,A Ferrara,22,0,0,positive,6,10,left,7,7,,True,True,out,
+18,North Korea,2907,A Ferrara,23,0,0,phenomenal,14,10,left,7,7,,True,True,out,
+18,North Korea,2762,G Villa,28,1,0,demoralised,2,10,left,10,10,,True,True,out,
+18,North Korea,2644,A Esposito,24,4,1,average,2,10,left,7,7,,True,True,out,
+18,North Korea,2785,F Testa,20,3,1,could be worse,0,11,right,13,13,,True,True,out,
+18,North Korea,2591,C Longo,22,5,0,scared,0,11,two footed,6,6,,True,True,out,
+18,North Korea,2982,P Fontana,30,8,1,unbeatable,6,11,right,13,13,,True,True,out,
+18,North Korea,2623,M Silvestri,21,1,0,unbeatable,4,11,two footed,11,11,,True,True,out,
+18,North Korea,2722,E Russo,21,0,0,nervous,12,12,left,2,2,,True,True,out,
+18,North Korea,2746,F Caruso,22,6,1,terrified,6,12,left,14,14,,True,True,out,
+18,North Korea,2923,M Ferraro,24,2,0,lacking,10,13,two footed,11,11,,True,True,out,
+18,North Korea,3058,B Rizzo,23,4,1,average,10,13,left,13,13,,True,True,out,
+18,North Korea,3036,P Palmieri,21,0,0,brimming,8,13,right,14,14,,True,True,out,
+18,North Korea,3018,S Rizzi,22,5,5,overawed,14,13,two footed,7,7,,True,True,out,
+18,North Korea,2683,M Ferraro,23,13,4,scared,0,13,left,13,13,,True,True,out,
+18,North Korea,2833,A Martinelli,21,0,0,sky high,4,13,left,14,14,,True,True,out,
+18,North Korea,2649,A Marino,30,2,0,bold,6,13,right,12,12,,True,True,out,
+18,North Korea,2741,L Barbieri,20,0,0,average,2,13,right,13,13,,True,True,out,
