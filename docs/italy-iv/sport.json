@@ -1,0 +1,19 @@
+{
+  "headline": "Italy won both qualifying groups but went out in the group stage at both tournaments.",
+  "seasons": {
+    "2040": {
+      "competition": "European Championship",
+      "place": "First",
+      "result": "Italy qualified unbeaten.",
+      "group": "Fourth with one point.",
+      "note": ""
+    },
+    "2042": {
+      "competition": "World Cup",
+      "place": "First",
+      "result": "Italy qualified two points ahead of Belgium.",
+      "group": "Third with three points.",
+      "note": "Ivory Coast also had three points and the same goals for and against. The table placed Italy below them without explaining the tiebreak."
+    }
+  }
+}

@@ -1,5 +1,31 @@
 # Italy · The trainer’s notebook
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy missed Euro 2028 and went out in the 2030 World Cup group stage.**
+
+### 2028 European Championship
+
+**Qualifying** · Second with 8 points (3–2–1). Italy did not qualify. France also earned eight points and finished first.
+
+**Friendlies** · 3–3–9 in 15 games.
+
+### 2030 World Cup
+
+**Qualifying** · Second with 7 points (3–1–2). Italy qualified behind France.
+
+**Finals group** · Eliminated with three points. [Brazil 1–0](37.md), [Israel 1–1](38.md), [Germany 1–2](39.md).
+
+Italy were second after their last match, with Brazil and Israel still to play each other. Career history confirms elimination. The captured table does not show the final order.
+
+**Friendlies** · 1–4–4 in 9 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [Download the interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2028-2030/docs/italy/Italy.html) · [Results](results.csv) · [Decision log](decisions.csv) · [Screenshots](shots) · [Raw logs](logs)
 
 **39 matches · 697 decision stops · 109 substitutions · 14 Italy injuries**

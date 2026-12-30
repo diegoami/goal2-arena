@@ -1,5 +1,21 @@
 # Italy V · Who takes the next run?
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy missed Euro 2044 by one point. Greece won the qualifying group.**
+
+### 2044 European Championship
+
+**Qualifying** · Second with 7 points (3–1–2). Italy did not reach the finals. Greece earned eight points, Scotland six and Turkey three.
+
+**Friendlies** · 4–6–5 in 15 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [First cycle](../italy) · [Second cycle](../italy-ii) · [Third cycle](../italy-iii) · [Report IV](../italy-iv) · [Interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2044/docs/italy-v/Italy.html) · [Match log](#match-log) · [Trainer source and tests](trainer) · [Screenshots](shots)
 
 **21 matches · 687 decision stops · 75 substitutions · 4 Italian injuries**
