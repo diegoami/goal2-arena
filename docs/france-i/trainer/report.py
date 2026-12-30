@@ -24,6 +24,7 @@ for i,e in rows():
   md.append("**Energy planning.** "+("Next in order — "+", ".join(upcoming) if upcoming else "No further confirmed fixture used")+". Rotation weight "+str(load['weight'])+".")
   md.append("Held out of the immediate-form XI — "+(', '.join(map(describe,rot['rested'])) or 'none')+".")
   md.append("Started instead — "+(', '.join(map(describe,rot['started'])) or 'unchanged')+".")
+ if p['formation']=='4-3-3':md.append('The trainer labels LW–CF–RW as 4-3-3. The desktop counts the wingers in midfield and displays 4-5-1.')
  md.append('**Opponent orders** · '+', '.join(p['scout']['rows'].values()))
  md.append('**France** · '+', '.join(label[int(p['team'][str(j)])] for j,label in enumerate([('stay back','push forward'),('keep ball','quick pass'),('short','long'),('avoid injury','hard tackling'),('half pitch','full pitch'),('sag back','stand ground'),('play safe','offside trap'),('zonal','man to man')],1)))
  md.append('**Formation comparison** · '+ ' · '.join(f'{shape} ({rating:.1f})' for shape,rating in sorted(p['scores'].items(),key=lambda x:-x[1]))+'. Higher scores reflect the trainer’s preferences, not predicted win probabilities.')
