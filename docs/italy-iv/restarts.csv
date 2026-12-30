@@ -1,0 +1,71 @@
+match,decision,minute,restart,offered,chosen,player,changed,criterion,rating
+1,15,64,goal kick,2586,2760,A Marchetti,True,kicking,21
+2,62,86,goal kick,2896,2597,A Coppola,True,kicking,23
+3,79,51,goal kick,2807,2597,A Coppola,True,kicking,23
+3,99,83,goal kick,2597,2597,A Coppola,False,kicking,23
+4,107,13,goal kick,2807,2597,A Coppola,True,kicking,23
+4,117,57,goal kick,2597,2597,A Coppola,False,kicking,23
+4,131,81,corner,2707,2962,E Russo,True,crossing,22
+6,37,24,goal kick,2929,2894,L De Luca,True,kicking,22
+6,63,83,goal kick,2894,2597,A Coppola,True,kicking,23
+8,128,66,free kick,2700,2752,M Gentile,True,shooting,21
+9,136,16,goal kick,2700,2760,A Marchetti,True,kicking,21
+9,139,41,free kick,2993,2993,A Martinelli,False,shooting,21
+10,167,31,corner,2641,2603,M Ferraro,True,crossing,23
+11,191,18,corner,2993,2759,R D'Angelo,True,crossing,23
+11,193,26,goal kick,2597,2597,A Coppola,False,kicking,23
+11,197,57,goal kick,2597,2597,A Coppola,False,kicking,23
+12,221,41,free kick,2700,2797,A Bernardi,True,shooting,22
+12,233,69,goal kick,2597,2597,A Coppola,False,kicking,23
+12,235,76,goal kick,2597,2597,A Coppola,False,kicking,23
+13,250,19,goal kick,2929,2760,A Marchetti,True,kicking,21
+14,284,73,free kick,2612,2612,M De Angelis,False,shooting,21
+14,296,76,corner,2603,2603,M Ferraro,False,crossing,23
+14,299,77,corner,2603,2603,M Ferraro,False,crossing,23
+15,335,72,goal kick,2896,2760,A Marchetti,True,kicking,21
+16,365,68,penalty,2700,2641,S Rossi,True,penalties,20
+16,368,76,goal kick,2929,2760,A Marchetti,True,kicking,21
+17,387,17,corner,2678,2641,S Rossi,True,crossing,23
+17,388,18,corner,2641,2641,S Rossi,False,crossing,23
+18,424,36,free kick,2820,3043,E Ferrari,True,shooting,23
+18,425,37,corner,2953,2641,S Rossi,True,crossing,23
+18,426,37,corner,2641,2641,S Rossi,False,crossing,23
+18,445,80,free kick,2820,2678,V De Santis,True,shooting,22
+19,452,14,goal kick,2597,2597,A Coppola,False,kicking,23
+19,453,14,goal kick,2597,2597,A Coppola,False,kicking,23
+19,454,19,goal kick,2597,2597,A Coppola,False,kicking,23
+19,455,24,goal kick,2597,2597,A Coppola,False,kicking,23
+19,456,29,goal kick,2597,2597,A Coppola,False,kicking,23
+19,478,82,goal kick,2597,2597,A Coppola,False,kicking,23
+21,500,9,goal kick,2597,2597,A Coppola,False,kicking,23
+21,501,9,goal kick,2597,2597,A Coppola,False,kicking,23
+21,508,38,corner,2953,2603,M Ferraro,True,crossing,23
+22,527,30,goal kick,2586,2597,A Coppola,True,kicking,23
+22,546,64,free kick,2891,3043,E Ferrari,True,shooting,22
+23,569,28,goal kick,2896,2896,S Costa,False,kicking,21
+23,580,68,goal kick,2896,2896,S Costa,False,kicking,21
+24,599,8,goal kick,2929,2899,F Lombardi,True,kicking,22
+24,600,12,goal kick,2899,2899,F Lombardi,False,kicking,22
+24,603,31,goal kick,2899,2899,F Lombardi,False,kicking,22
+25,627,45,goal kick,2929,2760,A Marchetti,True,kicking,21
+25,644,68,goal kick,2586,2586,F Caruso,False,kicking,22
+27,701,9,free kick,2700,2612,M De Angelis,True,shooting,21
+28,726,29,corner,3022,2838,V De Santis,True,crossing,23
+28,728,30,corner,2838,2838,V De Santis,False,crossing,23
+28,729,30,corner,2838,2838,V De Santis,False,crossing,23
+28,744,67,goal kick,2899,2899,F Lombardi,False,kicking,22
+30,785,24,corner,2962,2962,E Russo,False,crossing,22
+31,817,57,free kick,2700,2678,V De Santis,True,shooting,22
+32,832,15,corner,2982,2597,A Coppola,True,crossing,21
+33,877,63,goal kick,2586,2586,F Caruso,False,kicking,22
+34,916,57,penalty,2896,2586,F Caruso,True,penalties,18
+34,934,87,goal kick,2896,2899,F Lombardi,True,kicking,22
+36,994,34,goal kick,2586,2899,F Lombardi,True,kicking,22
+36,1001,59,goal kick,2899,2899,F Lombardi,False,kicking,22
+36,1018,85,goal kick,2699,2597,A Coppola,True,kicking,23
+38,1056,39,goal kick,2929,2597,A Coppola,True,kicking,23
+38,1057,45,goal kick,2597,2597,A Coppola,False,kicking,23
+38,1066,61,goal kick,2597,2597,A Coppola,False,kicking,23
+38,1068,71,goal kick,2597,2597,A Coppola,False,kicking,23
+38,1070,76,goal kick,2597,2597,A Coppola,False,kicking,23
+39,1079,26,goal kick,2929,2597,A Coppola,True,kicking,23

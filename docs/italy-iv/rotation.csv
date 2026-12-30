@@ -1,0 +1,40 @@
+match,opponent,changed,retained,previous_unavailable,previous_tired,players_out,players_in
+1,Belgium,,0,0,0,,F Caruso | A Serra | F Farina | E Russo | P Monti | L Grassi | A Marchetti | D Gatti | E Russo | F Ricci | E Ferrari
+2,Switzerland,8,3,0,2,F Caruso | A Serra | F Farina | E Russo | P Monti | L Grassi | D Gatti | F Ricci,D Vitale | A Coppola | M Ferraro | A Bernardi | L Sanna | G Cattaneo | R D'Angelo | S Costa
+3,Portugal,6,5,0,2,D Vitale | M Ferraro | A Bernardi | L Sanna | G Cattaneo | S Costa,A Serra | G Pellegrino | C Colombo | F Lombardi | F Ricci | S Costa
+4,France,4,7,0,1,A Serra | A Marchetti | F Ricci | S Costa,F Caruso | G Cattaneo | L Galli | F Conti
+5,Luxembourg,7,4,0,3,F Caruso | A Coppola | G Cattaneo | R D'Angelo | L Galli | F Conti | E Russo,A Serra | L Grassi | F Parisi | V De Santis | L De Luca | D Amato | S Costa
+6,Yugoslavia,3,8,0,1,F Parisi | C Colombo | S Costa,L Sanna | R D'Angelo | B Valentini
+7,Eire,4,7,0,2,A Serra | L Grassi | F Lombardi | B Valentini,A Coppola | G Cattaneo | A Marchetti | M Silvestri
+8,Luxembourg,6,5,0,3,A Coppola | G Pellegrino | L De Luca | D Amato | M Silvestri | E Ferrari,G Martini | M Ferraro | M De Angelis | M Gentile | F Lombardi | S Costa
+9,Greece,5,6,0,2,G Martini | M Ferraro | M De Angelis | M Gentile | F Lombardi,G Villa | L Grassi | A Romano | A Martinelli | L Montanari
+10,Austria,8,3,0,4,G Villa | G Cattaneo | R D'Angelo | A Marchetti | V De Santis | A Romano | A Martinelli | L Montanari,D Vitale | M Ferraro | M Silvestri | S Rossi | L De Luca | F Lombardi | E Russo | E Ferrari
+11,Austria,7,4,0,3,D Vitale | M Ferraro | M Silvestri | S Rossi | L Grassi | F Lombardi | S Costa,A Coppola | G Cattaneo | R D'Angelo | A Marchetti | F Conti | A Caputo | A Martinelli
+12,Switzerland,5,6,0,4,R D'Angelo | F Conti | A Caputo | A Martinelli | E Ferrari,G Martini | M Ferraro | M De Angelis | A Bernardi | D Gatti
+13,R.C.S,9,2,1,5,A Coppola | M Ferraro | M De Angelis | L Sanna | G Cattaneo | A Bernardi | D Gatti | L De Luca | E Russo,M Silvestri | P Monti | C Colombo | C Colombo | V De Santis | B Valentini | D Amato | M Silvestri | E Ferrari
+14,Norway,10,1,0,5,G Martini | P Monti | C Colombo | A Marchetti | C Colombo | V De Santis | B Valentini | D Amato | M Silvestri | E Ferrari,D Vitale | M Ferraro | M De Angelis | L Montanari | L Sanna | F Parisi | L De Luca | S Costa | A Romano | S Costa
+15,Finland,8,3,0,3,D Vitale | M De Angelis | M Silvestri | L Montanari | F Parisi | L De Luca | A Romano | S Costa,E Russo | R Lombardo | V De Santis | P Monti | G Cattaneo | M Gentile | A Marchetti | S Rossi
+16,Spain,6,5,0,1,M Ferraro | E Russo | R Lombardo | V De Santis | M Gentile | S Costa,D Vitale | P Palmieri | S Rossi | B Valentini | E Russo | A Martinelli
+17,Albania,9,2,0,4,D Vitale | P Palmieri | P Monti | G Cattaneo | A Marchetti | B Valentini | E Russo | A Martinelli | S Rossi,F Caruso | A Serra | V De Santis | L Grassi | G Pellegrino | M Gentile | L De Luca | D Amato | S Costa
+18,Turkey,6,5,0,5,A Serra | L Sanna | G Pellegrino | M Gentile | D Amato | S Costa,A Coppola | G Cattaneo | C Colombo | C Moretti | A Caputo | E Ferrari
+19,Portugal,4,7,0,4,V De Santis | C Colombo | C Moretti | L De Luca,M Ferraro | R D'Angelo | A Marchetti | E Giordano
+20,Wales,0,11,0,1,,
+21,Germany,1,10,0,0,S Rossi,M De Angelis
+22,Switzerland,3,8,0,0,G Cattaneo | L Grassi | R D'Angelo,A Serra | G Leone | E Russo
+23,Russia,7,4,0,5,F Caruso | A Serra | A Coppola | M Ferraro | G Leone | A Marchetti | E Ferrari,P Monti | G Cattaneo | L Grassi | S Costa | B Valentini | A Romano | S Rossi
+24,Eire,6,5,0,3,M De Angelis | P Monti | G Cattaneo | L Grassi | S Costa | A Romano,A Serra | M Ferraro | S Rossi | A Marchetti | F Lombardi | E Ferrari
+25,England,8,3,0,4,A Serra | M Ferraro | S Rossi | F Lombardi | A Caputo | E Russo | E Ferrari | E Giordano,E Russo | P Monti | G Cattaneo | G Pellegrino | C Colombo | M Gentile | C Colombo | D Amato
+26,Romania,7,4,0,1,E Russo | G Cattaneo | C Colombo | M Gentile | B Valentini | D Amato | S Rossi,F Caruso | A Coppola | M Ferraro | G Leone | V De Santis | P Palmieri | A Romano
+27,Belgium,8,3,0,4,F Caruso | A Coppola | P Monti | G Pellegrino | G Leone | C Colombo | V De Santis | P Palmieri,M De Angelis | R Lombardo | G Cattaneo | L Grassi | S Costa | F Lombardi | L Montanari | E Giordano
+28,Cyprus,8,3,0,5,M Ferraro | M De Angelis | R Lombardo | G Cattaneo | A Marchetti | S Costa | L Montanari | E Giordano,G Pellegrino | G Leone | C Colombo | V De Santis | L De Luca | P Palmieri | D Amato | S Costa
+29,Eire,8,3,0,2,L Grassi | G Pellegrino | G Leone | V De Santis | L De Luca | P Palmieri | D Amato | S Costa,F Caruso | D Vitale | A Coppola | M De Angelis | G Cattaneo | C Colombo | A Martinelli | S Rossi
+30,Belgium,6,5,0,2,D Vitale | A Coppola | M De Angelis | C Colombo | A Romano | A Martinelli,R D'Angelo | G Leone | L Bruno | S Costa | E Russo | E Ferrari
+31,Cyprus,8,3,0,4,R D'Angelo | G Leone | C Colombo | L Bruno | F Lombardi | E Russo | S Rossi | E Ferrari,A Coppola | V De Santis | L Grassi | G Pellegrino | M Gentile | C Messina | D Amato | E Giordano
+32,Uruguay,8,3,1,4,V De Santis | G Cattaneo | L Grassi | G Pellegrino | M Gentile | C Messina | D Amato | E Giordano,G Villa | D Guerra | L Bruno | L Sala | P Palmieri | A Romano | P Fontana | S Rossi
+33,Hong Kong,7,4,0,1,A Coppola | G Villa | L Bruno | P Palmieri | A Romano | P Fontana | S Rossi,G Mancini | M De Angelis | G Cattaneo | V De Santis | F Conti | M Silvestri | S Costa
+34,Brazil,8,3,1,4,G Mancini | M De Angelis | G Cattaneo | V De Santis | F Conti | L Sala | M Silvestri | S Costa,A Coppola | S Rossi | L Grassi | G Pellegrino | E Russo | A Romano | E Fabbri | D Amato
+35,Algeria,7,4,0,4,A Coppola | S Rossi | L Grassi | G Pellegrino | S Costa | A Romano | D Amato,R Lombardo | F Lombardi | L Sala | P Fontana | M Silvestri | E Ferrari | S Costa
+36,Germany,6,5,0,1,D Guerra | L Sala | E Russo | P Fontana | M Silvestri | E Ferrari,A Serra | M Ferraro | M De Angelis | G Pellegrino | A Romano | E Giordano
+37,Ivory Coast,7,4,0,5,F Caruso | A Serra | M Ferraro | A Romano | E Fabbri | S Costa | E Giordano,A Coppola | V De Santis | P Monti | M Gentile | C Colombo | B Valentini | P Palmieri
+38,Venezuela,1,10,0,0,V De Santis,M Ferraro
+39,Sweden,2,9,0,0,M Ferraro | M De Angelis,V De Santis | G Leone

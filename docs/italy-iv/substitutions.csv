@@ -1,0 +1,109 @@
+match,opponent,minute,decision,outgoing,incoming,post,natural,direct,energy_off,energy_on,injured,booked,budget
+1,Belgium,76,19,E Ferrari,M Gentile,13,13,True,8,14,False,False,4
+1,Belgium,76,21,F Ricci,L Galli,8,8,True,8,14,False,False,3
+1,Belgium,76,22,A Serra,P Palmieri,5,5,True,8,14,False,False,2
+1,Belgium,76,23,D Gatti,R D'Angelo,7,7,True,8,13,False,False,1
+1,Belgium,87,33,A Marchetti,S Costa,2,2,True,7,13,False,False,0
+2,Switzerland,72,59,E Ferrari,M Gentile,13,13,True,8,14,False,False,1
+3,Portugal,77,91,S Costa,L Barbieri,4,4,True,8,14,False,False,4
+3,Portugal,77,92,F Ricci,L Galli,8,8,True,8,14,False,False,3
+3,Portugal,77,93,R D'Angelo,D Gatti,7,7,True,8,14,False,False,2
+3,Portugal,77,94,A Serra,P Palmieri,5,5,True,8,14,False,False,1
+4,France,78,124,E Ferrari,A Bernardi,13,13,True,8,14,False,False,4
+4,France,78,125,L Galli,V De Santis,8,8,True,8,14,False,False,3
+4,France,78,126,R D'Angelo,F Parisi,7,7,True,8,14,False,False,2
+4,France,78,127,A Coppola,S Costa,4,4,True,8,14,False,False,1
+5,Luxembourg,78,23,S Costa,B Valentini,4,4,True,8,14,False,False,1
+6,Yugoslavia,78,55,E Ferrari,A Romano,13,13,True,7,14,False,False,4
+6,Yugoslavia,78,56,B Valentini,A Coppola,4,4,True,7,14,False,False,3
+6,Yugoslavia,78,57,F Lombardi,A Marchetti,2,2,True,8,14,False,False,2
+6,Yugoslavia,78,58,R D'Angelo,F Parisi,7,7,True,8,14,False,False,1
+7,Eire,69,86,L De Luca,F Lombardi,2,2,True,8,14,False,False,4
+7,Eire,76,92,E Ferrari,M Gentile,13,13,True,8,14,False,False,3
+7,Eire,76,93,A Coppola,S Costa,4,4,True,8,14,False,False,2
+7,Eire,89,100,R D'Angelo,D Gatti,7,7,True,8,14,False,False,1
+7,Eire,89,101,G Pellegrino,G Martini,3,3,True,8,12,False,False,0
+8,Luxembourg,65,125,F Lombardi,L Montanari,2,2,True,8,14,False,False,1
+9,Greece,69,144,L Montanari,F Lombardi,2,2,True,8,14,False,False,4
+9,Greece,69,145,G Cattaneo,M Silvestri,5,5,True,8,14,False,False,3
+9,Greece,77,155,S Costa,L Barbieri,4,4,True,8,14,False,False,2
+9,Greece,77,156,A Romano,P Palmieri,13,13,True,8,14,False,False,1
+10,Austria,77,182,F Lombardi,F Caruso,2,2,True,7,14,False,False,1
+11,Austria,66,206,A Marchetti,P Monti,2,2,True,8,14,False,False,1
+12,Switzerland,64,230,A Marchetti,F Lombardi,2,2,True,8,14,False,False,1
+12,Switzerland,92,240,D Gatti,F Parisi,7,7,True,7,14,False,False,0
+13,R.C.S,57,257,A Marchetti,S Costa,2,2,True,8,14,False,False,4
+13,R.C.S,86,267,E Ferrari,A Romano,13,13,True,7,13,False,False,3
+13,R.C.S,86,268,G Martini,A Caputo,3,3,True,7,12,False,False,2
+14,Norway,76,288,A Romano,E Ferrari,13,13,True,7,14,False,False,4
+14,Norway,76,289,S Costa,S Barone,4,4,True,8,14,False,False,3
+14,Norway,76,290,S Costa,F Lombardi,2,2,True,8,14,False,False,2
+14,Norway,76,291,F Parisi,D Gatti,7,7,True,8,14,False,False,1
+14,Norway,83,304,M Silvestri,A Serra,5,5,True,7,14,False,False,0
+15,Finland,63,332,M Ferraro,L Galli,8,8,True,8,14,False,False,4
+15,Finland,79,339,M Gentile,P Palmieri,13,13,True,8,14,False,False,3
+15,Finland,79,340,R Lombardo,R D'Angelo,7,7,True,8,14,False,False,2
+15,Finland,79,341,E Russo,E Russo,12,12,True,8,14,False,False,1
+16,Spain,77,372,B Valentini,S Costa,4,4,True,8,14,False,False,4
+16,Spain,77,373,A Marchetti,L De Luca,2,2,True,8,14,False,False,3
+16,Spain,77,374,D Vitale,G Pellegrino,3,3,True,8,14,False,False,2
+16,Spain,77,375,P Palmieri,M Gentile,13,13,True,8,13,False,False,1
+17,Albania,75,408,S Costa,A Coppola,4,4,True,8,14,False,False,4
+17,Albania,75,409,G Pellegrino,D Vitale,3,3,True,8,14,False,False,3
+18,Turkey,67,432,E Ferrari,A Romano,13,13,True,8,14,False,False,4
+18,Turkey,67,433,L De Luca,A Marchetti,2,2,True,8,14,False,False,3
+18,Turkey,67,434,G Cattaneo,P Palmieri,5,5,True,8,14,False,False,2
+18,Turkey,67,435,A Coppola,S Costa,4,4,True,8,13,False,False,1
+19,Portugal,76,475,G Cattaneo,V De Santis,9,9,True,1,4,False,False,1
+22,Switzerland,44,535,M Ferraro,V De Santis,8,8,True,10,12,False,True,4
+22,Switzerland,62,544,M De Angelis,L Bruno,12,12,True,8,11,False,False,3
+22,Switzerland,71,551,E Ferrari,M Gentile,13,13,True,8,13,False,False,2
+22,Switzerland,71,552,G Leone,C Messina,7,7,True,8,13,False,False,1
+23,Russia,80,585,P Monti,L De Luca,2,2,True,7,14,False,False,4
+23,Russia,80,586,A Romano,P Palmieri,13,13,True,8,14,False,False,3
+23,Russia,80,587,A Caputo,G Pellegrino,3,3,True,8,14,False,False,2
+23,Russia,80,588,M De Angelis,E Russo,12,12,True,8,14,False,False,1
+24,Eire,85,612,B Valentini,A Coppola,4,4,True,7,14,False,False,1
+24,Eire,85,613,F Lombardi,P Monti,2,2,True,7,14,False,False,0
+25,England,57,632,G Cattaneo,P Palmieri,5,5,True,8,14,False,False,4
+25,England,66,641,A Marchetti,F Caruso,2,2,True,8,14,False,False,3
+25,England,77,648,B Valentini,S Costa,4,4,True,7,14,False,False,2
+25,England,77,649,M Gentile,R D'Angelo,13,13,True,8,14,False,False,1
+26,Romania,58,671,P Monti,S Costa,2,2,True,8,14,False,False,4
+26,Romania,71,679,A Romano,E Ferrari,13,13,True,8,14,False,True,3
+26,Romania,71,680,P Palmieri,A Serra,5,5,True,8,14,False,False,2
+26,Romania,71,681,G Leone,F Parisi,7,7,True,8,14,False,False,1
+26,Romania,91,692,A Coppola,A Bernardi,4,4,True,7,14,False,True,0
+27,Belgium,45,707,A Marchetti,P Monti,2,2,True,4,10,False,False,1
+28,Cyprus,58,735,L De Luca,G Gallo,2,2,True,8,14,False,False,1
+28,Cyprus,70,747,S Costa,A Coppola,4,4,True,0,9,True,False,0
+29,Eire,65,774,F Lombardi,L De Luca,2,2,True,8,14,False,False,1
+30,Belgium,69,793,F Lombardi,G Gallo,2,2,True,8,14,False,False,1
+30,Belgium,71,796,G Leone,C Messina,7,7,True,0,14,True,False,0
+31,Cyprus,46,814,F Caruso,F Lombardi,2,2,True,8,14,False,False,1
+32,Uruguay,46,835,P Palmieri,M Silvestri,5,5,True,8,14,False,False,4
+32,Uruguay,65,845,S Costa,A Marchetti,2,2,True,8,14,False,False,3
+32,Uruguay,81,852,A Romano,G Mancini,13,13,True,7,14,False,False,2
+32,Uruguay,81,853,A Coppola,S Costa,4,4,True,7,14,False,False,1
+33,Hong Kong,63,873,G Cattaneo,P Palmieri,5,5,True,8,14,False,False,4
+33,Hong Kong,63,874,M De Angelis,E Russo,12,12,True,9,11,False,True,3
+33,Hong Kong,78,884,S Costa,A Coppola,4,4,True,8,14,False,False,2
+33,Hong Kong,78,885,G Mancini,E Ferrari,13,13,True,8,14,False,False,1
+33,Hong Kong,84,892,L Sala,G Pellegrino,3,3,True,7,13,False,False,0
+34,Brazil,75,925,A Romano,M Gentile,13,13,True,8,14,False,False,4
+34,Brazil,75,926,G Pellegrino,L Sala,3,3,True,8,14,False,False,3
+34,Brazil,75,927,A Coppola,S Costa,4,4,True,8,14,False,False,2
+34,Brazil,75,928,F Caruso,F Lombardi,2,2,True,8,14,False,False,1
+35,Algeria,45,949,L Sala,G Pellegrino,3,3,True,9,14,False,True,4
+35,Algeria,68,960,S Costa,F Farina,4,4,True,8,14,False,False,3
+35,Algeria,80,969,F Caruso,A Marchetti,2,2,True,7,14,False,False,2
+35,Algeria,80,970,E Fabbri,G Cattaneo,5,5,True,8,14,False,False,1
+35,Algeria,85,979,R Lombardo,G Leone,7,7,True,7,12,False,False,0
+36,Germany,73,1007,S Costa,A Coppola,4,4,True,8,14,False,False,4
+36,Germany,73,1008,A Romano,M Gentile,13,13,True,8,14,False,False,3
+36,Germany,73,1009,F Lombardi,P Monti,2,2,True,8,14,False,False,2
+36,Germany,73,1010,G Pellegrino,L Sala,3,3,True,8,14,False,False,1
+36,Germany,91,1024,A Serra,P Palmieri,5,5,True,6,14,False,False,0
+37,Ivory Coast,75,1041,V De Santis,M Ferraro,8,8,True,3,6,False,False,1
+38,Venezuela,46,1058,M Ferraro,V De Santis,8,8,True,6,9,False,False,1
+39,Sweden,82,1096,G Pellegrino,L Sala,3,3,True,8,14,False,False,1

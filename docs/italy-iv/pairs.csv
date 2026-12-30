@@ -1,0 +1,292 @@
+game,opponent,target_id,target,their_post,marker_id,marker,our_post,marking_skill,energy,confirmed,still_named_at_first_stop
+1,Belgium,45,F Medved,3,2968,F Ricci,8,17,13,True,True
+1,Belgium,46,J Emmers,4,2853,D Gatti,7,19,14,True,True
+1,Belgium,47,F Staelens,5,2962,E Russo,9,11,12,True,True
+1,Belgium,48,E V Der Elst,6,2706,L Grassi,6,14,14,True,True
+1,Belgium,57,T Douwen,6,2586,F Caruso,2,18,14,True,True
+1,Belgium,58,C Claeson,9,2596,A Serra,5,21,14,True,True
+1,Belgium,51,P Cz'atynski,13,2760,A Marchetti,2,19,14,True,True
+2,Switzerland,545,C Bickel,3,2603,M Ferraro,8,16,14,True,True
+2,Switzerland,546,T Geiger,4,2759,R D'Angelo,7,17,14,True,True
+2,Switzerland,557,K Koller,7,2637,A Bernardi,4,16,14,True,True
+2,Switzerland,548,S Piffaretti,9,2700,G Cattaneo,5,22,14,True,True
+2,Switzerland,558,S Fehlmann,11,2594,D Vitale,3,19,14,True,True
+2,Switzerland,559,K Dietlin,12,2896,S Costa,2,18,14,True,True
+2,Switzerland,551,R Chapuisat,13,2760,A Marchetti,2,19,14,True,True
+3,Portugal,445,O Rui Barros,5,2962,E Russo,9,11,14,True,True
+3,Portugal,446,G Oceano,6,2596,A Serra,5,21,14,True,True
+3,Portugal,447,V Mendes,7,2968,F Ricci,8,17,14,True,True
+3,Portugal,448,M Rui Filipe,8,2759,R D'Angelo,7,17,14,True,True
+3,Portugal,449,I Xavier,12,2760,A Marchetti,2,19,14,True,True
+3,Portugal,451,K Rui Aguas,13,3056,S Costa,4,20,14,True,True
+3,Portugal,460,W Cadete,13,2899,F Lombardi,2,19,14,True,True
+4,France,216,C Fernandez,5,2962,E Russo,9,11,14,True,True
+4,France,206,B Amoros,6,2893,F Conti,6,14,14,True,True
+4,France,207,L Silvestre,7,2828,L Galli,8,16,14,True,True
+4,France,218,H Garde,8,2759,R D'Angelo,7,17,14,True,True
+4,France,208,D Perez,9,2700,G Cattaneo,5,22,14,True,True
+4,France,210,J Cantona,12,2899,F Lombardi,2,19,14,True,True
+4,France,211,O Papin,13,2586,F Caruso,2,18,14,True,True
+5,Luxembourg,324,A Bossi,3,3022,D Amato,11,11,14,True,True
+5,Luxembourg,335,L D'Hooghe,4,2761,F Parisi,7,19,14,True,True
+5,Luxembourg,326,O Petry,5,2838,V De Santis,9,17,14,True,True
+5,Luxembourg,337,W Courtois,6,2706,L Grassi,6,14,13,True,True
+5,Luxembourg,328,A Theis,10,3056,S Costa,4,20,14,True,True
+5,Luxembourg,329,M Holtz,11,2707,G Pellegrino,3,19,14,True,True
+5,Luxembourg,339,P Rumo,12,2899,F Lombardi,2,19,14,True,True
+5,Luxembourg,340,V Morocutt,13,2894,L De Luca,2,19,14,True,True
+6,Yugoslavia,624,V Hadzibejic,3,3022,D Amato,11,11,14,True,True
+6,Yugoslavia,625,G Jozic,4,2759,R D'Angelo,7,17,14,True,True
+6,Yugoslavia,627,P Mihajlovic,6,2596,A Serra,5,21,14,True,True
+6,Yugoslavia,636,F Prosinecki,6,2706,L Grassi,6,14,14,True,True
+6,Yugoslavia,628,J Katanec,10,2929,B Valentini,4,18,14,True,True
+6,Yugoslavia,629,J Stojkovic,11,2707,G Pellegrino,3,19,14,True,True
+6,Yugoslavia,630,K Pancev,12,2894,L De Luca,2,19,14,True,True
+6,Yugoslavia,631,I Susic,13,2899,F Lombardi,2,19,14,True,True
+7,Eire,144,K Staunton,3,3022,D Amato,11,11,14,True,True
+7,Eire,145,W Irwin,4,2759,R D'Angelo,7,17,14,True,True
+7,Eire,146,I Whelan,5,2838,V De Santis,9,17,14,True,True
+7,Eire,147,A Houghton,6,3023,M Silvestri,6,15,14,True,True
+7,Eire,148,S Sheedy,7,2597,A Coppola,4,22,14,True,True
+7,Eire,156,H Townsend,8,2707,G Pellegrino,3,19,14,True,True
+7,Eire,158,W Quinn,12,2760,A Marchetti,2,19,14,True,True
+7,Eire,160,T Coyne,13,2894,L De Luca,2,19,13,True,True
+8,Luxembourg,324,A Bossi,3,2603,M Ferraro,8,16,14,True,True
+8,Luxembourg,335,L D'Hooghe,4,2759,R D'Angelo,7,17,14,True,True
+8,Luxembourg,326,O Petry,5,2838,V De Santis,9,17,14,True,True
+8,Luxembourg,337,W Courtois,6,2700,G Cattaneo,5,22,14,True,True
+8,Luxembourg,331,H Langers,10,3056,S Costa,4,20,13,True,True
+8,Luxembourg,329,M Holtz,11,2589,G Martini,3,20,14,True,True
+8,Luxembourg,339,P Rumo,12,2760,A Marchetti,2,19,14,True,True
+8,Luxembourg,340,V Morocutt,13,2899,F Lombardi,2,19,13,True,True
+9,Greece,244,A Kalitzakis,3,2993,A Martinelli,11,13,14,True,True
+9,Greece,255,N Karagianis,4,2759,R D'Angelo,7,17,14,True,True
+9,Greece,256,M Sof'opulos,5,2838,V De Santis,9,17,14,True,True
+9,Greece,257,C Kofides,7,3034,L Montanari,2,18,14,True,True
+9,Greece,248,H Tursunides,8,2700,G Cattaneo,5,22,13,True,True
+9,Greece,249,B Tsiantakis,10,3056,S Costa,4,20,14,True,True
+9,Greece,250,J Borbokis,11,2682,G Villa,3,16,14,True,True
+9,Greece,260,T Donis,12,2760,A Marchetti,2,19,14,True,True
+10,Austria,25,D Stoger,5,2962,E Russo,9,11,12,True,True
+10,Austria,26,W Baur,6,2706,L Grassi,6,14,10,True,True
+10,Austria,27,E Artner,7,2603,M Ferraro,8,16,14,True,True
+10,Austria,28,P Prosenik,8,2594,D Vitale,3,19,14,True,True
+10,Austria,38,S Ogris,9,2623,M Silvestri,5,20,14,True,True
+10,Austria,31,W Pf'nberger,13,2899,F Lombardi,2,19,14,True,True
+10,Austria,39,V Polster,13,2894,L De Luca,2,19,14,True,True
+11,Austria,36,B Mahlich,5,2962,E Russo,9,11,10,True,True
+11,Austria,25,D Stoger,5,2893,F Conti,6,14,13,True,True
+11,Austria,27,E Artner,7,2597,A Coppola,4,22,14,True,True
+11,Austria,28,P Prosenik,8,2759,R D'Angelo,7,17,14,True,True
+11,Austria,38,S Ogris,9,2700,G Cattaneo,5,22,14,True,True
+11,Austria,31,W Pf'nberger,13,2894,L De Luca,2,19,14,True,True
+11,Austria,30,E Feirsinger,13,2760,A Marchetti,2,19,13,True,True
+12,Switzerland,555,V Hermann,3,2603,M Ferraro,8,16,14,True,True
+12,Switzerland,546,T Geiger,4,2853,D Gatti,7,19,14,True,True
+12,Switzerland,557,K Koller,7,2597,A Coppola,4,22,14,True,True
+12,Switzerland,548,S Piffaretti,9,2700,G Cattaneo,5,22,14,True,True
+12,Switzerland,558,S Fehlmann,11,2589,G Martini,3,20,14,True,True
+12,Switzerland,559,K Dietlin,12,2894,L De Luca,2,19,14,True,True
+12,Switzerland,560,W Knup,13,2760,A Marchetti,2,19,14,True,True
+13,R.C.S,115,N Hasek,3,2929,B Valentini,4,18,14,True,True
+13,R.C.S,106,L Hapel,4,2727,C Colombo,10,13,14,True,True
+13,R.C.S,107,M Kubic,5,2838,V De Santis,9,17,13,True,True
+13,R.C.S,108,I Nemecek,6,3023,M Silvestri,6,15,14,True,True
+13,R.C.S,109,J Moravcik,9,2623,M Silvestri,5,20,14,True,True
+13,R.C.S,110,B Knoflicek,11,2589,G Martini,3,19,13,True,True
+13,R.C.S,111,P Skuhravy,12,2760,A Marchetti,2,19,12,True,True
+14,Norway,404,E Lydersen,3,2603,M Ferraro,8,16,14,True,True
+14,Norway,405,C Bjornebye,4,2761,F Parisi,7,19,14,True,True
+14,Norway,416,F Halle,5,2634,L Montanari,9,9,14,True,True
+14,Norway,407,C Ingebrisen,6,2896,S Costa,2,18,14,True,True
+14,Norway,408,C Leonharsen,8,2594,D Vitale,3,19,13,True,True
+14,Norway,409,K Rekdal,9,2623,M Silvestri,5,20,14,True,True
+14,Norway,410,L Jakobsen,10,3056,S Costa,4,21,14,True,True
+14,Norway,411,A Fjortoft,13,2894,L De Luca,2,19,14,True,True
+15,Finland,184,E Heikkenen,3,2603,M Ferraro,8,16,12,True,True
+15,Finland,185,N Rinne,4,2675,R Lombardo,7,15,14,True,True
+15,Finland,186,S Petaja,5,2678,V De Santis,9,15,14,True,True
+15,Finland,198,W Rantonen,6,3041,S Rossi,6,12,14,True,True
+15,Finland,188,J Litmanen,9,2700,G Cattaneo,5,22,14,True,True
+15,Finland,199,P Taurianen,12,2760,A Marchetti,2,19,12,True,True
+15,Finland,190,A Jarvinen,13,2699,P Monti,2,18,14,True,True
+15,Finland,200,P Vanhala,13,2896,S Costa,2,18,14,True,True
+16,Spain,505,V Michel,6,3041,S Rossi,6,12,13,True,True
+16,Spain,516,T Hierro,7,2929,B Valentini,4,18,14,True,True
+16,Spain,507,A Toni,8,2594,D Vitale,3,19,14,True,True
+16,Spain,508,M Fonseca,9,2700,G Cattaneo,5,22,14,True,True
+16,Spain,519,I Dominguez,12,2699,P Monti,2,18,14,True,True
+16,Spain,510,B Beguristan,13,2760,A Marchetti,2,19,14,True,True
+16,Spain,520,D Villaroya,13,2962,E Russo,9,11,14,True,True
+17,Albania,5,P Ocelli,5,2678,V De Santis,9,15,14,True,True
+17,Albania,6,M Ferko,6,2706,L Grassi,6,14,14,True,True
+17,Albania,7,S Omuri,7,3056,S Costa,4,21,14,True,True
+17,Albania,8,M Josa,8,2707,G Pellegrino,3,19,14,True,True
+17,Albania,18,O Canaj,12,2894,L De Luca,2,19,14,True,True
+17,Albania,11,W Kola,13,2586,F Caruso,2,18,14,True,True
+17,Albania,20,J Kepa,13,2596,A Serra,5,21,14,True,True
+18,Turkey,564,W Bulent,3,2820,C Moretti,11,16,14,True,True
+18,Turkey,565,L Riza,4,2641,S Rossi,10,13,14,True,True
+18,Turkey,576,R Recep,5,2678,V De Santis,9,15,14,True,True
+18,Turkey,567,V Hakan,7,2597,A Coppola,4,22,14,True,True
+18,Turkey,568,T Unal,8,2953,A Caputo,3,21,14,True,True
+18,Turkey,578,F Mehmet,9,2700,G Cattaneo,5,22,14,True,True
+18,Turkey,570,P Oguz,13,2586,F Caruso,2,18,14,True,True
+18,Turkey,580,I Metin,13,2894,L De Luca,2,19,14,True,True
+19,Portugal,445,O Rui Barros,5,2759,R D'Angelo,9,16,14,True,True
+19,Portugal,456,I Veloso,6,2706,L Grassi,6,14,9,True,True
+19,Portugal,447,V Mendes,7,2603,M Ferraro,8,16,14,True,True
+19,Portugal,448,M Rui Filipe,8,2953,A Caputo,3,21,14,True,True
+19,Portugal,449,I Xavier,12,2586,F Caruso,2,18,12,True,True
+19,Portugal,451,K Rui Aguas,13,2760,A Marchetti,2,19,14,True,True
+19,Portugal,460,W Cadete,13,2700,G Cattaneo,5,22,7,True,True
+20,Wales,615,R Phillips,3,2603,M Ferraro,8,16,14,True,True
+20,Wales,616,T Bowen,4,2759,R D'Angelo,7,16,10,True,True
+20,Wales,607,N Horne,6,2700,G Cattaneo,5,22,8,True,True
+20,Wales,617,T Nicholas,6,2706,L Grassi,6,14,11,True,True
+20,Wales,608,M Blackmore,7,2597,A Coppola,4,22,14,True,True
+20,Wales,609,W Pembridge,8,2953,A Caputo,3,21,14,True,True
+20,Wales,610,R Hughes,13,2760,A Marchetti,2,19,14,True,True
+20,Wales,620,B Allen,13,2586,F Caruso,2,18,14,True,True
+21,Germany,225,A Brehme,3,2603,M Ferraro,8,16,14,True,True
+21,Germany,226,S Reuter,4,2759,R D'Angelo,7,16,10,True,True
+21,Germany,236,W Sammer,6,2700,G Cattaneo,5,22,9,True,True
+21,Germany,228,L Effenberg,7,2597,A Coppola,4,22,14,True,True
+21,Germany,238,A Moller,8,2953,A Caputo,3,21,14,True,True
+21,Germany,230,M Riedle,12,2760,A Marchetti,2,19,14,True,True
+21,Germany,240,J Klinsmann,13,2586,F Caruso,2,18,14,True,True
+22,Switzerland,555,V Hermann,3,2603,M Ferraro,8,16,14,True,True
+22,Switzerland,546,T Geiger,4,2750,G Leone,7,19,14,True,True
+22,Switzerland,547,S Ohrel,7,2597,A Coppola,4,22,14,True,True
+22,Switzerland,548,S Piffaretti,9,2596,A Serra,5,21,14,True,True
+22,Switzerland,558,S Fehlmann,11,2953,A Caputo,3,21,13,True,True
+22,Switzerland,559,K Dietlin,12,2760,A Marchetti,2,19,14,True,True
+22,Switzerland,560,W Knup,13,2586,F Caruso,2,20,14,True,True
+23,Russia,595,M Ledyakhov,5,2962,E Russo,9,11,14,True,True
+23,Russia,586,G Aleinikov,6,2706,L Grassi,6,14,14,True,True
+23,Russia,587,F Mik'chenko,7,2929,B Valentini,4,20,14,True,True
+23,Russia,597,K Kuznetsov,8,2953,A Caputo,3,21,14,True,True
+23,Russia,588,A Dob'volsky,9,2700,G Cattaneo,5,23,14,True,True
+23,Russia,591,F Kolyvanov,13,2699,P Monti,2,18,14,True,True
+23,Russia,600,P Yuran,13,2896,S Costa,2,20,14,True,True
+24,Eire,144,K Staunton,3,2603,M Ferraro,8,16,14,True,True
+24,Eire,145,W Irwin,4,2641,S Rossi,10,12,14,True,True
+24,Eire,155,B Phelan,5,2962,E Russo,9,11,14,True,True
+24,Eire,147,A Houghton,6,3041,S Rossi,6,13,13,True,True
+24,Eire,148,S Sheedy,7,2929,B Valentini,4,20,14,True,True
+24,Eire,149,A Keane,8,2953,A Caputo,3,21,14,True,True
+24,Eire,150,C Cascarino,12,2760,A Marchetti,2,19,14,True,True
+24,Eire,159,T Byrne,13,2899,F Lombardi,2,19,14,True,True
+25,England,165,J Pearce,3,2929,B Valentini,4,20,14,True,True
+25,England,166,J Dixon,4,2727,C Colombo,10,12,14,True,True
+25,England,175,K Gascoigne,6,3041,S Rossi,6,13,14,True,True
+25,England,168,J Webb,6,2707,G Pellegrino,3,21,14,True,True
+25,England,169,O Platt,9,2700,G Cattaneo,5,23,12,True,True
+25,England,170,K Ferdinand,12,2760,A Marchetti,2,19,13,True,True
+25,England,171,D Wright,13,2699,P Monti,2,18,14,True,True
+26,Romania,464,V Petrescu,3,2603,M Ferraro,8,16,14,True,True
+26,Romania,476,B Mateut,4,2750,G Leone,7,19,14,True,True
+26,Romania,466,J Pana,5,2838,V De Santis,9,17,14,True,True
+26,Romania,467,C Balint,7,2597,A Coppola,4,22,14,True,True
+26,Romania,468,V Hagi,8,2707,G Pellegrino,3,21,14,True,True
+26,Romania,469,W Lupescu,9,2956,P Palmieri,5,20,14,True,True
+26,Romania,480,B Radulescu,13,2760,A Marchetti,2,19,14,True,True
+26,Romania,470,T Rotariu,13,2699,P Monti,2,18,12,True,True
+27,Belgium,45,F Medved,3,2603,M Ferraro,8,16,14,True,True
+27,Belgium,46,J Emmers,4,2675,R Lombardo,7,15,14,True,True
+27,Belgium,47,F Staelens,5,2954,L Montanari,9,12,14,True,True
+27,Belgium,48,E V Der Elst,6,2706,L Grassi,6,14,14,True,True
+27,Belgium,57,T Douwen,6,2899,F Lombardi,2,19,14,True,True
+27,Belgium,58,C Claeson,9,2700,G Cattaneo,5,23,14,True,True
+27,Belgium,51,P Cz'atynski,13,2896,S Costa,2,20,14,True,True
+28,Cyprus,84,G Nicolau,3,3022,D Amato,11,11,14,True,True
+28,Cyprus,85,B Pani,4,2750,G Leone,7,19,14,True,True
+28,Cyprus,86,V Anedreou,5,2838,V De Santis,9,17,14,True,True
+28,Cyprus,87,C Pittas,6,2706,L Grassi,6,14,14,True,True
+28,Cyprus,88,C Charal'bos,10,3056,S Costa,4,21,14,True,True
+28,Cyprus,89,C Costas,11,2707,G Pellegrino,3,21,14,True,True
+28,Cyprus,99,O P'vasiliu,12,2899,F Lombardi,2,19,14,True,True
+28,Cyprus,91,P Ioannu,13,2894,L De Luca,2,19,11,True,True
+29,Eire,144,K Staunton,3,2993,A Martinelli,11,12,14,True,True
+29,Eire,145,W Irwin,4,2727,C Colombo,10,12,14,True,True
+29,Eire,155,B Phelan,5,3041,S Rossi,6,13,14,True,True
+29,Eire,147,A Houghton,6,2700,G Cattaneo,5,23,14,True,True
+29,Eire,149,A Keane,8,2594,D Vitale,3,19,14,True,True
+29,Eire,157,W McGoldrick,10,2597,A Coppola,4,22,14,True,True
+29,Eire,150,C Cascarino,12,2586,F Caruso,2,20,14,True,True
+29,Eire,159,T Byrne,13,2899,F Lombardi,2,19,13,True,True
+30,Belgium,45,F Medved,3,2599,R D'Angelo,8,15,14,True,True
+30,Belgium,42,K Albert,4,2750,G Leone,7,19,13,True,True
+30,Belgium,47,F Staelens,5,2962,E Russo,9,11,14,True,True
+30,Belgium,48,E V Der Elst,6,3041,S Rossi,6,13,14,True,True
+30,Belgium,57,T Douwen,6,2896,S Costa,2,20,14,True,True
+30,Belgium,50,T Degryse,9,2700,G Cattaneo,5,23,14,True,True
+30,Belgium,51,P Cz'atynski,13,2586,F Caruso,2,20,14,True,True
+31,Cyprus,93,K Savva,3,3022,D Amato,11,11,14,True,True
+31,Cyprus,95,T Stigenis,4,2930,C Messina,7,17,14,True,True
+31,Cyprus,86,V Anedreou,5,2678,V De Santis,9,15,14,True,True
+31,Cyprus,87,C Pittas,6,2706,L Grassi,6,14,13,True,True
+31,Cyprus,88,C Charal'bos,10,2597,A Coppola,4,22,14,True,True
+31,Cyprus,85,B Pani,11,2707,G Pellegrino,3,21,14,True,True
+31,Cyprus,99,O P'vasiliu,12,2896,S Costa,2,20,14,True,True
+31,Cyprus,91,P Ioannu,13,2586,F Caruso,2,20,11,True,True
+32,Uruguay,1255,S Saldanha,3,2982,P Fontana,11,15,14,True,True
+32,Uruguay,1256,B Lopez Baez,4,2762,G Villa,10,13,14,True,True
+32,Uruguay,1257,F Ferreira,7,2597,A Coppola,4,22,14,True,True
+32,Uruguay,1248,V Moran,8,2931,L Sala,3,17,14,True,True
+32,Uruguay,1249,V Castro,12,2896,S Costa,2,20,14,True,True
+32,Uruguay,1251,G Mendez,13,2956,P Palmieri,5,20,11,True,True
+32,Uruguay,1259,D Martinez,13,2586,F Caruso,2,20,14,True,True
+33,Hong Kong,2025,G Yuen,6,2893,F Conti,6,15,14,True,True
+33,Hong Kong,2026,E Yu,7,3056,S Costa,4,21,14,True,True
+33,Hong Kong,2027,S Sing-Sing,8,2931,L Sala,3,17,14,True,True
+33,Hong Kong,2028,H Watt,9,2700,G Cattaneo,5,23,13,True,True
+33,Hong Kong,2029,P Kow-Lee,12,2896,S Costa,2,20,14,True,True
+33,Hong Kong,2030,P Pung,13,3023,M Silvestri,6,16,14,True,True
+33,Hong Kong,2039,I Sowlung,13,2586,F Caruso,2,20,14,True,True
+34,Brazil,744,J Mozer,3,3022,D Amato,11,11,14,True,True
+34,Brazil,755,K Gottardo,4,2641,S Rossi,10,11,14,True,True
+34,Brazil,746,H Branco,5,2962,E Russo,9,10,14,True,True
+34,Brazil,747,E Henrique,7,2597,A Coppola,4,22,13,True,True
+34,Brazil,757,A Valdo,8,2707,G Pellegrino,3,21,14,True,True
+34,Brazil,748,C Rai,9,3005,E Fabbri,5,22,14,True,True
+34,Brazil,760,C Romario,13,2586,F Caruso,2,20,14,True,True
+34,Brazil,750,T Bebeto,13,2896,S Costa,2,20,14,True,True
+35,Algeria,1284,A Benhalima,3,2982,P Fontana,11,15,14,True,True
+35,Algeria,1295,T Tasfaout,4,2675,R Lombardo,7,16,14,True,True
+35,Algeria,1286,D Madjer,6,3023,M Silvestri,6,16,14,True,True
+35,Algeria,1297,S Rahem,9,3005,E Fabbri,5,22,14,True,True
+35,Algeria,1288,G El Quazani,10,3056,S Costa,4,21,13,True,True
+35,Algeria,1298,P Menad,11,2931,L Sala,3,17,12,True,True
+35,Algeria,1290,L Bouiche,12,2586,F Caruso,2,20,14,True,True
+35,Algeria,1300,H Lounici,13,2899,F Lombardi,2,19,14,True,True
+36,Germany,225,A Brehme,3,2603,M Ferraro,8,16,14,True,True
+36,Germany,226,S Reuter,4,2675,R Lombardo,7,16,14,True,True
+36,Germany,227,A Mattheus,6,2596,A Serra,5,21,14,True,True
+36,Germany,237,H Thom,7,3056,S Costa,4,21,14,True,True
+36,Germany,238,A Moller,8,2707,G Pellegrino,3,21,14,True,True
+36,Germany,230,M Riedle,12,2899,F Lombardi,2,19,14,True,True
+36,Germany,240,H Klinsmann,13,2586,F Caruso,2,20,14,True,True
+37,Ivory Coast,1495,H Ruffin,6,2929,B Valentini,4,20,14,True,True
+37,Ivory Coast,1486,L Celi,7,2598,V De Santis,8,15,8,True,True
+37,Ivory Coast,1487,D Kassy,8,2675,R Lombardo,7,16,14,True,True
+37,Ivory Coast,1488,O Salah,9,2956,P Palmieri,5,20,14,True,True
+37,Ivory Coast,1489,L Arsene,12,2707,G Pellegrino,3,21,14,True,True
+37,Ivory Coast,1491,D Foffanah,13,2699,P Monti,2,19,14,True,True
+37,Ivory Coast,1500,M Trahore,13,2899,F Lombardi,2,19,14,True,True
+38,Venezuela,1264,B Benecomo,3,2603,M Ferraro,8,16,9,True,True
+38,Venezuela,1275,G Paraiso,4,2675,R Lombardo,7,16,14,True,True
+38,Venezuela,1266,M Yantis,5,2752,M Gentile,9,13,10,True,True
+38,Venezuela,1267,T Jaimes,7,2929,B Valentini,4,20,14,True,True
+38,Venezuela,1265,B Pacheco,8,2707,G Pellegrino,3,21,14,True,True
+38,Venezuela,1278,V Jimenez,13,2956,P Palmieri,5,20,14,True,True
+38,Venezuela,1269,T Maldonado,13,2899,F Lombardi,2,19,14,True,True
+38,Venezuela,1280,T Bettini,13,2699,P Monti,2,19,14,True,True
+39,Sweden,524,V Bjorklund,3,2598,V De Santis,11,15,10,True,True
+39,Sweden,525,W Eriksson,4,2750,G Leone,7,19,7,True,True
+39,Sweden,536,D Rehn,6,2699,P Monti,2,19,13,True,True
+39,Sweden,527,L Thern,6,2675,R Lombardo,6,16,14,True,True
+39,Sweden,528,N Limpar,7,2597,A Coppola,4,22,14,True,True
+39,Sweden,529,F Ingesson,8,2707,G Pellegrino,3,21,14,True,True
+39,Sweden,538,R Nilsson,9,2956,P Palmieri,5,20,14,True,True
+39,Sweden,540,O Ekstrom,13,2899,F Lombardi,2,19,14,True,True

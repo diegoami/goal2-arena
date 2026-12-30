@@ -1,0 +1,51 @@
+game,decision,minute,prior,current,changes,italy_before,response
+1,26,81,234,238,long passes,132,"Hold under condition, cover and remaining-budget rules."
+2,43,26,207,201,"keep ball, short passes",130,Match current opposition settings
+2,51,55,201,235,"quick pass, stand ground",162,Match current opposition settings
+2,56,71,235,251,full pitch,132,"Post 13 energy 8 to 14. Injury False, booked False."
+3,71,42,255,210,"stay back, short passes, avoid injury, sag back to box",134,Use the spare defender in midfield or move the holder behind the strikers. Shot drought.
+3,77,45,210,247,"push forward, long passes, stand ground",135,"Hold under condition, cover and remaining-budget rules."
+3,80,52,247,197,"keep ball, half pitch, sag back to box",135,Push for a goal
+3,83,67,197,247,"quick pass, full pitch, stand ground",131,Push for a goal
+6,35,12,159,141,"keep ball, half pitch",134,Match current opposition settings
+6,43,53,141,157,full pitch,130,Push for a goal
+6,53,78,157,172,"stay back, half pitch, stand ground",151,"Post 13 energy 7 to 14. Injury False, booked False."
+6,64,91,172,157,"push forward, full pitch, sag back to box",151,"Post 3 energy 7 to 14. Injury False, booked False."
+7,74,14,71,69,keep ball,128,Push for a goal
+7,82,57,69,71,quick pass,131,"Hold under condition, cover and remaining-budget rules."
+15,344,92,133,167,"quick pass, stand ground",132,"Hold under condition, cover and remaining-budget rules."
+16,356,37,199,197,keep ball,135,"Hold under condition, cover and remaining-budget rules."
+16,357,43,197,199,quick pass,135,Match current opposition settings
+17,390,32,247,246,stay back,134,Push for a goal
+17,392,35,246,247,push forward,135,Match current opposition settings
+17,394,41,247,225,"keep ball, short passes, half pitch",134,Push for a goal
+19,467,60,247,255,go in hard,134,"Hold under condition, cover and remaining-budget rules."
+21,502,11,254,241,"push forward, keep ball, short passes, avoid injury",135,Push for a goal
+21,504,18,241,208,"stay back, sag back to box",167,"Hold under condition, cover and remaining-budget rules."
+21,512,63,208,250,"quick pass, go in hard, stand ground",167,Push for a goal
+23,567,26,186,167,"push forward, long passes, avoid injury, half pitch",134,"Hold under condition, cover and remaining-budget rules."
+23,578,50,167,174,"stay back, go in hard",135,"Hold under condition, cover and remaining-budget rules."
+24,605,60,71,111,"go in hard, stand ground",134,Protect lead
+25,624,20,221,253,stand ground,134,"Hold under condition, cover and remaining-budget rules."
+25,626,40,253,221,sag back to box,134,"Hold under condition, cover and remaining-budget rules."
+25,629,56,221,253,stand ground,134,"Post 5 energy 8 to 14. Injury False, booked False."
+26,659,26,207,206,stay back,130,Match current opposition settings
+26,665,52,206,238,stand ground,131,Match current opposition settings
+26,688,90,238,206,sag back to box,135,Respond to shot drought
+29,767,43,71,119,"full pitch, stand ground",135,"Hold under condition, cover and remaining-budget rules."
+30,802,83,234,255,"push forward, long passes, full pitch",132,"Hold under condition, cover and remaining-budget rules."
+31,812,29,141,157,full pitch,134,"Hold under condition, cover and remaining-budget rules."
+32,831,7,246,214,sag back to box,134,"Hold under condition, cover and remaining-budget rules."
+32,842,64,214,245,"push forward, keep ball, stand ground",132,"Post 2 energy 8 to 14. Injury False, booked False."
+32,848,75,245,222,"stay back, quick pass, go in hard, sag back to box",132,"Post 4 energy 7 to 14. Injury False, booked False."
+34,903,24,241,249,go in hard,166,"Hold under condition, cover and remaining-budget rules."
+34,905,32,249,240,"stay back, avoid injury",166,Push for a goal
+34,907,44,240,245,"push forward, long passes",167,Match current opposition settings
+34,912,49,245,232,"stay back, short passes, go in hard, half pitch",135,Push for a goal
+34,922,75,232,249,"push forward, full pitch",167,"Post 13 energy 8 to 14. Injury False, booked False."
+35,943,21,55,54,stay back,134,"Hold under condition, cover and remaining-budget rules."
+35,946,44,54,55,push forward,134,"Post 3 energy 9 to 14. Injury False, booked True."
+35,975,81,55,63,go in hard,132,"Hold under condition, cover and remaining-budget rules."
+39,1077,17,110,118,"avoid injury, full pitch",135,Match current opposition settings
+39,1084,48,118,77,"push forward, keep ball, go in hard, half pitch, sag back to box",135,Respond to shot drought
+39,1086,54,77,102,"stay back, quick pass, avoid injury, stand ground",131,Push for a goal

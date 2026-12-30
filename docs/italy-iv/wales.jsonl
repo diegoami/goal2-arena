@@ -1,0 +1,7 @@
+{"match": 20, "branch": true, "through_stop": 491, "matched": 12, "minute": 76, "score": [0, 0], "eleven": [3057, 2586, 2760, 2953, 2597, 2706, 2759, 2603, 2700, 2641, 3043], "positions": [[3057, 0], [2586, 2], [2760, 2], [2953, 3], [2597, 4], [2706, 6], [2759, 7], [2603, 8], [2700, 9], [2641, 9], [3043, 13], [2807, 0], [2894, 2], [2589, 3], [3056, 4], [2678, 9], [2956, 9], [2820, 11], [2612, 12], [2966, 13]], "budget": 2}
+{"match": 20, "branch": true, "stop": "pause", "minute": 76, "score": [0, 0], "budget": 2, "request": true}
+{"match": 20, "branch": true, "stop": "substitution_opportunity", "minute": 79, "score": [0, 0], "budget": 2, "request": true}
+{"match": 20, "branch": true, "stop": "substitution", "minute": 79, "score": [0, 0], "budget": 2, "request": true}
+{"match": 20, "branch": true, "action": {"edit_only": true, "substitutions": [[2700, 2612]]}}
+{"match": 20, "branch": true, "stop": "substitution", "minute": 79, "score": [0, 0], "budget": 1, "request": false}
+{"match": 20, "branch": true, "accepted": true, "eleven": [3057, 2586, 2760, 2953, 2597, 2706, 2759, 2603, 2641, 2612, 3043], "positions": [[3057, 0], [2586, 2], [2760, 2], [2953, 3], [2597, 4], [2706, 6], [2759, 7], [2603, 8], [2641, 9], [2612, 12], [3043, 13], [2807, 0], [2894, 2], [2589, 3], [3056, 4], [2678, 9], [2956, 9], [2700, 9], [2820, 11], [2966, 13]], "budget": 1, "continued": false}

@@ -1,0 +1,106 @@
+{
+  "start": "57f58ab8239a709605b08feb747bce3e07b92ef0f456bb2504b0da01700187d3",
+  "previous_finish": "57f58ab8239a709605b08feb747bce3e07b92ef0f456bb2504b0da01700187d3",
+  "finish": "270dac6dd13dd4d5873861ed354ef09ea1920b331d90ead8503aa4ee04711a48",
+  "calendar": {
+    "stage": 2,
+    "season": 8,
+    "year": 2044,
+    "sacked": false
+  },
+  "results": [
+    {
+      "year": 2040,
+      "competition": "friendly",
+      "count": 12,
+      "won": 4,
+      "drawn": 3,
+      "lost": 5
+    },
+    {
+      "year": 2040,
+      "competition": "group stage",
+      "count": 3,
+      "won": 0,
+      "drawn": 1,
+      "lost": 2
+    },
+    {
+      "year": 2040,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 3,
+      "drawn": 3,
+      "lost": 0
+    },
+    {
+      "year": 2042,
+      "competition": "friendly",
+      "count": 9,
+      "won": 3,
+      "drawn": 4,
+      "lost": 2
+    },
+    {
+      "year": 2042,
+      "competition": "group stage",
+      "count": 3,
+      "won": 1,
+      "drawn": 1,
+      "lost": 1
+    },
+    {
+      "year": 2042,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1
+    }
+  ],
+  "total_matches": 39,
+  "decisions": 1231,
+  "changes": 108,
+  "screenshots": 522,
+  "history_matches": true,
+  "continuous_checkpoints": true,
+  "desk_attempts": 39,
+  "desk_accepted": 34,
+  "desk_outside": 0,
+  "restart_choices": 70,
+  "changed_defaults": 35,
+  "restart_types": {
+    "goal kick": 44,
+    "corner": 15,
+    "free kick": 9,
+    "penalty": 2
+  },
+  "captains": 10,
+  "boards": 853,
+  "targets": 291,
+  "pairs": 291,
+  "gaps_on": [],
+  "opponent_changes": 50,
+  "reassignments_including_clears": 184,
+  "immediate_confirmations": 173,
+  "later_matching_views": 9,
+  "last_observation_before_conceding": {
+    "named": 41
+  },
+  "formation_candidates": 546,
+  "formations": {
+    "3-5-2": 4,
+    "5-4-1": 4,
+    "4-5-1": 2,
+    "High right": 9,
+    "4-4-2": 5,
+    "Left overload": 3,
+    "4-3-3": 5,
+    "Diamond": 2,
+    "4-2-4": 3,
+    "5-3-2": 2
+  },
+  "traps": 29,
+  "stand_ground": 13,
+  "both": 11
+}
