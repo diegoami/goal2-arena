@@ -1,5 +1,39 @@
 # Italy III · Decisions under pressure
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy won bronze at Euro 2036 and reached the last 16 at the 2038 World Cup.**
+
+### 2036 European Championship
+
+**Qualifying** · First with 8 points (3–2–1). Italy qualified ahead of Hungary on equal points.
+
+**Finals group** · Second with three points, behind Sweden. [Russia 0–0](19.md), [Sweden 2–3](20.md), [N.Ireland 4–0](21.md).
+
+**Knockouts** · Semi-final against [Germany 1–2](22.md). Third-place match against [Sweden 2–1](23.md).
+
+Italy beat Sweden in the third-place match after losing to them in the group.
+
+**Friendlies** · 2–4–6 in 12 games.
+
+### 2038 World Cup
+
+**Qualifying** · First with 9 points (4–1–1). Italy qualified three points ahead of Spain.
+
+**Finals group** · First with five points, unbeaten. [Denmark 2–1](39.md), [Trinidad/Tobago 1–1](40.md), [Egypt 2–0](41.md).
+
+**Knockouts** · Round of 16 against [Paraguay 0–1](42.md).
+
+Paraguay eliminated Italy in the first knockout round.
+
+**Friendlies** · 3–1–5 in 9 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [First cycle](../italy) · [Second cycle](../italy-ii) · [Download the interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2036-2038/docs/italy-iii/Italy.html) · [Match log](#match-log) · [Screenshots](shots)
 
 **42 matches · 1056 decision stops · 139 substitutions · 5 Italian injuries**

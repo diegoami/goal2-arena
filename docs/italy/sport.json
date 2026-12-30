@@ -1,0 +1,19 @@
+{
+  "headline": "Italy missed Euro 2028 and went out in the 2030 World Cup group stage.",
+  "seasons": {
+    "2028": {
+      "competition": "European Championship",
+      "place": "Second",
+      "result": "Italy did not qualify. France also earned eight points and finished first.",
+      "group": "",
+      "note": ""
+    },
+    "2030": {
+      "competition": "World Cup",
+      "place": "Second",
+      "result": "Italy qualified behind France.",
+      "group": "Eliminated with three points.",
+      "note": "Italy were second after their last match, with Brazil and Israel still to play each other. Career history confirms elimination. The captured table does not show the final order."
+    }
+  }
+}
