@@ -1,5 +1,33 @@
 # Italy II · The second cycle
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy finished third at the 2034 World Cup after missing Euro 2032.**
+
+### 2032 European Championship
+
+**Qualifying** · Third with 6 points (3–0–3). Italy did not qualify. England and Romania finished ahead.
+
+**Friendlies** · 3–5–7 in 15 games.
+
+### 2034 World Cup
+
+**Qualifying** · Second with 9 points (4–1–1). Italy qualified, level on points with group winners Yugoslavia.
+
+**Finals group** · First with six points from three wins. [Romania 4–2](37.md), [Qatar 1–0](38.md), [Paraguay 3–0](39.md).
+
+**Knockouts** · Round of 16 against [Egypt 1–0](40.md). Quarter-final against [Germany 2–1](41.md). Semi-final against [England 0–1](42.md). Third-place match against [Eire 0–0 (4–3 on penalties)](43.md).
+
+The third-place match ended goalless after extra time. Italy won the shootout 4–3.
+
+**Friendlies** · 3–5–1 in 9 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Report one](../italy) · [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [Download the interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2032-2034/docs/italy-ii/Italy.html) · [Match index](#match-log) · [Screenshots](shots)
 
 **43 matches · 992 decision stops · 156 substitutions · 6 Italian injuries**
