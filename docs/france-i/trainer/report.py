@@ -26,6 +26,7 @@ for i,e in rows():
   md.append("Started instead — "+(', '.join(map(describe,rot['started'])) or 'unchanged')+".")
  md.append('**Opponent orders** · '+', '.join(p['scout']['rows'].values()))
  md.append('**France** · '+', '.join(label[int(p['team'][str(j)])] for j,label in enumerate([('stay back','push forward'),('keep ball','quick pass'),('short','long'),('avoid injury','hard tackling'),('half pitch','full pitch'),('sag back','stand ground'),('play safe','offside trap'),('zonal','man to man')],1)))
+ md.append('**Formation comparison** · '+ ' · '.join(f'{shape} ({rating:.1f})' for shape,rating in sorted(p['scores'].items(),key=lambda x:-x[1]))+'. Higher scores reflect the trainer’s preferences, not predicted win probabilities.')
  md.append(p['reason'].replace('..','.'))
  md+=['## Confirmed assignments','Post | France | Natural role | Energy /14 | Marks\n---|---|---|---:|---']
  assert p['team']['8']==(1 in c['positions'].values())
@@ -33,7 +34,7 @@ for i,e in rows():
   if t in (0,1,12,13):assert not c['marks'][w]
   md[-1]+=f"\n{roles[t]} | {name(w)} | {roles[cards[w]['club_position']]} | {energy(w)} | {name(c['marks'][w])}"
  kick=next(x for x in e if x.get('context')=='pre_match' and 'captain' in x['answer'])
- md+=['Bench — '+', '.join(f'{name(w)} ({roles[cards[str(w)]["club_position"]]}, {energy(w)})' for w in kick['bench'] if w),'Uncovered targets after prioritizing threats and role fit — '+(', '.join(name(w) for w in p['gaps']) or 'none'),'## Match decisions','Minute | France first | Decision and reason\n---|---|---']
+ md+=['Bench — '+', '.join(f'{name(w)} ({roles[cards[str(w)]["club_position"]]}, {energy(w)})' for w in kick['bench'] if w),'Zonal coverage. No individual assignments.' if not p['team']['8'] else 'Uncovered targets after prioritizing threats and role fit — '+(', '.join(name(w) for w in p['gaps']) or 'none'),'## Match decisions','Minute | France first | Decision and reason\n---|---|---']
  for x in e:
   if x['kind']=='alert':
    d=x['details']
@@ -46,7 +47,7 @@ for i,e in rows():
   for t,b in a.get('tactics',{}).items():desc.append(('push forward','quick pass','long passes','hard tackling','full pitch','stand ground','offside trap','man marking')[int(t)-1]+(' on' if b else ' off'))
   if a.get('request_substitution'):desc.append('Request bench')
   if a.get('own_tactics'):desc.append('Personal orders for '+', '.join(map(name,a['own_tactics'])))
-  md[-1]+=f"\n{x['minute']} | {score(x['score'])} | {', '.join(desc)} {x['why']}"
+  md[-1]+=f"\n{x['minute']} | {score(x['score'])} | {', '.join(desc)} {x['why'].replace(' and keep the sweeper free','' if not p['team']['8'] else ' and keep the sweeper free')}"
  md+=['## Game screens','Desktop views rendered from the saved desk, stopped match packets and recorded scoreboard. Live screens show the state at the prompt, before the requested edit.']
  for f in sorted(Path('shots').glob(k+'-*.png')):
   md.append(f'![{f.stem}]({f})')

@@ -220,7 +220,7 @@ def play(m):
     sw=next((w for w in d['eleven'] if pos[w]==1 and w not in dismissed),None)
     dm=next((w for w in d['eleven'] if pos[w]==5 and w not in dismissed),None)
     if dm:
-     shifted=True;ans=edit(positions={dm:9});why='Move the holder behind the strikers and keep the sweeper free. '+('Opponent down a player.' if enemy_red else 'Shot drought.' if stale else 'Chasing the match.')
+     shifted=True;ans=edit(positions={dm:9});why='Move the holder behind the strikers. '+('Opponent down a player.' if enemy_red else 'Shot drought.' if stale else 'Chasing the match.')
    for k,t in changes.items():
     if ans:break
     if bool(d['tactics']&(1<<(k-1)))!=t and (minute,k) not in seen:

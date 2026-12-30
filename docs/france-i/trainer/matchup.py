@@ -101,7 +101,10 @@ def decide(i,table,competition,opp,build,us,sc,memory=None):
   attack=(4 if high in posts else 1 if (7 if high==10 else 8) in posts else 0) if flank!='even' else 0
   attack+=3*(12 in posts)+3*(10 in posts and backs>=4)+3*(front==1 and name=="3-5-2")
   attack+=3*(mask&32!=0 and 10 in posts)
-  attack+=3*(not mask&128 and name in ('Left overload','High right'))+2*(bool(mask&128) and 9 in posts)
+  # Reward a crossing target and two wide outlets when the opponent loads the middle.
+  if name=="4-3-3":
+   attack+=5+2*(backs<=3)
+  attack+=2*(bool(mask&128) and 9 in posts)
   attack+=2*(backs>=5 and 12 in posts)+3*(target=='press' and 12 in posts)+2*(target=='guard' and 5 in posts)
   if keeper<18:attack+=sum(skills(us[w])['shooting']/12 for w,r in xi.items() if r in (9,12,13))
   if not mask&8:attack+=sum(skills(us[w])['dribbling']/18 for w,r in xi.items() if r in (10,11,13))
@@ -110,6 +113,10 @@ def decide(i,table,competition,opp,build,us,sc,memory=None):
   scores[name]=round(q+coverage+match+attack,2);candidates[name]=(xi,marks,gaps)
  pick=max(scores,key=scores.get);xi,marks,gaps=candidates[pick]
  plan[8]=1 in xi.values()
+ if pick=="4-3-3":
+  plan[1]=True
+  reason=reason.replace('Keep cover behind the ball','Push up to support the centre-forward')
+  reason+=' Two wingers service a natural crossing target.'
  reason+=(' Free sweeper behind individual markers.' if plan[8] else ' Defend zones and preserve the passing lanes.')
  reason+=f' Their {front} central forwards and {backs} backs affect cover. Our left/right flank faces defensive ratings {left}/{right}. Flank preference {flank}. '+('Use a runner against man marking.' if mask&128 else 'Consider an overload against zone.')+f' Table objective {target}.'
  log(i,'plan',competition=competition,approach=target,formation=pick,reason=reason,scores=scores,parts=parts,scout=sc,team=plan,marks=marks,gaps=gaps,flank=flank,weak=weak)

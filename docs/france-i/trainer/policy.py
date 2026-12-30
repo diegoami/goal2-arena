@@ -7,7 +7,7 @@ from goal2.game.match_board import stopped_board
 from goal2.game.native_season_save import decode
 import gzip
 shapes={
-'4-3-3':[0,2,2,3,4,5,6,9,10,11,13],
+'4-3-3':[0,2,2,3,4,5,6,9,10,11,12],
 '3-5-2':[0,2,2,2,5,6,7,8,9,12,13],
 '4-5-1':[0,2,2,3,4,5,6,7,8,9,13],
 'Diamond':[0,2,2,3,4,5,6,6,9,12,13],
