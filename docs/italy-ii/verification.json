@@ -1,0 +1,113 @@
+{
+  "start": "8b6a51901b9ac9855caf9b66a214d155398a12d9d03333fcf9acbf02bba569a4",
+  "previous_finish": "8b6a51901b9ac9855caf9b66a214d155398a12d9d03333fcf9acbf02bba569a4",
+  "finish": "3b6c0addbce2d22dbd434840c9008273b61ae84ee0f09f369078cd19e8d056ab",
+  "calendar": {
+    "stage": 2,
+    "season": 4,
+    "year": 2036,
+    "sacked": false
+  },
+  "results": [
+    {
+      "year": 2032,
+      "competition": "friendly",
+      "count": 15,
+      "won": 3,
+      "drawn": 5,
+      "lost": 7
+    },
+    {
+      "year": 2032,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3
+    },
+    {
+      "year": 2034,
+      "competition": "3rd place",
+      "count": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0
+    },
+    {
+      "year": 2034,
+      "competition": "friendly",
+      "count": 9,
+      "won": 3,
+      "drawn": 5,
+      "lost": 1
+    },
+    {
+      "year": 2034,
+      "competition": "group stage",
+      "count": 3,
+      "won": 3,
+      "drawn": 0,
+      "lost": 0
+    },
+    {
+      "year": 2034,
+      "competition": "last 16",
+      "count": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0
+    },
+    {
+      "year": 2034,
+      "competition": "qtr-final",
+      "count": 1,
+      "won": 1,
+      "drawn": 0,
+      "lost": 0
+    },
+    {
+      "year": 2034,
+      "competition": "qualifying",
+      "count": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1
+    },
+    {
+      "year": 2034,
+      "competition": "semi-final",
+      "count": 1,
+      "won": 0,
+      "drawn": 0,
+      "lost": 1
+    }
+  ],
+  "total_matches": 43,
+  "decisions": 992,
+  "changes": 156,
+  "screenshots": 237,
+  "history_matches": true,
+  "continuous_checkpoints": true,
+  "verified_replay_stops": {
+    "1": 30,
+    "2": 27,
+    "3": 26,
+    "5": 18,
+    "8": 17,
+    "10": 20,
+    "12": 19,
+    "13": 25,
+    "16": 30,
+    "29": 25,
+    "30": 27,
+    "31": 24,
+    "37": 24,
+    "40": 18,
+    "42": 22
+  },
+  "alternative_branches": [
+    2,
+    3,
+    23
+  ]
+}

@@ -1,0 +1,157 @@
+match,opponent,minute,decision,outgoing,incoming,post,natural,direct,energy_off,energy_on,injured,booked,budget
+1,France,19,10,P Vierchowod,P Monti,2,2,True,12,14,False,True,4
+1,France,65,21,R Lombardo,B De Rosa,8,8,True,8,14,False,False,3
+1,France,65,22,C Moretti,F Lombardi,4,4,True,8,14,False,False,2
+1,France,65,23,E Russo,B Valentini,12,12,True,8,11,False,False,1
+1,France,79,28,D Gatti,M Fiore,7,7,True,7,14,False,False,0
+2,Malta,7,37,A Bernardi,T Schillaci,13,13,True,0,14,True,False,4
+2,Malta,13,41,T Schillaci,G Stroppa,13,4,False,0,14,True,False,3
+2,Malta,77,53,G Martini,D Vitale,3,3,True,7,14,False,False,2
+2,Malta,77,54,M Fiore,R D'Angelo,7,7,True,8,14,False,False,1
+2,Malta,77,55,R Lombardo,L Galli,8,8,True,8,14,False,False,0
+3,England,65,71,G Martini,F Morelli,3,3,True,8,14,False,False,1
+3,England,81,80,D Gatti,M Fiore,7,7,True,7,14,False,False,0
+4,Albania,62,14,G Cattaneo,G Gallo,2,2,True,8,12,False,False,4
+4,Albania,71,19,D Gatti,R D'Angelo,7,7,True,8,14,False,False,3
+4,Albania,71,20,L Pellegrini,L Sanna,13,13,True,8,14,False,False,2
+4,Albania,71,22,R Lombardo,B De Rosa,8,8,True,8,14,False,False,1
+4,Albania,83,28,F Lombardi,G Stroppa,4,4,True,7,14,False,False,0
+5,Finland,78,47,M Gentile,R D'Angelo,7,7,True,7,14,False,True,1
+5,Finland,78,48,E Russo,M De Angelis,12,12,True,7,14,False,False,0
+6,Belgium,26,57,P Fontana,V Mariani,5,5,True,0,14,True,False,4
+6,Belgium,66,68,D Vitale,G Mancini,3,3,True,8,14,False,False,3
+6,Belgium,66,69,G Stroppa,C Moretti,4,4,True,8,14,False,False,2
+6,Belgium,79,74,D Greco,G Cattaneo,2,2,True,7,14,False,False,1
+6,Belgium,79,75,B Valentini,E Russo,12,12,True,8,14,False,False,0
+7,Turkey,46,87,M Gentile,D Gatti,7,7,True,10,14,False,True,4
+7,Turkey,62,93,R Lombardo,B De Rosa,8,8,True,8,14,False,False,3
+7,Turkey,62,94,C Moretti,L Barbieri,4,4,True,8,14,False,False,2
+7,Turkey,80,99,F Morelli,D Vitale,3,3,True,7,14,False,False,1
+7,Turkey,80,100,E Russo,B Valentini,12,12,True,8,14,False,False,0
+8,Romania,77,116,B Valentini,E Russo,12,12,True,7,14,False,False,1
+8,Romania,77,117,R D'Angelo,C Longo,7,7,True,8,14,False,False,0
+9,Wales,64,130,G Gallo,A Benedetti,2,2,True,8,14,False,True,4
+9,Wales,64,131,C Moretti,F Lombardi,4,4,True,8,14,False,False,3
+9,Wales,65,134,P Fontana,E Santoro,5,5,True,0,12,True,False,2
+9,Wales,81,139,R Lombardo,B De Rosa,8,8,True,7,14,False,False,1
+9,Wales,81,140,G Martini,F Morelli,3,3,True,7,14,False,False,0
+10,England,78,159,D Gatti,M Fiore,7,7,True,7,14,False,False,1
+10,England,78,160,L Mcgreen,V Mariani,5,5,True,7,14,False,False,0
+11,Finland,46,169,P Vierchowod,P Monti,2,2,True,8,14,False,False,1
+11,Finland,76,177,G Martini,F Morelli,3,3,True,7,14,False,False,0
+12,Romania,80,195,G Stroppa,R Powell,4,4,True,7,14,False,False,1
+12,Romania,80,196,R Lombardo,F Ricci,8,8,True,8,14,False,False,0
+13,N.Ireland,69,212,G Martini,D Vitale,3,3,True,7,13,False,False,4
+13,N.Ireland,81,218,E Russo,L Sala,12,12,True,8,14,False,False,3
+13,N.Ireland,81,219,F Ricci,R Lombardo,8,8,True,8,14,False,False,2
+13,N.Ireland,81,220,G Martini,F Lombardi,4,4,True,8,14,False,False,1
+13,N.Ireland,81,221,A Bernardi,E Ferrari,13,13,True,8,14,False,False,0
+14,Albania,29,232,D Gatti,R D'Angelo,7,7,True,8,14,False,False,4
+14,Albania,63,242,R Lombardo,F Ricci,8,8,True,8,14,False,False,3
+14,Albania,80,248,A Bernardi,E Ferrari,13,13,True,7,14,False,False,2
+14,Albania,80,249,F Morelli,D Vitale,3,3,True,7,14,False,False,1
+14,Albania,80,250,P Vierchowod,G Gallo,2,2,True,7,14,False,False,0
+15,Portugal,62,268,N Berti,P Fontana,5,5,True,7,13,False,False,4
+15,Portugal,79,274,D Gatti,R D'Angelo,7,7,True,7,14,False,False,3
+15,Portugal,79,275,A Bernardi,E Ferrari,13,13,True,7,14,False,False,2
+15,Portugal,79,276,A Caputo,L Galli,8,8,True,7,14,False,False,1
+15,Portugal,79,277,F Morelli,D Vitale,3,3,True,7,14,False,False,0
+16,Germany,76,296,E Russo,E Russo,12,12,True,8,14,False,False,4
+16,Germany,76,297,D Gatti,R D'Angelo,7,7,True,8,14,False,False,3
+16,Germany,76,298,A Bernardi,T Schillaci,13,13,True,8,14,False,False,2
+16,Germany,76,299,A Caputo,L Galli,8,8,True,8,14,False,False,1
+16,Germany,76,300,G Martini,F Morelli,3,3,True,8,14,False,False,0
+17,Russia,46,318,P Vierchowod,L Montanari,2,2,True,8,14,False,False,4
+17,Russia,65,324,G Martini,F Morelli,3,3,True,0,10,True,False,3
+17,Russia,65,325,G Stroppa,C Moretti,4,4,True,8,14,False,False,2
+17,Russia,76,334,A Bernardi,T Schillaci,13,13,True,8,14,False,False,1
+17,Russia,76,335,L Bruno,P Fontana,5,5,True,8,14,False,False,0
+18,Switzerland,76,355,D Gatti,L Mazza,7,7,True,8,14,False,False,4
+18,Switzerland,76,356,G Martini,C Moretti,4,4,True,8,14,False,False,3
+18,Switzerland,76,357,A Bernardi,L Sanna,13,13,True,8,14,False,False,2
+18,Switzerland,76,358,B Valentini,E Russo,12,12,True,8,14,False,False,1
+18,Switzerland,76,359,R Lombardo,F Ricci,8,8,True,8,14,False,False,0
+19,Turkey,34,368,A Bernardi,L Sanna,13,13,True,0,14,True,False,4
+19,Turkey,34,369,G Cattaneo,A Benedetti,2,2,True,8,14,False,False,3
+19,Turkey,81,376,D Gatti,R D'Angelo,7,7,True,7,14,False,False,2
+19,Turkey,81,377,G Martini,G Stroppa,4,4,True,7,14,False,False,1
+19,Turkey,81,378,R Lombardo,A Caputo,8,8,True,7,13,False,False,0
+20,Norway,63,394,A Bernardi,L Pellegrini,13,13,True,8,14,False,False,4
+20,Norway,63,395,G Martini,G Stroppa,4,4,True,8,11,False,False,3
+20,Norway,63,396,G Martini,F Morelli,3,3,True,8,11,False,False,2
+20,Norway,82,401,R Lombardo,F Ricci,8,8,True,7,14,False,False,1
+20,Norway,82,402,N Berti,E Santoro,5,5,True,7,14,False,False,0
+21,Bulgaria,64,419,D Gatti,R D'Angelo,7,7,True,8,14,False,False,4
+21,Bulgaria,81,424,A Bernardi,E Ferrari,13,13,True,7,14,False,False,3
+21,Bulgaria,81,425,F Morelli,P Thorne,3,3,True,7,14,False,False,2
+21,Bulgaria,81,426,D Greco,P Monti,2,2,True,7,14,False,False,1
+21,Bulgaria,81,427,E Russo,B Valentini,12,12,True,8,14,False,False,0
+22,N.Ireland,21,439,G Cattaneo,A Benedetti,2,2,True,7,14,False,False,4
+22,N.Ireland,30,444,F Ricci,R Lombardo,8,8,True,11,14,False,True,3
+22,N.Ireland,79,458,R D'Angelo,F Parisi,7,7,True,7,14,False,False,2
+22,N.Ireland,79,459,G Villa,G Martini,3,3,True,7,14,False,False,1
+22,N.Ireland,79,460,G Stroppa,G Martini,4,4,True,7,14,False,False,0
+23,Yugoslavia,59,475,A Romano,L Grassi,13,13,True,8,14,False,False,1
+23,Yugoslavia,76,481,F Ricci,L Galli,8,8,True,7,14,False,False,0
+24,Wales,77,494,F Ricci,M Ferraro,8,8,True,8,14,False,False,4
+24,Wales,77,495,B Rossetti,A Serra,5,5,True,8,14,False,False,3
+24,Wales,77,496,L Mazza,R D'Angelo,7,7,True,8,14,False,False,2
+24,Wales,77,497,P Monti,G Gallo,2,2,True,8,14,False,False,1
+24,Wales,77,498,G Villa,G Martini,3,3,True,8,13,False,False,0
+25,Switzerland,46,506,D Albertini,B Rossetti,5,5,True,8,14,False,False,4
+25,Switzerland,85,515,F Ricci,L Galli,8,8,True,7,14,False,False,3
+25,Switzerland,85,516,D Gatti,L Mazza,7,7,True,7,14,False,False,2
+25,Switzerland,85,517,G Martini,C Moretti,4,4,True,7,14,False,False,1
+25,Switzerland,85,518,A Bernardi,L Sanna,13,13,True,7,14,False,False,0
+26,Norway,46,527,E Russo,E Russo,12,12,True,8,14,False,False,4
+26,Norway,63,533,P Vierchowod,D Greco,2,2,True,8,14,False,False,3
+26,Norway,81,538,F Ricci,A Caputo,8,8,True,7,14,False,False,2
+26,Norway,81,539,R D'Angelo,F Parisi,7,7,True,7,14,False,False,1
+26,Norway,81,540,D Amato,S Barone,4,4,True,7,14,False,False,0
+27,Cyprus,63,557,P Vierchowod,A Marchetti,2,2,True,7,14,False,False,1
+27,Cyprus,76,562,D Gatti,L Mazza,7,7,True,7,14,False,False,0
+28,Belgium,77,578,A Bernardi,L Sanna,13,13,True,8,14,False,False,1
+28,Belgium,77,579,L Bruno,N Berti,5,5,True,8,14,False,False,0
+29,Belgium,42,593,G Martini,F Morelli,3,3,True,8,14,False,False,1
+29,Belgium,77,602,A Romano,E Ferrari,13,13,True,8,14,False,False,0
+30,Cyprus,33,618,P Vierchowod,G Cattaneo,2,2,True,8,14,False,False,1
+30,Cyprus,78,630,A Romano,M Gentile,13,13,True,7,14,False,False,0
+31,Yugoslavia,66,648,F Ricci,R Lombardo,8,8,True,8,14,False,False,1
+31,Yugoslavia,79,653,D Gatti,M Gentile,7,7,True,7,14,False,False,0
+32,Egypt,46,664,E Ferrari,L Grassi,13,13,True,7,14,False,False,4
+32,Egypt,77,671,E Russo,M De Angelis,12,12,True,8,14,False,False,3
+32,Egypt,77,672,L Montanari,D Greco,2,2,True,8,14,False,False,2
+32,Egypt,77,673,A Caputo,F Ricci,8,8,True,8,14,False,False,1
+32,Egypt,77,674,C Moretti,S Costa,4,4,True,8,14,False,False,0
+33,Mozambique,42,686,N Berti,D Albertini,5,5,True,7,10,False,False,4
+33,Mozambique,83,697,F Ricci,A Caputo,8,8,True,7,14,False,False,3
+33,Mozambique,83,698,D Gatti,L Mazza,7,7,True,7,14,False,False,2
+33,Mozambique,83,699,L Montanari,D Greco,2,2,True,8,14,False,False,1
+33,Mozambique,83,700,M De Angelis,E Russo,12,12,True,8,14,False,False,0
+34,Zaire,63,714,D Albertini,N Berti,5,5,True,7,10,False,False,4
+34,Zaire,77,721,D Gatti,L Mazza,7,7,True,7,14,False,False,3
+34,Zaire,77,722,L Montanari,D Greco,2,2,True,8,14,False,False,2
+34,Zaire,77,723,A Caputo,F Ricci,8,8,True,8,14,False,False,1
+34,Zaire,77,724,E Russo,M De Angelis,12,12,True,8,13,False,False,0
+35,South Africa,62,738,N Berti,D Albertini,5,5,True,7,10,False,False,4
+35,South Africa,77,743,F Ricci,A Caputo,8,8,True,8,14,False,False,3
+35,South Africa,77,744,D Gatti,L Mazza,7,7,True,8,14,False,False,2
+35,South Africa,77,745,M De Angelis,E Russo,12,12,True,8,14,False,False,1
+36,Scotland,46,753,D Albertini,N Berti,5,5,True,7,10,False,False,4
+36,Scotland,79,760,E Russo,M De Angelis,12,12,True,8,14,False,False,3
+36,Scotland,79,761,L Montanari,P Monti,2,2,True,8,14,False,False,2
+36,Scotland,79,762,D Gatti,L Mazza,7,7,True,8,14,False,False,1
+36,Scotland,79,763,A Caputo,F Ricci,8,8,True,8,14,False,False,0
+37,Romania,34,773,D Gatti,L Mazza,7,7,True,6,10,False,False,1
+37,Romania,80,785,A Caputo,F Ricci,8,8,True,2,5,False,False,0
+38,Qatar,46,795,F Ricci,A Caputo,8,8,True,3,7,False,False,1
+38,Qatar,80,801,D Gatti,L Mazza,7,7,True,5,11,False,False,0
+39,Paraguay,62,816,A Caputo,F Ricci,8,8,True,5,8,False,False,1
+39,Paraguay,82,821,L Montanari,P Monti,2,2,True,7,14,False,False,0
+40,Egypt,43,835,D Gatti,L Mazza,7,7,True,8,14,False,False,1
+41,Germany,62,854,D Gatti,L Mazza,7,7,True,8,14,False,False,1
+41,Germany,78,859,F Ricci,A Caputo,8,8,True,6,10,False,False,0
+42,England,3,874,L Barbieri,C Moretti,4,4,True,7,10,False,False,1
+42,England,79,887,A Caputo,F Ricci,8,8,True,7,12,False,True,0
+43,Eire,32,897,L Barbieri,C Moretti,4,4,True,6,10,False,False,1
+43,Eire,82,905,L Montanari,P Monti,2,2,True,8,14,False,False,0

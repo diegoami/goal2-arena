@@ -1,0 +1,44 @@
+match,opponent,changed,retained,previous_unavailable,previous_tired,players_out,players_in
+1,France,,0,0,0,,D Albertini | W Zenga | P Vierchowod | G Gallo | C Moretti | E Santoro | G Martini | R Lombardo | A Bernardi | D Gatti | E Russo
+2,Malta,5,6,0,2,G Gallo | C Moretti | E Santoro | D Gatti | E Russo,R Baggio | D Greco | F Lombardi | B Valentini | M Fiore
+3,England,4,7,0,2,P Vierchowod | R Baggio | M Fiore | A Bernardi,T Schillaci | V Mariani | G Cattaneo | D Gatti
+4,Albania,5,6,1,1,T Schillaci | D Greco | V Mariani | G Martini | B Valentini,P Vierchowod | N Berti | L Sala | L Pellegrini | F Morelli
+5,Finland,8,3,0,6,D Albertini | W Zenga | R Lombardo | L Sala | L Pellegrini | G Cattaneo | F Morelli | D Gatti,S Rossi | D Greco | P Fontana | G Martini | M Gentile | L Sanna | A Caputo | E Russo
+6,Belgium,7,4,0,3,N Berti | F Lombardi | G Martini | M Gentile | L Sanna | A Caputo | E Russo,G Stroppa | D Vitale | R Lombardo | B Valentini | R D'Angelo | A Bernardi | V De Santis
+7,Turkey,8,3,0,4,G Stroppa | S Rossi | P Fontana | D Vitale | B Valentini | R D'Angelo | A Bernardi | V De Santis,T Schillaci | E Ferrari | C Moretti | V Mariani | M Gentile | G Cattaneo | F Morelli | E Russo
+8,Romania,9,2,1,4,T Schillaci | E Ferrari | C Moretti | V Mariani | M Gentile | R Lombardo | G Cattaneo | F Morelli | E Russo,D Albertini | W Zenga | G Stroppa | N Berti | G Martini | B Valentini | L Pellegrini | B De Rosa | R D'Angelo
+9,Wales,7,4,0,4,W Zenga | G Stroppa | N Berti | D Greco | L Pellegrini | B De Rosa | R D'Angelo,T Schillaci | E Russo | G Gallo | C Moretti | P Fontana | R Lombardo | D Gatti
+10,England,6,5,0,3,T Schillaci | E Russo | G Gallo | C Moretti | P Fontana | G Martini,W Zenga | G Stroppa | D Greco | L Pellegrini | L Mcgreen | A Caputo
+11,Finland,4,7,0,2,G Stroppa | R Lombardo | B Valentini | A Caputo,C Moretti | G Martini | A Caputo | E Russo
+12,Romania,5,6,0,2,C Moretti | L Pellegrini | A Caputo | L Bruno | D Gatti,G Stroppa | P Fontana | M Gentile | R Lombardo | A Romano
+13,N.Ireland,7,4,0,4,D Albertini | W Zenga | G Stroppa | P Fontana | M Gentile | R Lombardo | A Romano,E Russo | G Cattaneo | L Bruno | A Bernardi | G Martini | D Gatti | F Ricci
+14,Albania,3,8,0,1,D Greco | G Martini | F Ricci,D Albertini | R Lombardo | F Morelli
+15,Portugal,4,7,0,2,P Vierchowod | R Lombardo | L Bruno | G Martini,G Stroppa | N Berti | G Gallo | A Caputo
+16,Germany,5,6,0,3,G Stroppa | N Berti | E Russo | G Cattaneo | F Morelli,W Zenga | D Greco | G Martini | L Bruno | G Martini
+17,Russia,7,4,0,3,W Zenga | D Greco | G Gallo | G Martini | A Caputo | D Gatti | E Russo,P Vierchowod | G Stroppa | E Russo | R Lombardo | B Valentini | G Cattaneo | R D'Angelo
+18,Switzerland,6,5,0,4,D Albertini | P Vierchowod | G Stroppa | G Cattaneo | L Bruno | R D'Angelo,N Berti | G Gallo | P Fontana | F Morelli | D Gatti | L Montanari
+19,Turkey,4,7,0,2,E Russo | G Gallo | F Morelli | L Montanari,P Vierchowod | G Martini | G Cattaneo | A Carbone
+20,Norway,6,5,0,4,P Vierchowod | P Fontana | B Valentini | G Cattaneo | A Carbone | D Gatti,R Baggio | E Russo | G Gallo | L Mazza | E Russo | L Montanari
+21,Bulgaria,9,2,0,3,R Baggio | E Russo | G Gallo | G Martini | R Lombardo | L Mazza | E Russo | G Martini | L Montanari,G Stroppa | S Rossi | D Greco | G Cattaneo | F Morelli | L Bruno | D Gatti | F Ricci | E Russo
+22,N.Ireland,6,5,0,4,D Greco | F Morelli | L Bruno | A Bernardi | D Gatti | E Russo,D Albertini | M De Angelis | G Villa | R D'Angelo | L Montanari | E Ferrari
+23,Yugoslavia,4,7,0,3,G Stroppa | G Cattaneo | R D'Angelo | E Ferrari,P Vierchowod | L Mazza | G Martini | A Romano
+24,Wales,3,8,0,2,N Berti | A Romano | L Montanari,P Monti | B Rossetti | E Ferrari
+25,Switzerland,6,5,0,1,M De Angelis | P Monti | L Mazza | B Rossetti | G Villa | E Ferrari,N Berti | G Gallo | G Martini | A Bernardi | D Gatti | E Russo
+26,Norway,5,6,0,3,D Albertini | G Gallo | A Bernardi | G Martini | D Gatti,R Baggio | D Amato | R D'Angelo | L Montanari | E Ferrari
+27,Cyprus,7,4,0,3,N Berti | R Baggio | S Rossi | D Amato | R D'Angelo | F Ricci | E Russo,D Albertini | E Russo | R Lombardo | M De Angelis | L Bruno | G Martini | D Gatti
+28,Belgium,5,6,0,3,D Albertini | P Vierchowod | M De Angelis | D Gatti | E Ferrari,G Cattaneo | L Montanari | E Russo | R D'Angelo | A Bernardi
+29,Belgium,7,4,0,3,G Cattaneo | L Montanari | E Russo | L Bruno | A Bernardi | G Martini | L Montanari,D Albertini | P Vierchowod | R Baggio | D Greco | C Moretti | B Valentini | A Romano
+30,Cyprus,6,5,0,2,D Albertini | R Baggio | C Moretti | R Lombardo | B Valentini | R D'Angelo,G Stroppa | N Berti | B Rossetti | D Gatti | F Ricci | E Russo
+31,Yugoslavia,5,6,0,5,P Vierchowod | N Berti | E Russo | D Greco | B Rossetti,S Rossi | C Moretti | G Cattaneo | L Bruno | L Montanari
+32,Egypt,5,6,0,3,G Stroppa | G Martini | L Bruno | A Romano | F Ricci,N Berti | F Morelli | A Caputo | L Barbieri | E Ferrari
+33,Mozambique,4,7,0,0,C Moretti | A Caputo | E Russo | E Ferrari,M De Angelis | L Grassi | F Ricci | S Costa
+34,Zaire,3,8,0,0,N Berti | M De Angelis | F Ricci,D Albertini | A Caputo | E Russo
+35,South Africa,3,8,0,0,D Albertini | A Caputo | E Russo,N Berti | M De Angelis | F Ricci
+36,Scotland,4,7,0,0,N Berti | S Rossi | M De Angelis | F Ricci,D Albertini | A Caputo | C Colombo | E Russo
+37,Romania,5,6,0,7,G Cattaneo | F Morelli | L Barbieri | E Russo | S Costa,N Berti | C Moretti | P Monti | G Villa | E Ferrari
+38,Qatar,2,9,1,2,N Berti | A Caputo,G Cattaneo | F Ricci
+39,Paraguay,3,8,0,2,D Albertini | P Monti | F Ricci,N Berti | L Mazza | A Caputo
+40,Egypt,2,9,0,0,L Mazza | A Caputo,P Monti | F Ricci
+41,Germany,1,10,1,0,C Moretti,L Barbieri
+42,England,1,10,0,1,F Ricci,A Caputo
+43,Eire,1,10,0,0,P Monti,L Mazza
