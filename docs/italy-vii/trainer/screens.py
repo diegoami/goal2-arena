@@ -26,7 +26,6 @@ def desk(path,name):
  return c
 for file in sorted(Path('logs').glob('*.jsonl')):
  k=file.stem
- if Path('logs/'+k+'-names.json').exists():continue
  rows=[json.loads(l) for l in file.read_text().splitlines()]
  if not rows or rows[-1]['kind'] not in ['result','end']:continue
  path=Path('states/%02d.native'%(int(k)-1))
@@ -46,7 +45,7 @@ for file in sorted(Path('logs').glob('*.jsonl')):
  resolve=resolver_for(image,window.target.goal_dat)
  name=lambda w:resolve(w,mem.raw_player_name(w)) if w else ''
  groups=next(x for x in rows if x['kind']=='cards')
- mapping={p['id']:name(p['id']) for g in ('eleven','bench','pool','opponent') for p in groups[g]}
+ mapping={p['id']:name(p['id']) for g in ('eleven','bench','pool','opponent','opponent_bench') for p in groups[g]}
  data.update(motm_name=name(r['man_of_the_match']),scorer_names=[[name(g['player']) for g in r['goals'] if g['team']==t] for t in (0,1)],recent=[],left=0)
  window.replace_home(BoardScreen(window,None,names,rows[-1]['competition'].upper(),'full',data,lambda:None,colours))
  shot(k+'-full')

@@ -137,13 +137,13 @@ def play(m):
     own={}
     for w,post in xi.items():
      wanted={}
-     if post==5:wanted={1:False}
+     if post==1:wanted={1:False}
      if post in (3,4,7,8,10,11):
       forward=(post in (3,7,10) and flank=='left') or (post in (4,8,11) and flank=='right')
       wanted={1:True} if forward and plan[1] else {}
      for t in range(1,5):
       if v.own_override(w,t)!=wanted.get(t):own.setdefault(w,{})[t]=wanted.get(t)
-    if own:ans=edit(own_tactics=own);why='Use the preferred flank, retain the holder and clear inherited overrides.'
+    if own:ans=edit(own_tactics=own);why='Use the preferred flank, retain the sweeper and clear inherited overrides.'
    if not ans:
     assert set(d['eleven'])==set(xi) and all(dict(d['positions'])[w]==p for w,p in xi.items())
     assert all(bool(d['tactics']&(1<<(k-1)))==t for k,t in plan.items())

@@ -1,0 +1,39 @@
+from audit import *
+roles='GK SW CB LB RB DM CM LM RM AM LW RW CF ST'.split()
+previous=None
+for i,e in rows():
+ k=f'{i:02}';end=e[-1];p=get(e,'plan');c=get(e,'confirmed');s=end['side'];r=end['result'];g=get(e,'cards')
+ if previous:assert get(e,'start')['hash']==previous
+ previous=end['hash']
+ names=rd('logs/'+k+'-names.json')
+ def name(w):return names.get(str(w),str(w)) if w else '—'
+ def score(pair):return '–'.join(map(str,ordered(pair,s)))
+ cards={str(x['id']):x for group in ('eleven','bench','pool','opponent','opponent_bench') for x in g[group]}
+ def energy(w):return cards[str(w)]['characteristics'][2][2]
+ stats=r['board']['statistics']
+ title=f"Italy {score(r['score'])} {end['opponent']}"
+ print(k,title,score(stats['shots']),p['formation'],p['gaps'])
+ md=[f"# {k} · {title}",f"**{end['competition'].capitalize()} · {p['formation']}** · Half-time {score(r['half_time_score'])} · Shots {score(stats['shots'])} · On target {score(stats['on_target'])}",f"[Complete decision log](logs/{k}.jsonl) · [Player names by ID](logs/{k}-names.json) · [Competition record](logs/{k}-table.json)",'## At the desk']
+ ex=[x for x in e if x['kind']=='exchange' and not x['refusal']]
+ md.append(f"{sum(x['eligible'] for group in ('eleven','bench','pool') for x in g[group])} eligible players at preview. {len(ex)} desk exchanges before final selection. The desk rewarded fit positional cover and upgrades. Preview could change the squad again when permitted.")
+ md.append(p['reason'].replace('..','.'))
+ md+=['## Confirmed assignments','Post | Italy | Natural role | Energy /14 | Marks\n---|---|---|---:|---']
+ assert p['team']['8'] and sorted(t for t in c['positions'].values() if 1<=t<=4)==[1,2,2,3,4]
+ for w,t in sorted(c['positions'].items(),key=lambda z:z[1]):
+  if t in (0,1,12,13):assert not c['marks'][w]
+  md[-1]+=f"\n{roles[t]} | {name(w)} | {roles[cards[w]['club_position']]} | {energy(w)} | {name(c['marks'][w])}"
+ kick=next(x for x in e if x.get('context')=='pre_match' and 'captain' in x['answer'])
+ md+=['Bench — '+', '.join(f'{name(w)} ({roles[cards[str(w)]["club_position"]]}, {energy(w)})' for w in kick['bench'] if w),'Uncovered targets after prioritizing threats and role fit — '+(', '.join(name(w) for w in p['gaps']) or 'none'),'## Match decisions','Minute | Italy first | Decision and reason\n---|---|---']
+ for x in e:
+  if x['kind']!='decision' or x['context'] in ('pre_match','set_piece','post_match','substitution_opportunity'):continue
+  a=x['answer'];desc=[]
+  for w,z in a.get('substitutions',[]):desc.append(name(w)+' → '+name(z))
+  for w,z in a.get('marking',{}).items():desc.append(name(w)+' marks '+name(z))
+  for w,z in a.get('positions',{}).items():desc.append(name(w)+' → '+roles[z])
+  for t,b in a.get('tactics',{}).items():desc.append(('push forward','quick pass','long passes','hard tackling','full pitch','stand ground','offside trap','man marking')[int(t)-1]+(' on' if b else ' off'))
+  if a.get('request_substitution'):desc.append('Request bench')
+  md[-1]+=f"\n{x['minute']} | {score(x['score'])} | {', '.join(desc)} {x['why']}"
+ md+=['## Game screens','Desktop views rendered from the saved desk, stopped match packets and recorded scoreboard. Live screens show the state at the prompt, before the requested edit.']
+ for f in sorted(Path('shots').glob(k+'-*.png')):
+  md.append(f'![{f.stem}]({f})')
+ Path(k+'.md').write_text('\n\n'.join(md)+'\n')
