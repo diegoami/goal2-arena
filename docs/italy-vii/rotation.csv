@@ -86,3 +86,56 @@ game,year,kind,player,word,energy,came_on,next_game,next_energy,next_start
 36,2030,friendly,A Caputo,2633,14,False,37,14,False
 36,2030,friendly,F Ricci,3048,14,False,37,14,False
 37,2030,group stage,D Greco,2570,14,False,38,14,True
+41,2032,friendly,F Baresi,302,14,False,42,7,False
+41,2032,friendly,W Zenga,312,14,False,42,11,False
+41,2032,friendly,G Stroppa,315,14,False,42,14,True
+41,2032,friendly,T Schillaci,320,14,False,42,14,False
+41,2032,friendly,D Greco,2570,14,False,42,14,False
+41,2032,friendly,P Fontana,2582,14,False,42,10,False
+41,2032,friendly,M Gentile,2592,14,False,42,14,True
+41,2032,friendly,R Lombardo,2595,14,False,42,14,True
+41,2032,friendly,G Giuliani,2869,14,True,42,5,False
+43,2032,friendly,W Zenga,312,14,False,44,7,False
+43,2032,friendly,D Greco,2570,14,False,44,4,False
+43,2032,friendly,G Gallo,2572,11,False,44,14,True
+43,2032,friendly,R Lombardo,2595,14,False,44,9,False
+43,2032,friendly,L Mazza,2784,14,False,44,8,False
+44,2032,friendly,P Vierchowod,314,14,False,45,9,False
+44,2032,friendly,G Stroppa,315,14,False,45,11,False
+44,2032,friendly,S Rossi,2561,14,False,45,14,True
+44,2032,friendly,B Valentini,2609,14,False,45,14,False
+44,2032,friendly,F Ricci,3048,14,True,45,9,False
+45,2032,qualifying,G Stroppa,315,11,False,46,14,True
+45,2032,qualifying,N Berti,316,14,True,46,14,True
+47,2032,friendly,W Zenga,312,10,False,48,10,False
+47,2032,friendly,R Baggio,318,11,False,48,14,True
+48,2032,friendly,L D Agostini,313,14,False,49,14,False
+48,2032,friendly,G Stroppa,315,12,False,49,6,False
+48,2032,friendly,N Berti,316,14,False,49,9,False
+48,2032,friendly,L Mazza,2784,14,False,49,7,False
+49,2032,friendly,W Zenga,312,14,False,50,8,False
+49,2032,friendly,L D Agostini,313,14,False,50,10,False
+49,2032,friendly,P Vierchowod,314,11,False,50,9,True
+49,2032,friendly,T Schillaci,320,14,False,50,14,False
+49,2032,friendly,V Mariani,2584,14,False,50,14,False
+49,2032,friendly,L Galli,2828,14,False,50,6,False
+50,2032,qualifying,T Schillaci,320,14,False,51,14,False
+50,2032,qualifying,D Greco,2570,9,False,51,14,False
+51,2032,qualifying,T Schillaci,320,14,True,52,5,False
+51,2032,qualifying,D Greco,2570,14,False,52,14,False
+53,2032,friendly,W Zenga,312,14,False,54,14,False
+53,2032,friendly,R Baggio,318,14,False,54,12,False
+53,2032,friendly,L Galli,2668,12,False,54,14,False
+54,2032,friendly,L Sanna,2616,14,True,55,14,False
+55,2032,friendly,L Sanna,2616,14,False,56,5,False
+56,2032,friendly,L Galli,2668,13,False,57,14,False
+56,2032,friendly,G Villa,2682,14,True,57,14,True
+57,2032,friendly,N Berti,316,14,False,58,14,False
+58,2032,friendly,P Vierchowod,314,14,False,59,14,True
+58,2032,friendly,G Stroppa,315,14,False,59,7,False
+58,2032,friendly,N Berti,316,14,False,59,11,False
+58,2032,friendly,F Morelli,2621,14,False,59,9,False
+58,2032,friendly,G Giuliani,2629,14,False,59,14,False
+58,2032,friendly,E Giordano,2817,14,False,59,14,False
+59,2032,group stage,L Pellegrini,2614,11,False,60,10,False
+61,2032,group stage,C Moretti,2580,13,False,,,
