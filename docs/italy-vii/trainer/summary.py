@@ -68,7 +68,7 @@ for year,rs in byyear.items():
   groups=rd(f"logs/{rs[-1]['game']:02}-competition.json")['finals']
   if groups:fg=leader(groups[0]['rows'])
   stage=fin[-1]['kind']
-  outcome='Group stage · '+fg if stage=='group stage' else stage.capitalize()+' · '+fin[-1]['outcome']
+  outcome='Group stage · '+fg if stage=='group stage' else ('Eliminated in '+stage if fin[-1]['outcome']=='L' else 'Won '+stage)
  else:outcome='Did not qualify' if done else 'In progress'
  top.append(f"[{year}](cup-{year}.md) | {cup} | {pos} | {outcome} | {lastgame}")
  totals.append(f'{year} | '+' | '.join(phases(rs)))
@@ -76,7 +76,8 @@ for year,rs in byyear.items():
  for t in rs:
   k=f"{t['game']:02}"
   lines.append(f"[{k}]({k}.md) | {result(t)} | {t['kind']} | {t['shots']}–{t['faced']} | {t['formation']} | {t['rotation']} | {t['subs']}")
- Path(f'cup-{year}.md').write_text('\n'.join(lines[:3])+'\n\n'+'\n'.join(lines[3:])+'\n')
+ lines+=['',rd('notes.json').get(str(year),'')]
+ Path(f'cup-{year}.md').write_text('\n\n'.join(lines[:3])+'\n\n'+'\n'.join(lines[3:])+'\n')
 totals.append('All cycles | '+' | '.join(phases(records)))
 report=[top[0],top[1],'\n'.join(top[2:]),'Each cycle links to the full fixture list. Each fixture includes the desk, line-up, bench, custom marking, decisions, screenshots and raw log. Italy’s score comes first.','**W–D–L · goals · shots** by competition. Shootouts count toward the result only.','\n'.join(totals),'[Fixture data](results.csv) · [Rotation follow-up](rotation.csv) · [Trainer](trainer/) · [Opening review](opening.md) · [Issue #2](https://github.com/diegoami/goal2-arena/issues/2)']
 rest=[t for t in rotations if not t['came_on'] and t['next_energy']!='']

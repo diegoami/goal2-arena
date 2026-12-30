@@ -5,7 +5,7 @@ python report.py
 python check.py
 python summary.py
 d=../publication/docs/italy-vii
-cp *.py *.sh "$d/trainer/"
+cp *.py *.sh notes.json "$d/trainer/"
 cp summary.md "$d/README.md"
 cp *.csv "$d/"
 for ((i=1;i<=THROUGH;i++)); do
