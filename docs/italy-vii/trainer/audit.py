@@ -1,9 +1,12 @@
+import os
 from pathlib import Path
 import json,csv,sys
 from collections import Counter
 rd=lambda p: json.loads(Path(p).read_text())
 def rows():
- for p in sorted(Path('logs').glob('*.jsonl')):
+ for p in sorted(Path('logs').glob('*.jsonl'),key=lambda p:int(p.stem)):
+  if int(p.stem)>int(os.environ.get("THROUGH",999)):continue
+  if not Path('states/'+p.stem+'.native').exists() and not Path('logs/'+p.stem+'-names.json').exists():continue
   events=[json.loads(line) for line in p.read_text().splitlines()]
   if events and events[-1]['kind']=='result':
    yield int(p.stem),events

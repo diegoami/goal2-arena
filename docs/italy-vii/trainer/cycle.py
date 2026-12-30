@@ -4,7 +4,8 @@ from capture import *
 from policy import *
 from matchup import *
 import clock_only
-import learning
+import learning, workload
+from goal2.core.views import country_fixtures
 import json
 from arena import Arena,history,FINALS_STAGES,rust_match,live_marking_targets
 from goal2.ui.saves import load
@@ -29,20 +30,26 @@ def value(p,r):
  side='left' if r in [3,7,10] else 'right' if r in [4,8,11] else ''
  return round(.7*quality(p,r)+(20*energy(p)+6*p['characteristics'][1][2]+4*p['characteristics'][3][2])/14-(10 if energy(p)<7 else 0)-(0 if r==c else 12)-(12 if side and p['foot'] in ('left','right') and side!=p['foot'] else 0)-200*((c==0)!=(r==0)),2)
 def select(groups,v,locked,sc,memory):
- global cards,target,plan,assigned,flank,weak
+ global cards,target,plan,assigned,flank,weak,protected,budget
  players=groups['eleven']+groups['bench']+([] if locked else groups['pool'])
  cards={p['id']:p for p in players}
  avail=[w for w in cards if cards[w]['eligible']]
  front=[p for p in groups['opponent'] if p['position']>=12]
- def build(shape):
+ cost,protected,budget=workload.plan_load(i,competition,fixtures,cards,avail,quality,energy)
+ def build(shape,rotate=True):
   xi={}
   for post in shape:
-   w=max((w for w in avail if w not in xi),key=lambda w:100*(post==1 and cards[w]["club_position"]==1)+value(cards[w],post)+4*(w in v.eleven)+(6 if competition=='friendly' and cards[w]['age']<=23 and cards[w]['caps']<10 and energy(cards[w])>=11 else 0))
+   score=lambda w:100*(post==1 and cards[w]["club_position"]==1)+value(cards[w],post)+4*(w in v.eleven)+(6 if competition=='friendly' and cards[w]['age']<=23 and cards[w]['caps']<10 and energy(cards[w])>=11 else 0)
+   choices=[w for w in avail if w not in xi]
+   top=max(choices,key=score)
+   w=max((w for w in choices if score(w)>=score(top)-budget and (w==top or energy(cards[w])>=10)),key=lambda w:score(w)-cost[w]) if rotate else top
    xi[w]=post
   return xi,sum(value(cards[w],r) for w,r in xi.items())/11
  x,q=build([0,2,2,3,4,5,7,8,9,12,13])
  y,h=build([0,1,2,2,3,4,5,7,8,12,13])
  x,target,plan,assigned,flank,weak=decide(i,table,competition,groups['opponent'],build,cards,sc,memory)
+ immediate,_=build(list(x.values()),False)
+ log(i,'rotation',immediate=immediate,rested=sorted(set(immediate)-set(x)),started=sorted(set(x)-set(immediate)))
  bench={}
  for r in [0,1,12,13,2,3,4,7,8]:
   choices=[w for w in avail if w not in x and w not in bench]
@@ -234,7 +241,10 @@ def play(m):
      injury=w in d['injured'] or E(w)==0
      for z in d['bench']:
       if not eligible(z) or z in used or (not injury and cards[z]['club_position']!=pos[w]) or ((pos[w]==0)!=(cards[z]['club_position']==0)):continue
+      if competition=='friendly' and budget>=7 and z in protected and not injury:continue
       gap=E(z)-E(w)
+      if competition=='friendly' and budget>=7 and minute>=46 and w in protected and E(z)>=10 and gap>=1:
+       opts.append((28+gap,w,z,False))
       if injury or (minute>=40 and pos[w] and ((E(w)<=8 and gap>=3) or (w in booked and gap>=2))):
        opts.append(((200+value(cards[z],pos[w])+18*(cards[z]["club_position"]==pos[w]) if injury else 0)+gap+2*bool(w in booked),w,z,injury))
     tactical={}
@@ -244,6 +254,7 @@ def play(m):
       if not need and w not in flagged:continue
       for z in d['bench']:
        if not eligible(z) or z in used or z in live or E(z)<E(w) or cards[z]['club_position']!=r:continue
+       if competition=='friendly' and budget>=7 and z in protected:continue
        gain=value(cards[z],r)-value(cards[w],r)+1.5*(E(z)-E(w))
        if gain < -6:continue
        if w in flagged:reason='Cross-assignment cover'
@@ -304,6 +315,7 @@ try:
    image,cal=a.calendar()
    log(i,'end',calendar=cal,history=history(image,16),hash=save(i,a.worker.session.state))
    print('END',cal);break
+  fixtures=country_fixtures(a.calendar()[0],16)
   play(m)
   past.append(learning.memo(path,7))
   i+=1

@@ -1,0 +1,50 @@
+game,year,kind,player,word,energy,came_on,next_game,next_energy,next_start
+4,2028,friendly,W Zenga,312,14,False,5,7,False
+4,2028,friendly,L D Agostini,313,14,False,5,14,True
+4,2028,friendly,T Schillaci,320,14,False,5,14,True
+4,2028,friendly,F Conti,2573,14,False,5,14,False
+4,2028,friendly,B Rizzo,2578,14,False,5,12,True
+4,2028,friendly,G Leone,2590,14,True,5,14,True
+6,2028,friendly,L D Agostini,313,14,False,7,14,False
+6,2028,friendly,L Bruno,2571,13,False,7,7,False
+6,2028,friendly,S Costa,2576,14,False,7,10,False
+6,2028,friendly,R D'Angelo,2599,14,False,7,9,False
+7,2028,friendly,N Pagliuca,301,14,False,8,6,False
+7,2028,friendly,T Schillaci,320,12,False,8,1,False
+7,2028,friendly,A Marino,2569,13,False,8,14,True
+7,2028,friendly,B Rizzo,2578,14,False,8,9,False
+7,2028,friendly,G Leone,2590,14,True,8,14,True
+9,2028,friendly,F Baresi,302,14,True,10,11,False
+9,2028,friendly,W Zenga,312,14,False,10,6,False
+9,2028,friendly,A Marino,2569,14,False,10,10,False
+9,2028,friendly,F Conti,2573,14,True,10,14,False
+9,2028,friendly,B Rizzo,2578,13,False,10,14,True
+9,2028,friendly,V Mariani,2584,14,False,10,14,False
+9,2028,friendly,C Longo,2591,14,True,10,14,True
+9,2028,friendly,B De Rosa,2640,14,False,10,14,True
+10,2028,qualifying,F Baresi,302,11,False,11,13,True
+11,2028,qualifying,M Gentile,2592,14,False,12,4,False
+13,2028,friendly,P Vierchowod,314,11,False,14,14,True
+13,2028,friendly,F Lombardi,2579,10,False,14,10,False
+13,2028,friendly,L Barbieri,2581,14,False,14,6,False
+14,2028,friendly,L Sala,2611,14,True,15,14,True
+15,2028,friendly,P Vierchowod,314,14,True,16,14,True
+16,2028,friendly,W Zenga,312,14,False,17,3,False
+16,2028,friendly,R Baggio,318,12,False,17,14,False
+16,2028,friendly,M Bianchi,2565,14,False,17,7,False
+17,2028,friendly,S Costa,2576,11,False,18,7,False
+18,2028,friendly,M Gentile,2592,14,False,19,14,True
+18,2028,friendly,L Sanna,2616,14,False,19,14,False
+19,2028,friendly,W Zenga,312,14,False,20,7,False
+19,2028,friendly,T Schillaci,320,14,True,20,14,True
+19,2028,friendly,F Lombardi,2579,14,True,20,7,False
+19,2028,friendly,V Mariani,2584,14,False,20,2,False
+20,2028,friendly,G Gallo,2572,11,False,21,6,False
+20,2028,friendly,M Gentile,2592,14,True,21,6,False
+21,2028,friendly,N Pagliuca,301,14,False,,,
+21,2028,friendly,L D Agostini,313,8,False,,,
+21,2028,friendly,R Baggio,318,14,False,,,
+21,2028,friendly,T Schillaci,320,8,False,,,
+21,2028,friendly,L Bruno,2571,14,False,,,
+21,2028,friendly,B Rizzo,2578,14,True,,,
+21,2028,friendly,B De Rosa,2640,14,True,,,

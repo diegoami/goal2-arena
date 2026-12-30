@@ -16,6 +16,14 @@ for i,e in rows():
  md=[f"# {k} · {title}",f"**{end['competition'].capitalize()} · {p['formation']}** · Half-time {score(r['half_time_score'])} · Shots {score(stats['shots'])} · On target {score(stats['on_target'])}",f"[Complete decision log](logs/{k}.jsonl) · [Player names by ID](logs/{k}-names.json) · [Competition record](logs/{k}-table.json)",'## At the desk']
  ex=[x for x in e if x['kind']=='exchange' and not x['refusal']]
  md.append(f"{sum(x['eligible'] for group in ('eleven','bench','pool') for x in g[group])} eligible players at preview. {len(ex)} desk exchanges before final selection. The desk rewarded fit positional cover and upgrades. Preview could change the squad again when permitted.")
+ load=get(e,'workload');rot=get(e,'rotation')
+ if load:
+  def describe(w):
+   return f"{name(w)} ({energy(w)}/14, {load['recent'].get(str(w),0)} of last two)"
+  upcoming=[(f['first_name'] if f['second']==16 else f['second_name'])+' ('+f['kind_name']+')' for f in load['upcoming']]
+  md.append("**Energy planning.** "+("Next in order — "+", ".join(upcoming) if upcoming else "No further confirmed fixture used")+". Rotation weight "+str(load['weight'])+".")
+  md.append("Held out of the immediate-form XI — "+(', '.join(map(describe,rot['rested'])) or 'none')+".")
+  md.append("Started instead — "+(', '.join(map(describe,rot['started'])) or 'unchanged')+".")
  md.append(p['reason'].replace('..','.'))
  md+=['## Confirmed assignments','Post | Italy | Natural role | Energy /14 | Marks\n---|---|---|---:|---']
  assert p['team']['8'] and sorted(t for t in c['positions'].values() if 1<=t<=4)==[1,2,2,3,4]
@@ -25,13 +33,17 @@ for i,e in rows():
  kick=next(x for x in e if x.get('context')=='pre_match' and 'captain' in x['answer'])
  md+=['Bench — '+', '.join(f'{name(w)} ({roles[cards[str(w)]["club_position"]]}, {energy(w)})' for w in kick['bench'] if w),'Uncovered targets after prioritizing threats and role fit — '+(', '.join(name(w) for w in p['gaps']) or 'none'),'## Match decisions','Minute | Italy first | Decision and reason\n---|---|---']
  for x in e:
-  if x['kind']!='decision' or x['context'] in ('pre_match','set_piece','post_match','substitution_opportunity'):continue
+  if x['kind']=='alert':
+   d=x['details']
+   md[-1]+=f"\n{x['minute']} | · | **{x['event'].replace('_',' ').title()}** · {name(d.get('player'))} ({'Italy' if d['team']==s else end['opponent']})"
+  if x['kind']!='decision'  or x['context'] in ('pre_match','set_piece','post_match','substitution_opportunity'):continue
   a=x['answer'];desc=[]
   for w,z in a.get('substitutions',[]):desc.append(name(w)+' → '+name(z))
   for w,z in a.get('marking',{}).items():desc.append(name(w)+' marks '+name(z))
   for w,z in a.get('positions',{}).items():desc.append(name(w)+' → '+roles[z])
   for t,b in a.get('tactics',{}).items():desc.append(('push forward','quick pass','long passes','hard tackling','full pitch','stand ground','offside trap','man marking')[int(t)-1]+(' on' if b else ' off'))
   if a.get('request_substitution'):desc.append('Request bench')
+  if a.get('own_tactics'):desc.append('Personal orders for '+', '.join(map(name,a['own_tactics'])))
   md[-1]+=f"\n{x['minute']} | {score(x['score'])} | {', '.join(desc)} {x['why']}"
  md+=['## Game screens','Desktop views rendered from the saved desk, stopped match packets and recorded scoreboard. Live screens show the state at the prompt, before the requested edit.']
  for f in sorted(Path('shots').glob(k+'-*.png')):

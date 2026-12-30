@@ -1,3 +1,4 @@
+import os
 from PySide6.QtWidgets import QApplication
 from goal2.ui import theme,kits
 from goal2.ui.window import Window
@@ -26,6 +27,8 @@ def desk(path,name):
  return c
 for file in sorted(Path('logs').glob('*.jsonl')):
  k=file.stem
+ if int(k)>int(os.environ.get("THROUGH",999)):continue
+ if not Path('states/'+k+'.native').exists() or Path('logs/'+k+'-names.json').exists():continue
  rows=[json.loads(l) for l in file.read_text().splitlines()]
  if not rows or rows[-1]['kind'] not in ['result','end']:continue
  path=Path('states/%02d.native'%(int(k)-1))
