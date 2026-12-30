@@ -1,5 +1,33 @@
 # Italy IV · Reading the opposition
 
+<!-- sporting-summary -->
+
+## Sporting summary
+
+**Italy won both qualifying groups but went out in the group stage at both tournaments.**
+
+### 2040 European Championship
+
+**Qualifying** · First with 9 points (3–3–0). Italy qualified unbeaten.
+
+**Finals group** · Fourth with one point. [Portugal 1–1](19.md), [Wales 0–1](20.md), [Germany 2–4](21.md).
+
+**Friendlies** · 4–3–5 in 12 games.
+
+### 2042 World Cup
+
+**Qualifying** · First with 9 points (4–1–1). Italy qualified two points ahead of Belgium.
+
+**Finals group** · Third with three points. [Ivory Coast 0–0](37.md), [Venezuela 1–0](38.md), [Sweden 1–2](39.md).
+
+Ivory Coast also had three points and the same goals for and against. The table placed Italy below them without explaining the tiebreak.
+
+**Friendlies** · 3–4–2 in 9 games.
+
+Records show wins–draws–losses. Scores list Italy first. A win earns two points.
+
+<!-- end-sporting-summary -->
+
 [Issue #1](https://github.com/diegoami/goal2-arena/issues/1) · [First cycle](../italy) · [Second cycle](../italy-ii) · [Third cycle](../italy-iii) · [Interactive journal](https://github.com/diegoami/goal2-arena/raw/refs/heads/walkthrough/italy-2040-2042/docs/italy-iv/Italy.html) · [Match log](#match-log) · [Trainer source and tests](trainer) · [Screenshots](shots)
 
 **39 matches · 1231 decision stops · 108 substitutions · 2 Italian injuries**

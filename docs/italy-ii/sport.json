@@ -1,0 +1,19 @@
+{
+  "headline": "Italy finished third at the 2034 World Cup after missing Euro 2032.",
+  "seasons": {
+    "2032": {
+      "competition": "European Championship",
+      "place": "Third",
+      "result": "Italy did not qualify. England and Romania finished ahead.",
+      "group": "",
+      "note": ""
+    },
+    "2034": {
+      "competition": "World Cup",
+      "place": "Second",
+      "result": "Italy qualified, level on points with group winners Yugoslavia.",
+      "group": "First with six points from three wins.",
+      "note": "The third-place match ended goalless after extra time. Italy won the shootout 4–3."
+    }
+  }
+}
